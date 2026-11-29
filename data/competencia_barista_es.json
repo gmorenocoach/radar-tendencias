@@ -1,53 +1,43 @@
 {
  "perfil": "barista_es",
  "canal": "El Barista del Ser · Historias",
- "generado": "2026-11-22T16:23:29",
+ "generado": "2026-11-29T17:03:59",
  "canales": [],
  "analisis": {
-  "aviso": "El informe de competidores llegó vacío (0 canales, 0 videos), así que no hay métricas reales que analizar. No voy a inventar ejemplos ni cifras de canales que no existen: eso sería fabricar datos. Lo que sigue son hipótesis de trabajo basadas en el cerebro de marca de Germán, marcadas como tales, para que puedas actuar mientras cargas competidores reales.",
-  "formulas_titulo": [
-   {
-    "plantilla": "SIN DATOS: sin competidores no hay plantilla observada",
-    "ejemplos": [
-     "Sin ejemplo real disponible",
-     "Sin ejemplo real disponible",
-     "Sin ejemplo real disponible"
-    ]
-   }
-  ],
-  "formato_y_cadencia": "SIN DATOS de competidores. Hipótesis para probar en nuestro canal: 3 shorts por semana (gancho en los primeros 2 segundos, cierre con Reto de hoy) y 1 video largo de historia por semana, tono de sobremesa. Medir retención y comentarios durante 14 días antes de ajustar.",
-  "como_venden": "SIN DATOS de lo que venden otros. Para nosotros, según la marca: Germancho invita, no empuja. Cierre sugerido: Reto de hoy y una mención suave a «Café con Propósito» solo en 1 de cada 3 videos.",
-  "hueco": "No puedo afirmar qué no hace nadie sin ver el nicho. Hipótesis a validar: pocas historias personales narradas que unan salud, dinero y amor desde un café y terminen en una acción de menos de 5 minutos.",
+  "formulas_titulo": [],
+  "formato_y_cadencia": "Sin datos: el informe llegó con 0 canales y 0 videos, así que no puedo decirte qué formato o cadencia les funciona a otros sin inventarlo. Hipótesis de partida para probar, marcada como hipótesis y no como hallazgo: alternar un Short de 30 a 45 segundos con un video largo de 6 a 9 minutos, y publicar de 3 a 4 piezas por semana durante 2 semanas para medir qué retiene más.",
+  "como_venden": "Sin datos de competidores. Lo único comprobable es lo nuestro: Germancho invita y no empuja. Cierre propuesto para todas las piezas: una frase de reflexión, el Reto de hoy de menos de 5 minutos y una pregunta para comentar. El libro Café con Propósito se menciona como invitación suave solo en videos largos, nunca como venta directa.",
+  "hueco": "No puedo afirmar qué no hace nadie sin ver a nadie. Sí puedo señalar la ventaja propia que vale la pena probar: historias reales narradas desde la sobremesa que empiezan con un café y terminan en salud, dinero o amor, cada una con un Reto de hoy accionable. Esa combinación de relato personal y acción pequeña es nuestra firma, y toca validarla con tus propias métricas.",
   "plan_replica": [
-   "Día 1-2: cargar 5 a 8 canales competidores del nicho coaching/desarrollo personal en español y regenerar este informe con métricas reales.",
-   "Día 3-5: publicar 3 shorts de historia de café (gancho, giro, Reto de hoy) como prueba de formato.",
-   "Día 6-8: publicar 1 video largo de historia de sobremesa de 6 a 8 minutos con el mismo cierre.",
-   "Día 9-11: revisar retención y comentarios; quedarnos con el gancho que más retuvo.",
-   "Día 12-14: repetir lo que funcionó en 3 shorts y 1 largo, y comparar contra los competidores ya cargados."
+   "Corre de nuevo la búsqueda de competidores con otras palabras clave (coaching ontológico, historias de vida, desarrollo personal en español) hasta traer al menos 5 canales con sus últimos 30 videos.",
+   "Publica 4 piezas en la semana 1: 2 Shorts y 2 videos largos, todos con la estructura café, historia, giro, Reto de hoy.",
+   "Prueba 2 versiones de título para la misma historia, una de curiosidad y otra de promesa suave, y compara el CTR a los 3 días.",
+   "Anota en un cuaderno el minuto exacto donde cae la retención de cada video y reescribe el gancho de los 15 segundos iniciales en la semana 2.",
+   "Al cierre de la semana 2, elige el formato y el tipo de título con mejor retención y haz de ese tu molde fijo para el mes siguiente."
   ],
   "titulos_propuestos": [
    {
-    "titulo": "Un café frío me enseñó a dejar de postergar",
-    "formato": "short"
-   },
-   {
-    "titulo": "La taza que nadie quiso lavar y lo que dijo de mi dinero",
+    "titulo": "Un café frío me enseñó lo que ningún libro me dijo sobre el dinero",
     "formato": "largo"
    },
    {
-    "titulo": "Lo que le dije a mi café antes de renunciar",
-    "formato": "short"
-   },
-   {
-    "titulo": "Mi abuela servía el café igual cuando todo se caía",
+    "titulo": "La taza que dejé de lavar: cómo aprendí a soltar lo que pesaba",
     "formato": "largo"
    },
    {
-    "titulo": "Pagué dos cafés y entendí qué me faltaba en el amor",
+    "titulo": "Esto pasó cuando le dije que no a mi jefe con un café en la mano",
     "formato": "short"
    },
    {
-    "titulo": "Cinco minutos y un cuaderno: la mañana que cambié de rumbo",
+    "titulo": "Mi cuaderno de las 5 a. m. y el día que volví a mí",
+    "formato": "short"
+   },
+   {
+    "titulo": "Cómo una conversación de sobremesa cambió mi forma de querer",
+    "formato": "largo"
+   },
+   {
+    "titulo": "Hoy tu escalera pide un solo escalón: este es tu Reto de hoy",
     "formato": "short"
    }
   ]

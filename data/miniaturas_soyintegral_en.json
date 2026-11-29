@@ -1,80 +1,80 @@
 {
  "perfil": "soyintegral_en",
- "n": 9,
+ "n": 13,
  "promedio": {
-  "brillo": 144,
-  "pct_oscuro": 21,
-  "pct_amarillo": 4,
-  "pct_piel": 18,
-  "pct_saturado": 8
+  "brillo": 130,
+  "pct_oscuro": 20,
+  "pct_amarillo": 6,
+  "pct_piel": 16,
+  "pct_saturado": 26
  },
  "promedio_top10": {
-  "brillo": 144,
-  "pct_oscuro": 21,
-  "pct_amarillo": 4,
-  "pct_piel": 18,
-  "pct_saturado": 8
+  "brillo": 131,
+  "pct_oscuro": 20,
+  "pct_amarillo": 5,
+  "pct_piel": 16,
+  "pct_saturado": 20
  },
  "lectura": {
-  "pct_miniaturas_oscuras": 33,
-  "pct_con_rostro_probable": 56,
-  "pct_con_amarillo": 78
+  "pct_miniaturas_oscuras": 31,
+  "pct_con_rostro_probable": 69,
+  "pct_con_amarillo": 85
  },
  "recomendacion": "Mixto: probar clara y oscura con 'Prueba y compara'",
  "ejemplos": [
   {
-   "video_id": "LAbyLethtU4",
-   "titulo": "How to Enjoy Life Without Needing Anyone (Train Your Brain)",
-   "vistas": 270942,
-   "ratio": 41.9,
-   "miniatura": "https://i.ytimg.com/vi/LAbyLethtU4/maxresdefault.jpg",
-   "brillo": 185,
-   "pct_oscuro": 9,
-   "pct_amarillo": 6,
-   "pct_piel": 5,
-   "pct_saturado": 6
+   "video_id": "aW9ooDrUwQA",
+   "titulo": "MEGADOSING GLYCINE: New Skin, Better Sleep & No Peeing at Night! [exact Dosage]",
+   "vistas": 661367,
+   "ratio": 13.8,
+   "miniatura": "https://i.ytimg.com/vi/aW9ooDrUwQA/maxresdefault.jpg",
+   "brillo": 92,
+   "pct_oscuro": 39,
+   "pct_amarillo": 4,
+   "pct_piel": 32,
+   "pct_saturado": 8
   },
   {
-   "video_id": "5mwgpGnNg90",
-   "titulo": "The 1% Rule That Will Make You Happier Than 99% of People",
-   "vistas": 248397,
-   "ratio": 38.4,
-   "miniatura": "https://i.ytimg.com/vi/5mwgpGnNg90/maxresdefault.jpg",
-   "brillo": 185,
-   "pct_oscuro": 12,
-   "pct_amarillo": 3,
+   "video_id": "JIXafPjqsA0",
+   "titulo": "Cat Family Finds a Puppy Sleeping in Their Nest… What Happens Next Is Too Cute!",
+   "vistas": 353093,
+   "ratio": 24.4,
+   "miniatura": "https://i.ytimg.com/vi/JIXafPjqsA0/maxresdefault.jpg",
+   "brillo": 148,
+   "pct_oscuro": 4,
+   "pct_amarillo": 0,
+   "pct_piel": 22,
+   "pct_saturado": 12
+  },
+  {
+   "video_id": "jpYcjTFn6GQ",
+   "titulo": "What Happens To Your Body If You Only Eat White Rice for 365 Days?",
+   "vistas": 116134,
+   "ratio": 22.7,
+   "miniatura": "https://i.ytimg.com/vi/jpYcjTFn6GQ/maxresdefault.jpg",
+   "brillo": 190,
+   "pct_oscuro": 6,
+   "pct_amarillo": 10,
    "pct_piel": 7,
-   "pct_saturado": 7
+   "pct_saturado": 13
   },
   {
-   "video_id": "VIv0O6jQRNI",
-   "titulo": "10 Tiny Habits That Make You Happier Without Changing Your Life",
-   "vistas": 217207,
-   "ratio": 33.6,
-   "miniatura": "https://i.ytimg.com/vi/VIv0O6jQRNI/maxresdefault.jpg",
-   "brillo": 196,
-   "pct_oscuro": 9,
-   "pct_amarillo": 3,
-   "pct_piel": 4,
-   "pct_saturado": 4
-  },
-  {
-   "video_id": "nPUS1aeF9Y8",
-   "titulo": "Stop Chasing Happiness (How to Actually Enjoy Your Life)",
-   "vistas": 73644,
-   "ratio": 11.4,
-   "miniatura": "https://i.ytimg.com/vi/nPUS1aeF9Y8/maxresdefault.jpg",
-   "brillo": 203,
-   "pct_oscuro": 8,
+   "video_id": "RdOrkpJptWM",
+   "titulo": "What Happens If You Stop Sleeping?",
+   "vistas": 84444,
+   "ratio": 16.5,
+   "miniatura": "https://i.ytimg.com/vi/RdOrkpJptWM/maxresdefault.jpg",
+   "brillo": 104,
+   "pct_oscuro": 20,
    "pct_amarillo": 5,
-   "pct_piel": 6,
-   "pct_saturado": 9
+   "pct_piel": 2,
+   "pct_saturado": 8
   },
   {
    "video_id": "fUjMvCtjaYc",
    "titulo": "Intermittent Fasting and weightloss — Here’s What I Actually Did#IntermittentFasting#fatlossjourney ",
-   "vistas": 67936,
-   "ratio": 46.9,
+   "vistas": 68099,
+   "ratio": 47.0,
    "miniatura": "https://i.ytimg.com/vi/fUjMvCtjaYc/maxresdefault.jpg",
    "brillo": 115,
    "pct_oscuro": 38,
@@ -85,8 +85,8 @@
   {
    "video_id": "vLI_-3QQkwI",
    "titulo": "If I Had to Lose 20KG Again, I’d Do These 8 Things | Weight Loss Tips",
-   "vistas": 60041,
-   "ratio": 19.4,
+   "vistas": 60386,
+   "ratio": 19.2,
    "miniatura": "https://i.ytimg.com/vi/vLI_-3QQkwI/maxresdefault.jpg",
    "brillo": 122,
    "pct_oscuro": 19,
@@ -95,9 +95,45 @@
    "pct_saturado": 13
   },
   {
+   "video_id": "UAJec0iGBBg",
+   "titulo": "What If You Never Eat Sugar For 365 Days?",
+   "vistas": 49328,
+   "ratio": 9.7,
+   "miniatura": "https://i.ytimg.com/vi/UAJec0iGBBg/maxresdefault.jpg",
+   "brillo": 172,
+   "pct_oscuro": 9,
+   "pct_amarillo": 8,
+   "pct_piel": 6,
+   "pct_saturado": 31
+  },
+  {
+   "video_id": "D6IWBm8mBT0",
+   "titulo": "What If You Only Ate Eggs For 365 Days?",
+   "vistas": 41448,
+   "ratio": 8.1,
+   "miniatura": "https://i.ytimg.com/vi/D6IWBm8mBT0/maxresdefault.jpg",
+   "brillo": 135,
+   "pct_oscuro": 8,
+   "pct_amarillo": 4,
+   "pct_piel": 18,
+   "pct_saturado": 44
+  },
+  {
+   "video_id": "5S6ce-0WZcM",
+   "titulo": "What If You Only Eat Ramen Noodles For 365 Days?",
+   "vistas": 36970,
+   "ratio": 7.2,
+   "miniatura": "https://i.ytimg.com/vi/5S6ce-0WZcM/maxresdefault.jpg",
+   "brillo": 141,
+   "pct_oscuro": 12,
+   "pct_amarillo": 14,
+   "pct_piel": 9,
+   "pct_saturado": 52
+  },
+  {
    "video_id": "Y4VPVkWneYQ",
    "titulo": "How I Lost 8KG (17.6 LBS) in 1 Month With Intermittent Fasting | My Real Weight Loss Story",
-   "vistas": 35601,
+   "vistas": 36254,
    "ratio": 11.5,
    "miniatura": "https://i.ytimg.com/vi/Y4VPVkWneYQ/maxresdefault.jpg",
    "brillo": 90,
@@ -105,30 +141,6 @@
    "pct_amarillo": 5,
    "pct_piel": 21,
    "pct_saturado": 8
-  },
-  {
-   "video_id": "coKgu7-Jwvo",
-   "titulo": "[M4A] 17 minutes of ASMR Puppy Bliss [clicker training] [anxiety relief] [SFW] [petplay] [hypnosis]",
-   "vistas": 30503,
-   "ratio": 16.9,
-   "miniatura": "https://i.ytimg.com/vi/coKgu7-Jwvo/maxresdefault.jpg",
-   "brillo": 85,
-   "pct_oscuro": 20,
-   "pct_amarillo": 0,
-   "pct_piel": 52,
-   "pct_saturado": 0
-  },
-  {
-   "video_id": "OdjqxJUYHNc",
-   "titulo": "👉 100 Crunches Se Better! Belly Fat Ke Liye Full Body Workout 🔥 | Beginner Friendly#bellyfatworkout ",
-   "vistas": 12137,
-   "ratio": 8.4,
-   "miniatura": "https://i.ytimg.com/vi/OdjqxJUYHNc/maxresdefault.jpg",
-   "brillo": 118,
-   "pct_oscuro": 37,
-   "pct_amarillo": 7,
-   "pct_piel": 24,
-   "pct_saturado": 14
   }
  ]
 }

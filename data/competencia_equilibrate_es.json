@@ -1,141 +1,281 @@
 {
  "perfil": "equilibrate_es",
  "canal": "Equilíbrate · Amor",
- "generado": "2026-11-22T16:22:22",
+ "generado": "2026-11-29T17:02:55",
  "canales": [
   {
-   "canal_id": "UCMblrijJp_MwvsWMb0HOC0A",
-   "canal": "Mujer Empoderada",
-   "url": "https://www.youtube.com/channel/UCMblrijJp_MwvsWMb0HOC0A",
-   "suscriptores": 8630,
-   "pais": "CO",
-   "n_virales_radar": 8,
-   "videos_analizados": 30,
-   "videos_por_semana": 2.0,
+   "canal_id": "UCl0mUu9pVAfQ2oUmwOUfjRA",
+   "canal": "Mente Clara Oficial",
+   "url": "https://www.youtube.com/channel/UCl0mUu9pVAfQ2oUmwOUfjRA",
+   "suscriptores": 1690,
+   "pais": "ES",
+   "n_virales_radar": 7,
+   "videos_analizados": 25,
+   "videos_por_semana": 1.8,
    "pct_shorts": 0,
-   "duracion_media_largos_min": 36.4,
+   "duracion_media_largos_min": 6.9,
    "duracion_media_shorts_s": 0,
-   "mediana_vistas": 18291.5,
-   "vistas_top": 169440,
-   "outlier_top": 9.3,
-   "engagement_medio": 0.0302,
+   "mediana_vistas": 10575,
+   "vistas_top": 257457,
+   "outlier_top": 24.3,
+   "engagement_medio": 0.0731,
    "horas_publicacion": [
-    "08:00",
-    "09:00",
-    "07:00"
+    "11:00",
+    "10:00",
+    "12:00"
    ],
    "dias_publicacion": [
+    "lun",
     "vie",
-    "dom",
-    "mié"
+    "dom"
    ],
-   "pct_titulos_con_numero": 0,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
+   "pct_titulos_con_numero": 40,
+   "pct_videos_con_oferta": 8,
+   "ofertas": [
+    "comunidad"
+   ],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "Cómo amar profundamente sin renunciar a tu esencia ni a tu libertad | Nilda Chiaraviglio",
-     "vistas": 169440,
-     "duracion_s": 2547,
-     "url": "https://www.youtube.com/watch?v=xt6CGKDkLpM",
-     "miniatura": "https://i.ytimg.com/vi/xt6CGKDkLpM/maxresdefault.jpg"
+     "titulo": "Perdonar en Silencio y No Volver a Hablarles Nunca Es una Señal de... | Psicología",
+     "vistas": 257457,
+     "duracion_s": 271,
+     "url": "https://www.youtube.com/watch?v=V7HSXtyPvxU",
+     "miniatura": "https://i.ytimg.com/vi/V7HSXtyPvxU/maxresdefault.jpg"
     },
     {
-     "titulo": "El día que empiezas a ponerte primero, tu vida cambia para siempre | Nilda Chiaraviglio",
-     "vistas": 152758,
-     "duracion_s": 5162,
-     "url": "https://www.youtube.com/watch?v=cIB92GESyrE",
-     "miniatura": "https://i.ytimg.com/vi/cIB92GESyrE/maxresdefault.jpg"
+     "titulo": "Si Te Lastima y Luego Actúa Como Si Nada Pasara, Recuerda Estas 5 Cosas 😶🧠 | Mente Clara",
+     "vistas": 128677,
+     "duracion_s": 412,
+     "url": "https://www.youtube.com/watch?v=mAvhrpO7SfE",
+     "miniatura": "https://i.ytimg.com/vi/mAvhrpO7SfE/maxresdefault.jpg"
     },
     {
-     "titulo": "Cuando sanas tus heridas, recuperas la tranquilidad que habías perdido | Nilda Chiaraviglio",
-     "vistas": 134219,
-     "duracion_s": 1790,
-     "url": "https://www.youtube.com/watch?v=9Mx_EO1QWTU",
-     "miniatura": "https://i.ytimg.com/vi/9Mx_EO1QWTU/maxresdefault.jpg"
+     "titulo": "7 Respuestas Inteligentes que Harán Callar a Cualquiera 😶🔥 | Inteligencia Emocional ",
+     "vistas": 85340,
+     "duracion_s": 387,
+     "url": "https://www.youtube.com/watch?v=EgIsOUMxnI4",
+     "miniatura": "https://i.ytimg.com/vi/EgIsOUMxnI4/maxresdefault.jpg"
     },
     {
-     "titulo": "Las decisiones que tomas hoy pueden transformar tu futuro para siempre | Nilda Chiaraviglio",
-     "vistas": 109487,
-     "duracion_s": 1802,
-     "url": "https://www.youtube.com/watch?v=zxVwWEpeIhk",
-     "miniatura": "https://i.ytimg.com/vi/zxVwWEpeIhk/maxresdefault.jpg"
+     "titulo": "La Razón Oculta por la que la Gente Cambia Contigo",
+     "vistas": 56786,
+     "duracion_s": 370,
+     "url": "https://www.youtube.com/watch?v=y2Mo4-SCkaQ",
+     "miniatura": "https://i.ytimg.com/vi/y2Mo4-SCkaQ/maxresdefault.jpg"
     },
     {
-     "titulo": "La relación que sueñas comienza con las decisiones que tomas hoy | Nilda Chiaraviglio",
-     "vistas": 101031,
-     "duracion_s": 3840,
-     "url": "https://www.youtube.com/watch?v=yiBB-3_Fmx8",
-     "miniatura": "https://i.ytimg.com/vi/yiBB-3_Fmx8/maxresdefault.jpg"
+     "titulo": "Cuando Dejas de Buscar a Alguien, Esto Pasa en Su Mente 😶🔥 | Psicología Humana",
+     "vistas": 55222,
+     "duracion_s": 400,
+     "url": "https://www.youtube.com/watch?v=FBv1nGkEa90",
+     "miniatura": "https://i.ytimg.com/vi/FBv1nGkEa90/maxresdefault.jpg"
     }
    ]
   },
   {
-   "canal_id": "UCwFUTkINmIvvrT5qQaVI7Dw",
-   "canal": "Terapias con Luz",
-   "url": "https://www.youtube.com/channel/UCwFUTkINmIvvrT5qQaVI7Dw",
-   "suscriptores": 3710,
-   "pais": "MX",
+   "canal_id": "UCpta9xa7o0tMmZtUcAmlGdA",
+   "canal": "Citas de Psicología",
+   "url": "https://www.youtube.com/channel/UCpta9xa7o0tMmZtUcAmlGdA",
+   "suscriptores": 5910,
+   "pais": "ES",
    "n_virales_radar": 7,
    "videos_analizados": 30,
-   "videos_por_semana": 2.6,
-   "pct_shorts": 40,
-   "duracion_media_largos_min": 16.2,
-   "duracion_media_shorts_s": 144,
-   "mediana_vistas": 5331.5,
-   "vistas_top": 37517,
-   "outlier_top": 7.0,
-   "engagement_medio": 0.0254,
+   "videos_por_semana": 2.3,
+   "pct_shorts": 7,
+   "duracion_media_largos_min": 4.6,
+   "duracion_media_shorts_s": 166,
+   "mediana_vistas": 11207.0,
+   "vistas_top": 420022,
+   "outlier_top": 37.5,
+   "engagement_medio": 0.0142,
    "horas_publicacion": [
-    "20:00",
-    "01:00",
+    "09:00",
+    "10:00",
     "11:00"
    ],
    "dias_publicacion": [
+    "mié",
     "mar",
-    "jue",
-    "dom"
+    "jue"
    ],
-   "pct_titulos_con_numero": 13,
+   "pct_titulos_con_numero": 30,
    "pct_videos_con_oferta": 0,
    "ofertas": [],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "Ejercicios de apoyo emocional para superar la traición.",
-     "vistas": 37517,
-     "duracion_s": 831,
-     "url": "https://www.youtube.com/watch?v=4QFENEQwP_8",
-     "miniatura": "https://i.ytimg.com/vi/4QFENEQwP_8/maxresdefault.jpg"
+     "titulo": "Si Te Lastima y Luego Actúa Como Si Nada Pasara, Recuerda Estas 5 Cosas | Psicología",
+     "vistas": 420022,
+     "duracion_s": 299,
+     "url": "https://www.youtube.com/watch?v=G3nN3wYPYec",
+     "miniatura": "https://i.ytimg.com/vi/G3nN3wYPYec/maxresdefault.jpg"
     },
     {
-     "titulo": "CREA UNA VIDA CON PROPÓSITO, SIGNIFICADO Y PODER PERSOAL.",
-     "vistas": 33429,
-     "duracion_s": 1955,
-     "url": "https://www.youtube.com/watch?v=siImKtLOYhs",
-     "miniatura": "https://i.ytimg.com/vi/siImKtLOYhs/maxresdefault.jpg"
+     "titulo": "7 Formas Silenciosas de Hacer que Alguien Se Arrepienta de Haberte Perdido | Psicología",
+     "vistas": 126258,
+     "duracion_s": 256,
+     "url": "https://www.youtube.com/watch?v=dXjtmQI7Duc",
+     "miniatura": "https://i.ytimg.com/vi/dXjtmQI7Duc/maxresdefault.jpg"
     },
     {
-     "titulo": "Deja de sufrir, desarrolla una identidad sanadora,  #masajes #comunidadpsicologica #energia",
-     "vistas": 22418,
-     "duracion_s": 134,
-     "url": "https://www.youtube.com/watch?v=tHh3x-eRLv4",
-     "miniatura": "https://i.ytimg.com/vi/tHh3x-eRLv4/maxresdefault.jpg"
+     "titulo": "La Mejor Forma de Responder a una Falta de Respeto Te Sorprenderá | Psicología",
+     "vistas": 64763,
+     "duracion_s": 342,
+     "url": "https://www.youtube.com/watch?v=C3pl3su9bhs",
+     "miniatura": "https://i.ytimg.com/vi/C3pl3su9bhs/maxresdefault.jpg"
     },
     {
-     "titulo": "Mejora tu relación de pareja con nuevos hábitos mentales.",
-     "vistas": 20744,
-     "duracion_s": 1310,
-     "url": "https://www.youtube.com/watch?v=bYnUKmH4KxA",
-     "miniatura": "https://i.ytimg.com/vi/bYnUKmH4KxA/maxresdefault.jpg"
+     "titulo": "Te Lastima y Después Te Culpa… Haz Esto | Psicología",
+     "vistas": 47306,
+     "duracion_s": 266,
+     "url": "https://www.youtube.com/watch?v=im8tWneD-J4",
+     "miniatura": "https://i.ytimg.com/vi/im8tWneD-J4/maxresdefault.jpg"
     },
     {
-     "titulo": "Cuando la dependencia se disfraza de amor.",
-     "vistas": 20600,
-     "duracion_s": 1383,
-     "url": "https://www.youtube.com/watch?v=-ai9L-jXtx0",
-     "miniatura": "https://i.ytimg.com/vi/-ai9L-jXtx0/maxresdefault.jpg"
+     "titulo": "Cuando Alguien Te Hace Daño y Luego Se Hace la Víctima, Significa Esto | Psicología",
+     "vistas": 38983,
+     "duracion_s": 249,
+     "url": "https://www.youtube.com/watch?v=hR5DgmiRjE0",
+     "miniatura": "https://i.ytimg.com/vi/hR5DgmiRjE0/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UC4qrUOT1w49THQHGjZqDoOg",
+   "canal": "Club Сanino",
+   "url": "https://www.youtube.com/channel/UC4qrUOT1w49THQHGjZqDoOg",
+   "suscriptores": 1180,
+   "pais": "",
+   "n_virales_radar": 4,
+   "videos_analizados": 27,
+   "videos_por_semana": 2.2,
+   "pct_shorts": 0,
+   "duracion_media_largos_min": 17.4,
+   "duracion_media_shorts_s": 0,
+   "mediana_vistas": 807,
+   "vistas_top": 218120,
+   "outlier_top": 270.3,
+   "engagement_medio": 0.0236,
+   "horas_publicacion": [
+    "13:00",
+    "14:00",
+    "15:00"
+   ],
+   "dias_publicacion": [
+    "jue",
+    "dom",
+    "sáb"
+   ],
+   "pct_titulos_con_numero": 59,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "¿Por qué los perros SE TE SUBEN de repente? (La razón es impactante)",
+     "vistas": 218120,
+     "duracion_s": 1103,
+     "url": "https://www.youtube.com/watch?v=vzikb_WfSDw",
+     "miniatura": "https://i.ytimg.com/vi/vzikb_WfSDw/maxresdefault.jpg"
+    },
+    {
+     "titulo": "20 cosas que tu perro puede ver y sentir, pero tú no",
+     "vistas": 100759,
+     "duracion_s": 1349,
+     "url": "https://www.youtube.com/watch?v=QSoy_kblZ5E",
+     "miniatura": "https://i.ytimg.com/vi/QSoy_kblZ5E/maxresdefault.jpg"
+    },
+    {
+     "titulo": "16 cosas que hacen los perros cuando creen que son tu bebé",
+     "vistas": 80122,
+     "duracion_s": 1166,
+     "url": "https://www.youtube.com/watch?v=LgHq0--8I8M",
+     "miniatura": "https://i.ytimg.com/vi/LgHq0--8I8M/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Por qué los perros te eligen como su persona favorita (¡Es sorprendente!)",
+     "vistas": 79119,
+     "duracion_s": 935,
+     "url": "https://www.youtube.com/watch?v=hZh2isaUxdw",
+     "miniatura": "https://i.ytimg.com/vi/hZh2isaUxdw/maxresdefault.jpg"
+    },
+    {
+     "titulo": "14 cosas baratas que hacen a tu perro EXTREMADAMENTE feliz — ¡El 99% de los dueños no las conoce!",
+     "vistas": 3200,
+     "duracion_s": 1089,
+     "url": "https://www.youtube.com/watch?v=Oux6wOk7anY",
+     "miniatura": "https://i.ytimg.com/vi/Oux6wOk7anY/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCSKiDFfUVABe1xHFqB133aA",
+   "canal": "SANANDOTRIBU",
+   "url": "https://www.youtube.com/channel/UCSKiDFfUVABe1xHFqB133aA",
+   "suscriptores": 29500,
+   "pais": "",
+   "n_virales_radar": 3,
+   "videos_analizados": 30,
+   "videos_por_semana": 15.0,
+   "pct_shorts": 53,
+   "duracion_media_largos_min": 67.0,
+   "duracion_media_shorts_s": 132,
+   "mediana_vistas": 8083.5,
+   "vistas_top": 225693,
+   "outlier_top": 27.9,
+   "engagement_medio": 0.0381,
+   "horas_publicacion": [
+    "23:00",
+    "22:00",
+    "12:00"
+   ],
+   "dias_publicacion": [
+    "dom",
+    "mié",
+    "jue"
+   ],
+   "pct_titulos_con_numero": 7,
+   "pct_videos_con_oferta": 77,
+   "ofertas": [],
+   "plataformas": [
+    "wa.me"
+   ],
+   "top5": [
+    {
+     "titulo": "🖤CAZZU CIERRA SU DUELO❤️Mujeres Reprimidas En AFGANISTÁN♀️",
+     "vistas": 225693,
+     "duracion_s": 5372,
+     "url": "https://www.youtube.com/watch?v=LxgfqIzhNNY",
+     "miniatura": "https://i.ytimg.com/vi/LxgfqIzhNNY/maxresdefault.jpg"
+    },
+    {
+     "titulo": "💘FÁTIMA BOSCH CON NOVIO💸Nodal Se Gastó TODO❓",
+     "vistas": 197397,
+     "duracion_s": 4711,
+     "url": "https://www.youtube.com/watch?v=T24t-xIuvhA",
+     "miniatura": "https://i.ytimg.com/vi/T24t-xIuvhA/maxresdefault.jpg"
+    },
+    {
+     "titulo": "💣NODAL CONTRA SU PADRE💥Evelyn Salgado Embrujada❓",
+     "vistas": 153271,
+     "duracion_s": 4634,
+     "url": "https://www.youtube.com/watch?v=esl6aPgCAjY",
+     "miniatura": "https://i.ytimg.com/vi/esl6aPgCAjY/maxresdefault.jpg"
+    },
+    {
+     "titulo": "🚫CHRISTIAN NODAL, DE PROMESA DEL REGIONAL, AL MÁS CANCELADO👎🚫",
+     "vistas": 60991,
+     "duracion_s": 5382,
+     "url": "https://www.youtube.com/watch?v=5DIZhVeXT78",
+     "miniatura": "https://i.ytimg.com/vi/5DIZhVeXT78/maxresdefault.jpg"
+    },
+    {
+     "titulo": "💥NODAL Y ÁNGELA SERÁN PADRES ❓",
+     "vistas": 60651,
+     "duracion_s": 127,
+     "url": "https://www.youtube.com/watch?v=B8b9UeC5UFc",
+     "miniatura": "https://i.ytimg.com/vi/B8b9UeC5UFc/maxresdefault.jpg"
     }
    ]
   },
@@ -143,18 +283,18 @@
    "canal_id": "UCKni2CFOMCQ_iYzduGnsTtA",
    "canal": "EscenciaySendero",
    "url": "https://www.youtube.com/channel/UCKni2CFOMCQ_iYzduGnsTtA",
-   "suscriptores": 8070,
+   "suscriptores": 10500,
    "pais": "MX",
-   "n_virales_radar": 5,
+   "n_virales_radar": 3,
    "videos_analizados": 30,
-   "videos_por_semana": 0.8,
-   "pct_shorts": 73,
-   "duracion_media_largos_min": 52.9,
-   "duracion_media_shorts_s": 141,
-   "mediana_vistas": 2717.5,
-   "vistas_top": 159792,
-   "outlier_top": 58.8,
-   "engagement_medio": 0.0789,
+   "videos_por_semana": 10.0,
+   "pct_shorts": 63,
+   "duracion_media_largos_min": 55.0,
+   "duracion_media_shorts_s": 156,
+   "mediana_vistas": 3531.5,
+   "vistas_top": 191828,
+   "outlier_top": 54.3,
+   "engagement_medio": 0.084,
    "horas_publicacion": [
     "16:00",
     "23:00",
@@ -162,10 +302,10 @@
    ],
    "dias_publicacion": [
     "jue",
-    "vie",
-    "sáb"
+    "lun",
+    "vie"
    ],
-   "pct_titulos_con_numero": 20,
+   "pct_titulos_con_numero": 30,
    "pct_videos_con_oferta": 3,
    "ofertas": [
     "comunidad"
@@ -174,176 +314,38 @@
    "top5": [
     {
      "titulo": "Deja de Hablar y Haz Esto: La Disciplina de la Hormiga (Gyoji)",
-     "vistas": 159792,
+     "vistas": 191828,
      "duracion_s": 176,
      "url": "https://www.youtube.com/watch?v=sswxXfBlYaQ",
      "miniatura": "https://i.ytimg.com/vi/sswxXfBlYaQ/maxresdefault.jpg"
     },
     {
      "titulo": "El truco JAPONÉS para dominar tu EGO (Nadie te ofenderá) 🐅",
-     "vistas": 148548,
+     "vistas": 176230,
      "duracion_s": 156,
      "url": "https://www.youtube.com/watch?v=c2xNraCWhU8",
      "miniatura": "https://i.ytimg.com/vi/c2xNraCWhU8/maxresdefault.jpg"
     },
     {
      "titulo": "El águila no responde al ruido del cuervo #estoicismo #shorts",
-     "vistas": 66898,
+     "vistas": 103165,
      "duracion_s": 169,
      "url": "https://www.youtube.com/watch?v=Xc7Uo9nU0cU",
      "miniatura": "https://i.ytimg.com/vi/Xc7Uo9nU0cU/maxresdefault.jpg"
     },
     {
      "titulo": "El truco JAPONÉS para dominar tu mente (El Sabio y el Lobo) ⛩️",
-     "vistas": 46036,
+     "vistas": 65922,
      "duracion_s": 151,
      "url": "https://www.youtube.com/watch?v=FUJfQ2klm28",
      "miniatura": "https://i.ytimg.com/vi/FUJfQ2klm28/maxresdefault.jpg"
     },
     {
-     "titulo": "El Secreto Japonés para SOPORTARLO TODO 🐼 (Gaman)",
-     "vistas": 45621,
-     "duracion_s": 178,
-     "url": "https://www.youtube.com/watch?v=XPYayDsMYFs",
-     "miniatura": "https://i.ytimg.com/vi/XPYayDsMYFs/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UC7wq601bKImUdlgQF1enKvg",
-   "canal": "Más Allá del Amor",
-   "url": "https://www.youtube.com/channel/UC7wq601bKImUdlgQF1enKvg",
-   "suscriptores": 1020,
-   "pais": "",
-   "n_virales_radar": 5,
-   "videos_analizados": 30,
-   "videos_por_semana": 6.2,
-   "pct_shorts": 0,
-   "duracion_media_largos_min": 16.1,
-   "duracion_media_shorts_s": 0,
-   "mediana_vistas": 526.0,
-   "vistas_top": 94553,
-   "outlier_top": 179.8,
-   "engagement_medio": 0.0156,
-   "horas_publicacion": [
-    "10:00",
-    "11:00",
-    "12:00"
-   ],
-   "dias_publicacion": [
-    "lun",
-    "vie",
-    "sáb"
-   ],
-   "pct_titulos_con_numero": 53,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "13 gestos Masculinos que DERRITEN a las Mujeres...",
-     "vistas": 94553,
-     "duracion_s": 1443,
-     "url": "https://www.youtube.com/watch?v=WeqpG4kfD58",
-     "miniatura": "https://i.ytimg.com/vi/WeqpG4kfD58/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Nunca Hagas Esto con una Mujer Joven si Eres un Hombre Mayor Psicología Femenina",
-     "vistas": 69660,
-     "duracion_s": 1398,
-     "url": "https://www.youtube.com/watch?v=YvOPLgUy8Ic",
-     "miniatura": "https://i.ytimg.com/vi/YvOPLgUy8Ic/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Si TE IGNORA tienes una ventaja que el 99% DESPERDICIA",
-     "vistas": 41599,
-     "duracion_s": 923,
-     "url": "https://www.youtube.com/watch?v=InTGWHvexWs",
-     "miniatura": "https://i.ytimg.com/vi/InTGWHvexWs/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Ella está más ENAMORADA de ti de lo que crees: Presta ATENCION a esta señal",
-     "vistas": 25689,
-     "duracion_s": 845,
-     "url": "https://www.youtube.com/watch?v=naBewqoYUDs",
-     "miniatura": "https://i.ytimg.com/vi/naBewqoYUDs/maxresdefault.jpg"
-    },
-    {
-     "titulo": "7 Cosas que EXPONEN a una Mujer de que le quiere contigo",
-     "vistas": 12458,
-     "duracion_s": 667,
-     "url": "https://www.youtube.com/watch?v=XJubF3GmuNs",
-     "miniatura": "https://i.ytimg.com/vi/XJubF3GmuNs/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCEj5Vo3D7O7MlzJpdsRGPTA",
-   "canal": "Almacén de Fe",
-   "url": "https://www.youtube.com/channel/UCEj5Vo3D7O7MlzJpdsRGPTA",
-   "suscriptores": 7820,
-   "pais": "ES",
-   "n_virales_radar": 4,
-   "videos_analizados": 30,
-   "videos_por_semana": 2.6,
-   "pct_shorts": 0,
-   "duracion_media_largos_min": 8.7,
-   "duracion_media_shorts_s": 0,
-   "mediana_vistas": 5225.0,
-   "vistas_top": 537584,
-   "outlier_top": 102.9,
-   "engagement_medio": 0.0296,
-   "horas_publicacion": [
-    "09:00",
-    "12:00",
-    "15:00"
-   ],
-   "dias_publicacion": [
-    "sáb",
-    "vie",
-    "mié"
-   ],
-   "pct_titulos_con_numero": 100,
-   "pct_videos_con_oferta": 33,
-   "ofertas": [
-    "comunidad"
-   ],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "3 Formas en las que Dios Te Presenta a Tu Alma Gemela",
-     "vistas": 537584,
-     "duracion_s": 514,
-     "url": "https://www.youtube.com/watch?v=L-cjHNREqZk",
-     "miniatura": "https://i.ytimg.com/vi/L-cjHNREqZk/maxresdefault.jpg"
-    },
-    {
-     "titulo": "6 Oraciones Que Dios Considera PECADO",
-     "vistas": 410397,
-     "duracion_s": 525,
-     "url": "https://www.youtube.com/watch?v=f0mpSblItNs",
-     "miniatura": "https://i.ytimg.com/vi/f0mpSblItNs/maxresdefault.jpg"
-    },
-    {
-     "titulo": "5 Cosas Que Nunca Debemos Hacer Como Cristianos (Advertencia Bíblica)",
-     "vistas": 109358,
-     "duracion_s": 406,
-     "url": "https://www.youtube.com/watch?v=8eSPNNUyUO4",
-     "miniatura": "https://i.ytimg.com/vi/8eSPNNUyUO4/maxresdefault.jpg"
-    },
-    {
-     "titulo": "6 Señales de Que Tu Salvación Es Solo un Sentimiento (Advertencia Bíblica)",
-     "vistas": 85226,
-     "duracion_s": 552,
-     "url": "https://www.youtube.com/watch?v=jqu4JRllguk",
-     "miniatura": "https://i.ytimg.com/vi/jqu4JRllguk/maxresdefault.jpg"
-    },
-    {
-     "titulo": "7 Pecados Cotidianos Que Has Normalizado (Advertencia Bíblica)",
-     "vistas": 59563,
-     "duracion_s": 630,
-     "url": "https://www.youtube.com/watch?v=Smn0oxex_Yo",
-     "miniatura": "https://i.ytimg.com/vi/Smn0oxex_Yo/maxresdefault.jpg"
+     "titulo": "El error que agota tu mente cada día explicado en 2 minutos | Sabiduría Zen",
+     "vistas": 57939,
+     "duracion_s": 158,
+     "url": "https://www.youtube.com/watch?v=a_1_Z1WdYJ8",
+     "miniatura": "https://i.ytimg.com/vi/a_1_Z1WdYJ8/maxresdefault.jpg"
     }
    ]
   }
@@ -351,72 +353,72 @@
  "analisis": {
   "formulas_titulo": [
    {
-    "plantilla": "N señales/cosas de [tema emocional] que [consecuencia o advertencia]",
+    "plantilla": "Cuando [dejas de hacer X], [la otra persona/tú] hace ESTO | Psicología",
     "ejemplos": [
-     "7 SEÑALES de que tu silencio la está destruyendo (Ella se arrepiente)",
-     "7 Frases «inofensivas» que pueden ARRUINAR tu relación...",
-     "6 señales de que tu arrepentimiento es falso (advertencia de Dios)"
+     "Cuando Dejas de Buscar a Alguien, Esto Pasa en Su Mente | Psicología Humana",
+     "Cuando Dejas de Estar Disponible, las Personas Tóxicas Hacen ESTO",
+     "Cuando Dejas de Ayudar, Descubres Quién REALMENTE Te Valora"
     ]
    },
    {
-    "plantilla": "Amar sin perderte: [decisión que cambia tu relación o tu vida]",
+    "plantilla": "Si alguien [te hace X], haz ESTO / recuerda estas N cosas",
     "ejemplos": [
-     "Amar a alguien nunca debería costarte perderte a ti mismo",
-     "Deja de aceptar cualquier amor y empieza a construir la relación que mereces",
-     "El día que empiezas a ponerte primero, tu vida cambia para siempre"
+     "Si Te Faltan al Respeto, Haz Esto y Recupera Tu Poder | Psicología",
+     "Si Alguien Te Hace Sentir Que No Importas, Haz Esto | Psicología",
+     "Si Te Lastima y Luego Actúa Como Si Nada Pasara, Recuerda Estas 5 Cosas"
     ]
    },
    {
-    "plantilla": "Nombra el dolor exacto + pregunta o salida liberadora",
+    "plantilla": "N señales/formas de [conducta ajena] (número impar + etiqueta)",
     "ejemplos": [
-     "Saliste de esa relación, pero tu mente sigue ATRAPADA",
-     "Cuando la dependencia se disfraza de amor",
-     "Deja ir a quien YA ELIGIÓ PERDERTE (aunque todavía la ames)"
+     "Si Empiezan a Ignorarte Sin Razón, Estas 7 Señales lo Explican",
+     "7 Formas Inteligentes de Tratar con Personas que NO te Respetan",
+     "Nunca Confíes En Alguien Que Hace Esto: 7 Señales De Mal Carácter"
     ]
    },
    {
-    "plantilla": "Pregunta directa al espectador sobre su caso",
+    "plantilla": "[Revelación oculta]: Esto es lo que significa / la razón es...",
     "ejemplos": [
-     "¿Te sirve estar pensando en el daño que te hicieron?",
-     "¿Tienes una relación feliz con tu pareja?",
-     "¿Te está ignorando o le gustas?"
+     "Si Alguien Trata Bien a Todos Menos a Ti, Esto Es Lo Que Significa",
+     "Te Hace Daño, Pero Nunca Admite Su Culpa... Esta Es la Razón",
+     "La Razón Oculta por la que la Gente Cambia Contigo"
     ]
    }
   ],
-  "formato_y_cadencia": "Hay dos modelos. Los grandes (Mujer Empoderada, 8.6k subs) hacen largos de 36 min, 2 por semana, con mediana de 18k vistas: entrevista con una autoridad y títulos de promesa emocional, sin números. Los pequeños (Más Allá del Amor, Almacén de Fe) usan listas con número (53% y 100% de sus títulos) y dan el golpe con outliers: 180x y 103x sobre su mediana, así que la lista con número es la palanca de alcance. Los Shorts casi no se usan (solo 40% y 73% en dos canales) y rinden poco: EscenciaySendero tiene mediana de 2.7k pese a ser Short-heavy, aunque su outlier de 58x muestra que un Short con gancho fuerte puede explotar. Engagement alto en el nicho (2.5-3%, hasta 7.9% en EscenciaySendero). Cadencia ganadora: 2-3 videos por semana, entre 8:00 y 12:00, viernes a domingo.",
-  "como_venden": "Casi nadie vende en el nicho: 0% de ofertas en 3 de los 5 canales. Solo EscenciaySendero (3%) y Almacén de Fe (33%) mencionan algo, y es siempre una comunidad, sin curso, libro ni plataforma de pago. Cierran con invitación a unirse a la comunidad y a comentar, no con venta directa. Mujer Empoderada se apoya en la marca personal de una experta invitada (Nilda Chiaraviglio) como prueba de autoridad. Lectura: la audiencia consume mucho y compra poco en estos canales, así que el espacio para un libro bien presentado (Café con Propósito) y una invitación suave está prácticamente libre.",
-  "hueco": "Nadie combina amor con acción pequeña y concreta. Los canales de pareja se dividen entre sermón largo (Mujer Empoderada), psicología de señales para conquistar a una mujer (Más Allá del Amor, con enfoque de atraer y manipular) y espiritualidad o misticismo (Almacén de Fe, EscenciaySendero). Ninguno ofrece un reto de menos de 5 minutos, ni usa un personaje cercano con imágenes cotidianas (café, taza, cuaderno), ni plantea el amor como volver a ti sin recetas para conquistar. Además, el enfoque de «señales de que le gustas» domina por volumen pero nadie lo trata con honestidad y sin promesas. Ese es nuestro terreno: calidez, autocuidado y práctica diaria.",
+  "formato_y_cadencia": "Los dos nichos más cercanos al nuestro (Mente Clara Oficial y Citas de Psicología) publican 1.8 a 2.3 videos por semana, casi sin shorts, en videos de 4.6 a 6.9 minutos. Publican entre semana por la mañana (9:00 a 12:00; Mente Clara también lun, vie y dom). Su mediana ronda 10 a 11 mil vistas con canales de solo 1.7 a 5.9 mil suscriptores: el título pesa más que el tamaño del canal. Mente Clara tiene el mejor engagement (7.3%), con una serie reconocible y emoji repetido en el título. Los canales de volumen (SANANDOTRIBU y EscenciaySendero, 10 a 15 videos por semana, 53 a 63% shorts, directos de 55 a 67 minutos) son otro modelo: música, tarot y chismes. No es replicable con un solo creador y no encaja con la posición de Germancho. Los outliers (24x a 54x la mediana) salen de temas de conflicto y respeto, o de la curiosidad (Club Canino 270x).",
+  "como_venden": "Casi nadie vende de frente. Mente Clara y EscenciaySendero solo tienen una comunidad en el 3 a 8% de los videos. Citas de Psicología no ofrece nada y su cierre es un consejo. SANANDOTRIBU es la excepción: 77% de sus videos llevan oferta, con un enlace a WhatsApp, lecturas de tarot y limpias energéticas por comentario. Para nosotros, esto significa que el nicho se monetiza con audiencia primero y conversación después. Cierre recomendado para Germancho: una invitación suave a la comunidad o al libro Café con Propósito al final, tras el Reto de hoy, nunca como promesa.",
+  "hueco": "Todo el nicho habla de la otra persona: tóxicos, gente que te ignora, castigos silenciosos y cómo hacer que se arrepientan. Casi nadie habla de ti: tu parte, tu cuerpo, tu hábito, tu forma de quedarte. Ningún título tiene una acción concreta de menos de 5 minutos, solo el vago «haz esto» sin decir qué. Tampoco hay voz de persona ni personaje (todos son narración anónima) ni un cierre por serie. Hueco para Equilíbrate · Amor: el amor empieza por no abandonarte, con una acción que se hace hoy, una taza, un cuaderno, y un personaje reconocible. Tono de cercanía en lugar de «señales de que te manipulan».",
   "plan_replica": [
-   "Semana 1: publicar 3 Shorts con plantilla de lista y número (ej. 5 señales de que te estás abandonando en tu relación), subirlos viernes, sábado y domingo entre 8:00 y 10:00.",
-   "Semana 1: grabar 1 video largo de 8-10 min (el rango de Almacén de Fe, que rinde con mediana de 5k) sobre amar sin perderte, con estructura de 5 puntos y Reto de hoy final.",
-   "Semana 2: repetir la cadencia y probar 2 Shorts con título de pregunta directa (Te sirve...?) para medir cuál formato engancha más, comparando vistas y comentarios.",
-   "Ambas semanas: cerrar cada pieza con el Reto de hoy y pedir que lo comenten; responder todos los comentarios las primeras 24 horas para empujar el engagement por encima del 3% del nicho.",
-   "Semana 2: añadir una mención suave y no vendedora a Café con Propósito en el video largo (una frase, sin empujar) y fijar un comentario con la invitación a la comunidad, copiando la mecánica de cierre que usan los canales pequeños."
+   "Semana 1, lunes y viernes: publica 2 largos de 5 a 7 minutos a las 10:00 con la plantilla Cuando dejas de [X], pasa [Y], pero girado hacia ti (qué te pasa a ti al dejar de abandonarte). Cierra cada uno con el Reto de hoy.",
+   "Semana 1, miércoles: sube 1 short de 30 a 45 segundos que sea el recorte del gancho del largo del lunes (primeros 20 segundos más el Reto de hoy). Es la prueba barata del formato.",
+   "Semana 2: repite el ritmo de 2 largos y 2 shorts en los mismos horarios entre semana (mar, jue, mié por la mañana, que es donde publica el nicho) y compara cuál título gana más vistas y comentarios.",
+   "Todos los videos: un solo emoji de marca (☕) y una etiqueta fija tipo Café con Germancho al final del título (ej. | Reto de hoy). Mente Clara lo hace con 😶🔥 y funciona para reconocimiento.",
+   "Cierre y comunidad: en cada video pide que comenten cómo les fue con el Reto de hoy (engagement), fija un comentario con la invitación al libro o comunidad, y anota las 3 preguntas más repetidas para el guion de la semana siguiente."
   ],
   "titulos_propuestos": [
    {
-    "titulo": "5 señales de que te estás abandonando por no perder a tu pareja",
-    "formato": "short"
-   },
-   {
-    "titulo": "Amar sin perderte: el reto de 5 minutos que cambia tu relación",
+    "titulo": "Cuando Dejas de Perseguir a Quien No Te Elige, Esto Pasa Contigo | Reto de hoy ☕",
     "formato": "largo"
    },
    {
-    "titulo": "Saliste de esa relación, pero tu taza sigue sirviendo para dos",
-    "formato": "short"
-   },
-   {
-    "titulo": "¿Estás amando o estás aguantando? Un café contigo mismo",
+    "titulo": "Si Sientes Que Das Más Amor del Que Recibes, Haz Esto en 5 Minutos ☕",
     "formato": "largo"
    },
    {
-    "titulo": "6 frases que repites en pareja y te alejan de ti",
+    "titulo": "7 Señales de Que Te Estás Abandonando en Tu Relación (y Nadie Te Lo Dijo)",
+    "formato": "largo"
+   },
+   {
+    "titulo": "Tu Pareja No Es la Solución: Es un Espejo. Mira Esto Antes de Seguir ☕",
     "formato": "short"
    },
    {
-    "titulo": "Cuando la pareja no es la respuesta: vuelve a ti en 5 minutos",
+    "titulo": "La Razón Oculta por la que Te Quedas Donde Ya No Te Tratan Bien",
     "formato": "largo"
+   },
+   {
+    "titulo": "Si Extrañas a Alguien Que Te Hizo Daño, Haz Esto en Tu Cuaderno | Reto de hoy",
+    "formato": "short"
    }
   ]
  }

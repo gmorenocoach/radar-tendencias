@@ -1,313 +1,33 @@
 {
  "perfil": "mitribu_es",
  "canal": "Mi Tribu · Dinero",
- "generado": "2026-11-22T16:22:42",
+ "generado": "2026-11-29T17:03:13",
  "canales": [
   {
-   "canal_id": "UCHVZJx8kFIQ-KsB5ypOS41A",
-   "canal": "Lo Que No Ves",
-   "url": "https://www.youtube.com/channel/UCHVZJx8kFIQ-KsB5ypOS41A",
-   "suscriptores": 12200,
+   "canal_id": "UCXyix2vTiatRV8xx0-2IY1A",
+   "canal": "Invierte con Cabeza",
+   "url": "https://www.youtube.com/channel/UCXyix2vTiatRV8xx0-2IY1A",
+   "suscriptores": 1000,
    "pais": "",
-   "n_virales_radar": 7,
+   "n_virales_radar": 4,
    "videos_analizados": 30,
-   "videos_por_semana": 23.3,
+   "videos_por_semana": 6.2,
    "pct_shorts": 100,
    "duracion_media_largos_min": 0,
-   "duracion_media_shorts_s": 48,
-   "mediana_vistas": 35976.5,
-   "vistas_top": 556626,
-   "outlier_top": 15.5,
-   "engagement_medio": 0.0239,
+   "duracion_media_shorts_s": 35,
+   "mediana_vistas": 1500.5,
+   "vistas_top": 62164,
+   "outlier_top": 41.4,
+   "engagement_medio": 0.0348,
    "horas_publicacion": [
-    "12:00",
-    "09:00",
-    "16:00"
-   ],
-   "dias_publicacion": [
-    "sáb",
-    "jue",
-    "vie"
-   ],
-   "pct_titulos_con_numero": 20,
-   "pct_videos_con_oferta": 17,
-   "ofertas": [
-    "comunidad",
-    "curso",
-    "mentoria"
-   ],
-   "plataformas": [
-    "whatsapp"
-   ],
-   "top5": [
-    {
-     "titulo": "Un policía te llama por videollamada: «Estás detenido, no cuelgues»🚔#estafa #seguridad #policia #fyp",
-     "vistas": 556626,
-     "duracion_s": 50,
-     "url": "https://www.youtube.com/watch?v=-x94W9gSoCk",
-     "miniatura": "https://i.ytimg.com/vi/-x94W9gSoCk/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Vas a cien, de noche, y una vaca se te cruza: ¿esquivas o frenas?🐄#seguridadvial #carretera #fyp",
-     "vistas": 507561,
-     "duracion_s": 50,
-     "url": "https://www.youtube.com/watch?v=ZULITvCta5k",
-     "miniatura": "https://i.ytimg.com/vi/ZULITvCta5k/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Tu madre pierde su Facebook por pulsar el vídeo de su hermana 😱 #estafas #reels #sabiasque #fyp",
-     "vistas": 427140,
-     "duracion_s": 47,
-     "url": "https://www.youtube.com/watch?v=ZF8zuLez3MM",
-     "miniatura": "https://i.ytimg.com/vi/ZF8zuLez3MM/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Cámaras esondidas en el airbnb??😱😱#seguridad #sabiasque #historiareal #fyp",
-     "vistas": 383564,
-     "duracion_s": 51,
-     "url": "https://www.youtube.com/watch?v=u5dJA7iMshw",
-     "miniatura": "https://i.ytimg.com/vi/u5dJA7iMshw/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Te bañas donde no hay olas… y algo te arrastra mar adentro🌊",
-     "vistas": 358063,
-     "duracion_s": 48,
-     "url": "https://www.youtube.com/watch?v=siixLzGKaeU",
-     "miniatura": "https://i.ytimg.com/vi/siixLzGKaeU/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCVtypM0fcvUm6f8UpnzwSCg",
-   "canal": "GRIFFIN XPRESS",
-   "url": "https://www.youtube.com/channel/UCVtypM0fcvUm6f8UpnzwSCg",
-   "suscriptores": 36300,
-   "pais": "BR",
-   "n_virales_radar": 3,
-   "videos_analizados": 30,
-   "videos_por_semana": 5.7,
-   "pct_shorts": 100,
-   "duracion_media_largos_min": 0,
-   "duracion_media_shorts_s": 22,
-   "mediana_vistas": 91775.0,
-   "vistas_top": 896129,
-   "outlier_top": 9.8,
-   "engagement_medio": 0.0439,
-   "horas_publicacion": [
-    "09:00",
-    "15:00",
-    "07:00"
-   ],
-   "dias_publicacion": [
-    "vie",
-    "dom",
-    "jue"
-   ],
-   "pct_titulos_con_numero": 3,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "🤯 Brian encuentra el boleto ganador entre 200 mil boletos",
-     "vistas": 896129,
-     "duracion_s": 30,
-     "url": "https://www.youtube.com/watch?v=hyMPY8BJMjQ",
-     "miniatura": "https://i.ytimg.com/vi/hyMPY8BJMjQ/maxresdefault.jpg"
-    },
-    {
-     "titulo": "😂 ¡Meg despierta al sentir que un médico guapo le toma el pulso!",
-     "vistas": 850601,
-     "duracion_s": 26,
-     "url": "https://www.youtube.com/watch?v=QGUJWSeaD1Q",
-     "miniatura": "https://i.ytimg.com/vi/QGUJWSeaD1Q/maxresdefault.jpg"
-    },
-    {
-     "titulo": "😱 Peter va a buscar al chico que dejó embarazada a Meg",
-     "vistas": 713076,
-     "duracion_s": 26,
-     "url": "https://www.youtube.com/watch?v=3gblaJG8XgI",
-     "miniatura": "https://i.ytimg.com/vi/3gblaJG8XgI/maxresdefault.jpg"
-    },
-    {
-     "titulo": "🤣 La chica de la lotería no sabe ni qué números está sacando",
-     "vistas": 632950,
-     "duracion_s": 17,
-     "url": "https://www.youtube.com/watch?v=GZ7kh1eBc_s",
-     "miniatura": "https://i.ytimg.com/vi/GZ7kh1eBc_s/maxresdefault.jpg"
-    },
-    {
-     "titulo": "🤣 ¡Quagmire llega tarde y deja solos a Peter y Joe!",
-     "vistas": 365894,
-     "duracion_s": 20,
-     "url": "https://www.youtube.com/watch?v=hM-NkSkAR3M",
-     "miniatura": "https://i.ytimg.com/vi/hM-NkSkAR3M/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCFrdNONq2wtSjhtJAviuslw",
-   "canal": "Edu Hub",
-   "url": "https://www.youtube.com/channel/UCFrdNONq2wtSjhtJAviuslw",
-   "suscriptores": 23900,
-   "pais": "MX",
-   "n_virales_radar": 3,
-   "videos_analizados": 30,
-   "videos_por_semana": 12.4,
-   "pct_shorts": 100,
-   "duracion_media_largos_min": 0,
-   "duracion_media_shorts_s": 31,
-   "mediana_vistas": 48449.0,
-   "vistas_top": 979517,
-   "outlier_top": 20.2,
-   "engagement_medio": 0.0004,
-   "horas_publicacion": [
-    "07:00",
-    "14:00",
-    "08:00"
-   ],
-   "dias_publicacion": [
-    "jue",
-    "sáb",
-    "dom"
-   ],
-   "pct_titulos_con_numero": 0,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "¡Así Evitan que los Árboles de Papaya Crezcan Demasiado! 😱🌳",
-     "vistas": 979517,
-     "duracion_s": 48,
-     "url": "https://www.youtube.com/watch?v=Q8lxSWxFblg",
-     "miniatura": "https://i.ytimg.com/vi/Q8lxSWxFblg/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¡Así Fabrican Enormes Vasijas de Barro en Francia! 😱🏺",
-     "vistas": 637833,
-     "duracion_s": 29,
-     "url": "https://www.youtube.com/watch?v=nLLj7Rkupb4",
-     "miniatura": "https://i.ytimg.com/vi/nLLj7Rkupb4/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¡La Diosa Viviente de Nepal Tiene una Regla Increíble! 😱🇳🇵",
-     "vistas": 490431,
-     "duracion_s": 41,
-     "url": "https://www.youtube.com/watch?v=zpJD0JUWQcc",
-     "miniatura": "https://i.ytimg.com/vi/zpJD0JUWQcc/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¡Estos Monos Trabajan Como Agricultores en Tailandia! 😱🐒",
-     "vistas": 466978,
-     "duracion_s": 43,
-     "url": "https://www.youtube.com/watch?v=UOmsxNwWVfE",
-     "miniatura": "https://i.ytimg.com/vi/UOmsxNwWVfE/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¡Esta Fruta del Desierto Puede Hacerte Rico! 😱🌵",
-     "vistas": 186407,
-     "duracion_s": 26,
-     "url": "https://www.youtube.com/watch?v=2SN5NIpFJrI",
-     "miniatura": "https://i.ytimg.com/vi/2SN5NIpFJrI/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCYaQvhcnSjo7Gcn6KM1FpGQ",
-   "canal": "Carlos Finanzas",
-   "url": "https://www.youtube.com/channel/UCYaQvhcnSjo7Gcn6KM1FpGQ",
-   "suscriptores": 10100,
-   "pais": "ES",
-   "n_virales_radar": 2,
-   "videos_analizados": 30,
-   "videos_por_semana": 16.2,
-   "pct_shorts": 90,
-   "duracion_media_largos_min": 42.5,
-   "duracion_media_shorts_s": 30,
-   "mediana_vistas": 29962.0,
-   "vistas_top": 311736,
-   "outlier_top": 10.4,
-   "engagement_medio": 0.0188,
-   "horas_publicacion": [
-    "14:00",
-    "20:00",
-    "19:00"
+    "13:00",
+    "08:00",
+    "12:00"
    ],
    "dias_publicacion": [
     "dom",
-    "mar",
-    "sáb"
-   ],
-   "pct_titulos_con_numero": 3,
-   "pct_videos_con_oferta": 10,
-   "ofertas": [
-    "curso"
-   ],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "Sigueme en I-G @Carlos_espaarraga4 #españa #carlosesparraga",
-     "vistas": 311736,
-     "duracion_s": 26,
-     "url": "https://www.youtube.com/watch?v=oEnAuSU4jWw",
-     "miniatura": "https://i.ytimg.com/vi/oEnAuSU4jWw/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Sigueme en I-G @Carlos_espaarraga4#españa #carlosesparraga #debates",
-     "vistas": 281974,
-     "duracion_s": 24,
-     "url": "https://www.youtube.com/watch?v=CWm8g2BcvgQ",
-     "miniatura": "https://i.ytimg.com/vi/CWm8g2BcvgQ/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Sigueme en I-G @Carlos_espaarraga4 #españa #carlosesparraga",
-     "vistas": 123614,
-     "duracion_s": 29,
-     "url": "https://www.youtube.com/watch?v=_cfz4EdCMGg",
-     "miniatura": "https://i.ytimg.com/vi/_cfz4EdCMGg/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Sigueme en I-G @Carlos_espaarraga4#españa #carlosesparraga #debates",
-     "vistas": 69825,
-     "duracion_s": 35,
-     "url": "https://www.youtube.com/watch?v=GofCHq2NBD8",
-     "miniatura": "https://i.ytimg.com/vi/GofCHq2NBD8/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Sigueme en I-G @Carlos_espaarraga4#españa #carlosesparraga #debates",
-     "vistas": 66799,
-     "duracion_s": 22,
-     "url": "https://www.youtube.com/watch?v=4n-jPPtlOTg",
-     "miniatura": "https://i.ytimg.com/vi/4n-jPPtlOTg/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UC51ZNEK_rmlK3nIRx_n1v3g",
-   "canal": "Ju_",
-   "url": "https://www.youtube.com/channel/UC51ZNEK_rmlK3nIRx_n1v3g",
-   "suscriptores": 17600,
-   "pais": "BR",
-   "n_virales_radar": 2,
-   "videos_analizados": 30,
-   "videos_por_semana": 4.2,
-   "pct_shorts": 100,
-   "duracion_media_largos_min": 0,
-   "duracion_media_shorts_s": 68,
-   "mediana_vistas": 21332.0,
-   "vistas_top": 328269,
-   "outlier_top": 15.4,
-   "engagement_medio": 0.0444,
-   "horas_publicacion": [
-    "16:00",
-    "07:00",
-    "18:00"
-   ],
-   "dias_publicacion": [
     "sáb",
-    "mar",
-    "mié"
+    "mar"
    ],
    "pct_titulos_con_numero": 23,
    "pct_videos_con_oferta": 0,
@@ -315,39 +35,175 @@
    "plataformas": [],
    "top5": [
     {
-     "titulo": "🔥 ¡Hoy el sofá se convierte en tu compañero de entrenamiento!",
-     "vistas": 328269,
-     "duracion_s": 61,
-     "url": "https://www.youtube.com/watch?v=kUGpbi8vws0",
-     "miniatura": "https://i.ytimg.com/vi/kUGpbi8vws0/maxresdefault.jpg"
+     "titulo": "El Tolerante que Elige a su Público",
+     "vistas": 62164,
+     "duracion_s": 29,
+     "url": "https://www.youtube.com/watch?v=OELO7PJbE9g",
+     "miniatura": "https://i.ytimg.com/vi/OELO7PJbE9g/maxresdefault.jpg"
     },
     {
-     "titulo": "🔥 ¿Quieres trabajar los muslos y conseguir unos glúteos más redonditos sin ir al gimnasio?",
-     "vistas": 322769,
-     "duracion_s": 61,
-     "url": "https://www.youtube.com/watch?v=8AryW0FhC8g",
-     "miniatura": "https://i.ytimg.com/vi/8AryW0FhC8g/maxresdefault.jpg"
+     "titulo": "Cuando no Tienes Argumentos, Todo es un Bulo",
+     "vistas": 18398,
+     "duracion_s": 32,
+     "url": "https://www.youtube.com/watch?v=w4giv_KaDvM",
+     "miniatura": "https://i.ytimg.com/vi/w4giv_KaDvM/maxresdefault.jpg"
     },
     {
-     "titulo": "3 ejercicios para los glúteos en casa y un movimiento para complementar tu rutina de abdomen!",
-     "vistas": 156029,
-     "duracion_s": 88,
-     "url": "https://www.youtube.com/watch?v=SpZS_yXYxbo",
-     "miniatura": "https://i.ytimg.com/vi/SpZS_yXYxbo/maxresdefault.jpg"
+     "titulo": "La Doble Vara de Medir de Pablo Iglesias",
+     "vistas": 17796,
+     "duracion_s": 19,
+     "url": "https://www.youtube.com/watch?v=jNsGW_CB7yU",
+     "miniatura": "https://i.ytimg.com/vi/jNsGW_CB7yU/maxresdefault.jpg"
     },
     {
-     "titulo": "¿Quieres trabajar los muslos y los glúteos sin salir de casa?  #fitnessespaña",
-     "vistas": 145608,
-     "duracion_s": 54,
-     "url": "https://www.youtube.com/watch?v=HUlEvmYWN-s",
-     "miniatura": "https://i.ytimg.com/vi/HUlEvmYWN-s/maxresdefault.jpg"
+     "titulo": "Trabajar para Otros",
+     "vistas": 15792,
+     "duracion_s": 34,
+     "url": "https://www.youtube.com/watch?v=KwjZjIWT0_k",
+     "miniatura": "https://i.ytimg.com/vi/KwjZjIWT0_k/maxresdefault.jpg"
     },
     {
-     "titulo": "¡5 ejercicios para trabajar los glúteos en casa",
-     "vistas": 80878,
-     "duracion_s": 95,
-     "url": "https://www.youtube.com/watch?v=UanuMT7RRDs",
-     "miniatura": "https://i.ytimg.com/vi/UanuMT7RRDs/maxresdefault.jpg"
+     "titulo": "Cuando el Cargo te Queda Grande",
+     "vistas": 11662,
+     "duracion_s": 53,
+     "url": "https://www.youtube.com/watch?v=wVIYTM9t0EU",
+     "miniatura": "https://i.ytimg.com/vi/wVIYTM9t0EU/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UC_EdUmpr28JX3xJTEXbuqPw",
+   "canal": "Mentalidad Millonaria - Isabel Jiménez",
+   "url": "https://www.youtube.com/channel/UC_EdUmpr28JX3xJTEXbuqPw",
+   "suscriptores": 6000,
+   "pais": "",
+   "n_virales_radar": 3,
+   "videos_analizados": 30,
+   "videos_por_semana": 26.2,
+   "pct_shorts": 100,
+   "duracion_media_largos_min": 0,
+   "duracion_media_shorts_s": 22,
+   "mediana_vistas": 18242.5,
+   "vistas_top": 831015,
+   "outlier_top": 45.6,
+   "engagement_medio": 0.0474,
+   "horas_publicacion": [
+    "15:00",
+    "12:00",
+    "16:00"
+   ],
+   "dias_publicacion": [
+    "sáb",
+    "dom",
+    "vie"
+   ],
+   "pct_titulos_con_numero": 0,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "¡DIOS salvó al hombre a través del  perro 🐕#protection #espiritualidad #diosesbueno #dios #god",
+     "vistas": 831015,
+     "duracion_s": 13,
+     "url": "https://www.youtube.com/watch?v=pisR7cYZ99Q",
+     "miniatura": "https://i.ytimg.com/vi/pisR7cYZ99Q/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¡DIOS nos enseña a amar a través de un perro!🐕#espiritualidad #protection #god #dios #diosteama #fe",
+     "vistas": 180278,
+     "duracion_s": 19,
+     "url": "https://www.youtube.com/watch?v=NiR9Yzt74Ws",
+     "miniatura": "https://i.ytimg.com/vi/NiR9Yzt74Ws/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¡DIOS nos enseña a amar a través del burro‼️ 🫏#espiritualidad #protection #dios #god #diosteama",
+     "vistas": 133622,
+     "duracion_s": 19,
+     "url": "https://www.youtube.com/watch?v=HgCEmd8IhaQ",
+     "miniatura": "https://i.ytimg.com/vi/HgCEmd8IhaQ/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¡DIOS ayuda a mujer a través de un perro!🐕#espiritualidad #protection #diosesamor #dios #god  #fe",
+     "vistas": 120391,
+     "duracion_s": 17,
+     "url": "https://www.youtube.com/watch?v=O-pMEbytULA",
+     "miniatura": "https://i.ytimg.com/vi/O-pMEbytULA/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¡DIOS ayuda al hombre a través de un perro‼️🐕#espiritualidad #protection #diosesbueno #dios #god #fe",
+     "vistas": 76325,
+     "duracion_s": 18,
+     "url": "https://www.youtube.com/watch?v=yqtt4L5NTRs",
+     "miniatura": "https://i.ytimg.com/vi/yqtt4L5NTRs/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCedPzyZyXdAU2Nnu1ZJ-M5w",
+   "canal": "ESENCIA FIRME ",
+   "url": "https://www.youtube.com/channel/UCedPzyZyXdAU2Nnu1ZJ-M5w",
+   "suscriptores": 3090,
+   "pais": "ES",
+   "n_virales_radar": 2,
+   "videos_analizados": 30,
+   "videos_por_semana": 8.8,
+   "pct_shorts": 73,
+   "duracion_media_largos_min": 5.1,
+   "duracion_media_shorts_s": 7,
+   "mediana_vistas": 3712.0,
+   "vistas_top": 103537,
+   "outlier_top": 27.9,
+   "engagement_medio": 0.0154,
+   "horas_publicacion": [
+    "08:00",
+    "16:00",
+    "12:00"
+   ],
+   "dias_publicacion": [
+    "vie",
+    "dom",
+    "mié"
+   ],
+   "pct_titulos_con_numero": 40,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "La familia cambia con los años",
+     "vistas": 103537,
+     "duracion_s": 7,
+     "url": "https://www.youtube.com/watch?v=YK5Y7vhwTm4",
+     "miniatura": "https://i.ytimg.com/vi/YK5Y7vhwTm4/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Qué esperaba mamá",
+     "vistas": 46892,
+     "duracion_s": 7,
+     "url": "https://www.youtube.com/watch?v=3pM6wY4ODKo",
+     "miniatura": "https://i.ytimg.com/vi/3pM6wY4ODKo/maxresdefault.jpg"
+    },
+    {
+     "titulo": "7 cosas que te quitan tiempo cada día",
+     "vistas": 37198,
+     "duracion_s": 7,
+     "url": "https://www.youtube.com/watch?v=4PYwDimvU8M",
+     "miniatura": "https://i.ytimg.com/vi/4PYwDimvU8M/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Pequeñas decepciones de la vida | Reflexiones",
+     "vistas": 13106,
+     "duracion_s": 7,
+     "url": "https://www.youtube.com/watch?v=X7x9l0ofqiI",
+     "miniatura": "https://i.ytimg.com/vi/X7x9l0ofqiI/maxresdefault.jpg"
+    },
+    {
+     "titulo": "7 cosas que pasan al conversar",
+     "vistas": 8726,
+     "duracion_s": 7,
+     "url": "https://www.youtube.com/watch?v=AixqyRcpMvc",
+     "miniatura": "https://i.ytimg.com/vi/AixqyRcpMvc/maxresdefault.jpg"
     }
    ]
   }
@@ -355,71 +211,79 @@
  "analisis": {
   "formulas_titulo": [
    {
-    "plantilla": "Haces algo cotidiano… y [consecuencia inesperada o peligrosa]",
+    "plantilla": "Cuánto/Cómo evolucionan [monto] en [plazo] invirtiendo [hábito]",
     "ejemplos": [
-     "Sacas dinero en el banco… y en la fila ya te eligieron para robarte",
-     "Vendes tu bici por internet… y el comprador te vacía la tarjeta",
-     "Pides un préstamo por app… y tu foto llega a todos tus contactos"
+     "Cuánto tendrías a los 67 invirtiendo 200€ al mes",
+     "Cómo evolucionan 10.000€ en 10 años",
+     "3 inversores, 10.000 $ y 26 años: ¿quién ganó?"
     ]
    },
    {
-    "plantilla": "¡Por esto / Así [grupo hace algo curioso]! 😱 + emoji temático",
+    "plantilla": "Pregunta directa o definición exprés con promesa de rapidez",
     "ejemplos": [
-     "¡Estas Ramas de Madera se Convierten en Dinero! 😱",
-     "¡Por Esto Envuelven la Hierba Seca en Plástico! 😱",
-     "¡Así Cosechan el Café de Forma Inteligente! 😱☕"
+     "Qué es un ETF? En 30 segundos",
+     "Cómo empezar a ahorrar e invertir desde 0",
+     "Formas sencillas de dejar de vivir al día"
     ]
    },
    {
-    "plantilla": "[Personaje] hace [decisión de dinero] y termina [resultado absurdo]",
+    "plantilla": "Contraste simple entre dos opciones o emociones",
     "ejemplos": [
-     "Peter gana la lotería, pero se queda sin un peso",
-     "Los Griffin despilfarran toda su fortuna y terminan en la calle",
-     "Peter hipoteca la casa para comprar miles de boletos de lotería"
+     "Ahorro vs Inversión",
+     "Cuando sube, todos quieren entrar. Cuando baja, nadie.",
+     "Salirse cuando cae la bolsa"
     ]
    },
    {
-    "plantilla": "¿Quieres [deseo] sin [obstáculo]? / N ejercicios para [zona] en casa",
+    "plantilla": "Alerta emocional con mayúsculas, exclamación y hashtags de fe (Isabel Jiménez)",
     "ejemplos": [
-     "¿Quieres aumentar los glúteos y reducir la pancita sin salir de casa?",
-     "¡4 ejercicios para trabajar el abdomen y los glúteos sin salir de casa!",
-     "¡Solo 10 minutitos al día para trabajar los glúteos sin salir de casa!"
+     "¡DIOS protegió a la mujer a través de un perro‼️",
+     "¡DIOS salvó a mujer de un robo‼️",
+     "¡DIOS envía a sus ángeles para protegerte‼️"
+    ]
+   },
+   {
+    "plantilla": "[Número] señales/patrones/trucos de [tema psicológico] (Esencia Firme)",
+    "ejemplos": [
+     "3 señales de una relación sana",
+     "6 trucos de psicología que te voy a demostrar ahora mismo",
+     "Manipulación narcisista: 5 patrones ocultos"
     ]
    }
   ],
-  "formato_y_cadencia": "Todo es Short vertical (90-100%), con volumen alto: 4 a 23 videos por semana. Lo que más vistas da es el gancho de amenaza o curiosidad en la primera línea (medianas de 21 mil a 92 mil vistas con canales de 10 a 36 mil suscriptores, así que el alcance no depende del tamaño del canal). Hay outliers fuertes de 10 a 20 veces la mediana, señal de que un solo gancho acertado explota. El engagement real ronda 2-4% en tres canales, y el canal de Edu Hub, con 0.04%, atrae vistas pero no gente que se quede. Horarios repetidos: mañana (07:00-09:00) y tarde (14:00-16:00); días jueves a sábado. Solo Carlos Finanzas hace largos (42 min de media) y su Short es casi todo un letrero de «Sígueme en IG», sin gancho.",
-  "como_venden": "Casi nadie vende de frente. Lo Que No Ves, el único con oferta clara (17% de sus videos), apunta a comunidad, curso y mentoría con cierre por WhatsApp. Carlos Finanzas solo empuja a su Instagram, y su curso aparece en un 10%. Griffin Xpress, Edu Hub y Ju_ no venden nada: monetizan con alcance. Patrón: primero captan atención con miedo o curiosidad, y el cierre es una derivación a otra plataforma, no una oferta en el video.",
-  "hueco": "Nadie habla de dinero como hábito o conversación. El miedo domina (estafas, robos, accidentes), el dinero aparece como suerte o espectáculo (lotería, millonarios, trabajos curiosos) y lo útil está ausente: cero títulos sobre ahorro, gastos pequeños, hablar de plata en pareja o en familia. Tampoco hay un cierre con acción mínima («Reto de hoy») ni un personaje con voz propia en finanzas cotidianas: Carlos Finanzas tiene el nicho pero sin contenido ni gancho. Tenemos libre el terreno de dinero cercano, sin promesas ni trading, con tono de amigo.",
+  "formato_y_cadencia": "Todo es Short vertical (100% en dos canales, 73% en el tercero) y publican a diario o casi: 6 a 26 videos por semana. Las horas repetidas son mediodía y primera hora de la tarde (12:00 a 16:00), con fines de semana fuertes (sáb y dom) y algo de 08:00. Con cadencia alta y series repetitivas, la mediana de vistas es 1.500 en el canal de inversión, 3.700 en el de psicología y 18.200 en el de contenido espiritual; el hit más grande llega a 28 a 46 veces la mediana, así que un solo Short puede romper la curva. Solo Esencia Firme mezcla largos de unos 5 min. El canal de inversión engancha con números concretos (23% de títulos con cifra) y el espiritual con emoción y repetición de una misma fórmula.",
+  "como_venden": "Nadie vende nada: 0% de videos con oferta, sin enlaces, plataformas ni productos detectados. Todos hacen audiencia pura y cierran con el contenido, sin llamada a la acción comercial visible. Para nosotros eso significa que el terreno está libre para construir confianza primero y cerrar con una invitación suave (el libro «Café con Propósito») sin empujar.",
+  "hueco": "Nadie conecta el dinero con el hábito y la conversación personal. Invierte con Cabeza mezcla números con política partidista, y los otros dos hablan de fe y psicología sin tocar el bolsillo. Falta el dinero cotidiano contado con calidez, un reto concreto de menos de 5 minutos al final y la mirada de coach (tu relación con el dinero, no el truco). Tampoco hay series de largos cortos sobre hábitos financieros ni un cierre accionable que invite a comentar.",
   "plan_replica": [
-   "Días 1-3: Graba 6 Shorts de 30-40 segundos con la plantilla «Haces algo cotidiano… y consecuencia», pero con dinero de la vida real (el cafecito diario, la tarjeta, el 15 del mes), tono Germancho y Reto de hoy al final.",
-   "Días 4-7: Publica 1 Short diario en horario de mañana (08:00) o tarde (15:00), jueves a sábado como prioridad, y anota qué gancho (miedo, curiosidad o espejo) saca más vistas y comentarios.",
-   "Días 8-10: Haz 3 Shorts de «Por esto…/Así…» adaptados a hábitos de dinero de la gente común (cuaderno de gastos, sobre del mes), con el emoji de la taza como sello visual.",
-   "Días 10-12: Usa cada comentario al Reto de hoy como material: responde con un Short corto que cite la mejor respuesta, para subir engagement real más allá de las vistas.",
-   "Días 13-14: Sube 1 video largo de 8-10 minutos, «Café con Propósito: tu conversación con el dinero», con 3 retos acumulados; revisa qué Short tuvo más retención y repite su gancho. Cierra con una invitación suave a los libros, sin empujar."
+   "Días 1 a 3: grabar 10 Shorts con la plantilla de monto + plazo + hábito (ejemplo: cuánto sumas guardando el valor de un café al día) y cerrar todos con un Reto de hoy de menos de 5 minutos.",
+   "Publicar a diario, 7 Shorts por semana, en 12:00 y 16:00, con refuerzo sábado y domingo, que es donde coinciden los tres competidores.",
+   "Días 4 a 7: lanzar la serie fija Dinero en una taza con formato repetible (contraste tipo Gastar vs Guardar, o definición en 30 segundos) para ganar reconocimiento y probar cuál plantilla despega.",
+   "Semana 2: subir 2 videos largos de 5 a 6 minutos sobre hábitos y conversaciones con el dinero, y usar 3 Shorts como avance de cada uno, algo que ningún competidor hace.",
+   "Cierre de semana 2: revisar qué Short duplicó la mediana, replicar su fórmula 3 veces y añadir una invitación suave a «Café con Propósito» en el comentario fijado, sin vender de frente."
   ],
   "titulos_propuestos": [
    {
-    "titulo": "Pagas el cafecito con tarjeta cada mañana… y a fin de mes no sabes a dónde se fue tu plata ☕",
+    "titulo": "Cuánto tendrías en 5 años guardando lo que cuesta un café al día",
     "formato": "short"
    },
    {
-    "titulo": "Cobras tu quincena… y el día 3 ya no queda nada: esto es lo que pasó en realidad",
+    "titulo": "Ahorrar vs gastar: lo que tu taza dice de tu relación con el dinero",
     "formato": "short"
    },
    {
-    "titulo": "¡Por esto guardar tus recibos en un cuaderno cambia tu mes! 😮☕",
+    "titulo": "3 hábitos con el dinero que tu yo de dentro de 10 años te agradece",
     "formato": "short"
    },
    {
-    "titulo": "Le prestas plata a un amigo… y la amistad se enfría sin que nadie diga nada",
+    "titulo": "Cómo hablar de dinero con tu pareja sin discutir (Reto de hoy)",
     "formato": "short"
    },
    {
-    "titulo": "¿Quieres ordenar tu plata sin apps ni hojas de cálculo? 5 minutos y una taza",
+    "titulo": "Qué es un presupuesto? Explicado en 30 segundos con una taza de café",
     "formato": "short"
    },
    {
-    "titulo": "Tu conversación con el dinero: por qué evitarla te cuesta más que hablarla (Reto de hoy incluido)",
+    "titulo": "Dejar de vivir al día: el cuaderno de 5 minutos que ordena tu dinero",
     "formato": "largo"
    }
   ]

@@ -28,20 +28,37 @@
   "cta": "💛 ¿Quieres trabajar esto con acompañamiento? Mentoría ∀normal (salud · dinero · amor): {ENLACE_ANORMAL}\n☕ Para equipos y empresas: Programa de Liderazgo Café con Propósito: {ENLACE_CAFE}",
   "handle": ""
  },
- "generado": "2026-11-28T16:56:19Z",
- "cuota_usada": 1643,
+ "generado": "2026-11-29T17:00:32Z",
+ "cuota_usada": 1655,
  "resumen": {
-  "candidatos": 771,
-  "validos": 265,
-  "descartados_relevancia": 98,
-  "canales_en_rango": 65,
-  "canales_aprobados": 2,
+  "candidatos": 763,
+  "validos": 279,
+  "descartados_relevancia": 99,
+  "canales_en_rango": 75,
+  "canales_aprobados": 3,
   "videos": 0,
   "con_promocion": 0,
   "fuertes": 0
  },
  "videos": [],
  "canales": [
+  {
+   "canal_id": "UCXyix2vTiatRV8xx0-2IY1A",
+   "canal": "Invierte con Cabeza",
+   "url": "https://www.youtube.com/channel/UCXyix2vTiatRV8xx0-2IY1A",
+   "pais": "",
+   "suscriptores": 1000,
+   "videos_totales": 76,
+   "vistas_totales": 291186,
+   "creado": "2023-10-09",
+   "mediana_vistas_recientes": 1525,
+   "videos_por_semana": 6.7,
+   "pct_shorts": 0.96,
+   "duracion_media_s": 34,
+   "n_virales": 4,
+   "ratio_viral": 12,
+   "analizado": "2026-11-29T17:00:32Z"
+  },
   {
    "canal_id": "UC_EdUmpr28JX3xJTEXbuqPw",
    "canal": "Mentalidad Millonaria - Isabel Jiménez",
@@ -60,21 +77,21 @@
    "analizado": "2026-11-27T18:15:05Z"
   },
   {
-   "canal_id": "UC51ZNEK_rmlK3nIRx_n1v3g",
-   "canal": "Ju_",
-   "url": "https://www.youtube.com/channel/UC51ZNEK_rmlK3nIRx_n1v3g",
-   "pais": "BR",
-   "suscriptores": 17600,
-   "videos_totales": 48,
-   "vistas_totales": 2914563,
-   "creado": "2025-01-07",
-   "mediana_vistas_recientes": 23363,
-   "videos_por_semana": 6.0,
-   "pct_shorts": 0.28,
-   "duracion_media_s": 69,
+   "canal_id": "UCedPzyZyXdAU2Nnu1ZJ-M5w",
+   "canal": "ESENCIA FIRME ",
+   "url": "https://www.youtube.com/channel/UCedPzyZyXdAU2Nnu1ZJ-M5w",
+   "pais": "ES",
+   "suscriptores": 3090,
+   "videos_totales": 466,
+   "vistas_totales": 5539303,
+   "creado": "2026-05-15",
+   "mediana_vistas_recientes": 3869,
+   "videos_por_semana": 8.3,
+   "pct_shorts": 0.76,
+   "duracion_media_s": 81,
    "n_virales": 2,
    "ratio_viral": 12,
-   "analizado": "2026-11-22T16:19:33Z"
+   "analizado": "2026-11-29T17:00:32Z"
   }
  ]
 }
