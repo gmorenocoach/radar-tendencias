@@ -1,0 +1,75 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H005F70E8,&H00FFFFFF,&H00201A16,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.01,Sub,,0,0,0,,{\k22}EN {\k23}ESTA {\k56}COCINA,
+Dialogue: 0,0:00:01.01,0:00:01.93,Sub,,0,0,0,,{\k38}CADA {\k29}OLLA {\k24}TIENE
+Dialogue: 0,0:00:01.93,0:00:03.17,Sub,,0,0,0,,{\k15}SU {\k50}SILUETA {\k59}DIBUJADA
+Dialogue: 0,0:00:03.17,0:00:04.18,Sub,,0,0,0,,{\k10}EN {\k12}LA {\k79}PARED.
+Dialogue: 0,0:00:04.18,0:00:05.06,Sub,,0,0,0,,{\k45}CUENTAN {\k16}QUE {\k27}ESTO
+Dialogue: 0,0:00:05.06,0:00:06.17,Sub,,0,0,0,,{\k38}PASÓ {\k15}EN {\k57}CAMBRIDGE,
+Dialogue: 0,0:00:06.17,0:00:08.13,Sub,,0,0,0,,{\k111}MASSACHUSETTS. {\k30}ALLÍ {\k55}VIVÍAN
+Dialogue: 0,0:00:08.13,0:00:09.60,Sub,,0,0,0,,{\k30}PAUL {\k55}CHILD, {\k63}PINTOR
+Dialogue: 0,0:00:09.60,0:00:10.72,Sub,,0,0,0,,{\k13}Y {\k85}FOTÓGRAFO, {\k14}Y
+Dialogue: 0,0:00:10.72,0:00:12.77,Sub,,0,0,0,,{\k13}SU {\k63}ESPOSA, {\k130}JULIA.
+Dialogue: 0,0:00:12.77,0:00:14.13,Sub,,0,0,0,,{\k51}JULIA, {\k38}SEGÚN {\k46}CONTÓ
+Dialogue: 0,0:00:14.13,0:00:15.05,Sub,,0,0,0,,{\k9}EN {\k20}SUS {\k63}MEMORIAS,
+Dialogue: 0,0:00:15.05,0:00:16.75,Sub,,0,0,0,,{\k51}CASI {\k20}NO {\k100}COCINABA.
+Dialogue: 0,0:00:16.75,0:00:17.28,Sub,,0,0,0,,{\k29}HASTA {\k12}QUE {\k12}SE
+Dialogue: 0,0:00:17.28,0:00:18.16,Sub,,0,0,0,,{\k35}MUDÓ {\k8}A {\k45}PARÍS,
+Dialogue: 0,0:00:18.16,0:00:20.28,Sub,,0,0,0,,{\k21}EN {\k177}1948, {\k15}Y
+Dialogue: 0,0:00:20.28,0:00:20.92,Sub,,0,0,0,,{\k12}SE {\k46}METIÓ {\k6}A
+Dialogue: 0,0:00:20.92,0:00:21.98,Sub,,0,0,0,,{\k65}ESTUDIAR {\k23}EN {\k17}LE
+Dialogue: 0,0:00:21.98,0:00:23.51,Sub,,0,0,0,,{\k42}CORDON {\k67}BLEU. {\k44}PASARON
+Dialogue: 0,0:00:23.51,0:00:24.50,Sub,,0,0,0,,{\k19}LOS {\k70}AÑOS. {\k10}Y
+Dialogue: 0,0:00:24.50,0:00:25.65,Sub,,0,0,0,,{\k6}A {\k19}LOS {\k91}49,
+Dialogue: 0,0:00:25.65,0:00:28.10,Sub,,0,0,0,,{\k17}EN {\k185}1961, {\k43}PUBLICÓ
+Dialogue: 0,0:00:28.10,0:00:29.39,Sub,,0,0,0,,{\k22}CON {\k27}DOS {\k80}COAUTORAS
+Dialogue: 0,0:00:29.39,0:00:30.82,Sub,,0,0,0,,{\k23}UN {\k36}LIBRO {\k85}ENORME:
+Dialogue: 0,0:00:30.82,0:00:31.99,Sub,,0,0,0,,{\k65}MASTERING {\k16}THE {\k35}ART
+Dialogue: 0,0:00:31.99,0:00:33.36,Sub,,0,0,0,,{\k17}OF {\k33}FRENCH {\k87}COOKING.
+Dialogue: 0,0:00:33.36,0:00:34.77,Sub,,0,0,0,,{\k28}UNA {\k59}COCINERA {\k55}TARDÍA,
+Dialogue: 0,0:00:34.77,0:00:35.48,Sub,,0,0,0,,{\k21}CON {\k16}UN {\k34}LIBRO
+Dialogue: 0,0:00:35.48,0:00:37.06,Sub,,0,0,0,,{\k102}GIGANTE. {\k14}Y {\k42}MIENTRAS
+Dialogue: 0,0:00:37.06,0:00:38.22,Sub,,0,0,0,,{\k21}ELLA {\k69}COCINABA, {\k27}PAUL
+Dialogue: 0,0:00:38.22,0:00:39.31,Sub,,0,0,0,,{\k29}TOMÓ {\k11}UN {\k70}MARCADOR
+Dialogue: 0,0:00:39.31,0:00:40.01,Sub,,0,0,0,,{\k15}Y {\k42}DIBUJÓ {\k13}EL
+Dialogue: 0,0:00:40.01,0:00:41.09,Sub,,0,0,0,,{\k53}CONTORNO {\k14}DE {\k41}CADA
+Dialogue: 0,0:00:41.09,0:00:41.90,Sub,,0,0,0,,{\k38}OLLA {\k14}Y {\k29}CADA
+Dialogue: 0,0:00:41.90,0:00:42.62,Sub,,0,0,0,,{\k50}SARTÉN {\k10}EN {\k12}LA
+Dialogue: 0,0:00:42.62,0:00:43.85,Sub,,0,0,0,,{\k78}PARED. {\k24}PARA {\k21}QUE
+Dialogue: 0,0:00:43.85,0:00:44.86,Sub,,0,0,0,,{\k37}TODO {\k48}TUVIERA {\k16}SU
+Dialogue: 0,0:00:44.86,0:00:46.49,Sub,,0,0,0,,{\k85}SITIO. {\k45}HOY {\k32}ESA
+Dialogue: 0,0:00:46.49,0:00:47.30,Sub,,0,0,0,,{\k51}COCINA, {\k16}CON {\k14}LAS
+Dialogue: 0,0:00:47.30,0:00:48.38,Sub,,0,0,0,,{\k53}SILUETAS {\k12}DE {\k43}PAUL,
+Dialogue: 0,0:00:48.38,0:00:48.99,Sub,,0,0,0,,{\k37}ESTÁ {\k12}EN {\k13}EL
+Dialogue: 0,0:00:48.99,0:00:50.14,Sub,,0,0,0,,{\k50}MUSEO {\k56}NACIONAL {\k9}DE
+Dialogue: 0,0:00:50.14,0:00:51.44,Sub,,0,0,0,,{\k50}HISTORIA {\k62}AMERICANA {\k19}DEL
+Dialogue: 0,0:00:51.44,0:00:54.17,Sub,,0,0,0,,{\k222}SMITHSONIAN. {\k14}LA {\k37}COCINA
+Dialogue: 0,0:00:54.17,0:00:54.79,Sub,,0,0,0,,{\k12}QUE {\k40}CAMBIÓ {\k10}LA
+Dialogue: 0,0:00:54.79,0:00:55.41,Sub,,0,0,0,,{\k38}COCINA {\k13}DE {\k12}UN
+Dialogue: 0,0:00:55.41,0:00:56.48,Sub,,0,0,0,,{\k51}PAÍS {\k14}LA {\k42}ORDENÓ
+Dialogue: 0,0:00:56.48,0:00:57.35,Sub,,0,0,0,,{\k13}UN {\k56}ESPOSO {\k19}CON
+Dialogue: 0,0:00:57.35,0:00:58.30,Sub,,0,0,0,,{\k9}UN {\k74}MARCADOR, {\k12}Y
+Dialogue: 0,0:00:58.30,0:00:59.40,Sub,,0,0,0,,{\k9}EL {\k53}MUSEO {\k46}GUARDA
+Dialogue: 0,0:00:59.40,0:01:00.99,Sub,,0,0,0,,{\k36}AMBAS {\k109}COSAS. {\k14}A
+Dialogue: 0,0:01:00.99,0:01:02.01,Sub,,0,0,0,,{\k51}VECES {\k41}AMAR {\k10}ES
+Dialogue: 0,0:01:02.01,0:01:03.15,Sub,,0,0,0,,{\k45}DIBUJAR {\k12}EL {\k57}CONTORNO
+Dialogue: 0,0:01:03.15,0:01:03.61,Sub,,0,0,0,,{\k22}PARA {\k11}QUE {\k14}EL
+Dialogue: 0,0:01:03.61,0:01:04.47,Sub,,0,0,0,,{\k35}SUEÑO {\k17}DEL {\k34}OTRO
+Dialogue: 0,0:01:04.47,0:01:06.17,Sub,,0,0,0,,{\k43}TENGA {\k35}DÓNDE {\k92}COLGARSE.
+Dialogue: 0,0:01:06.17,0:01:07.01,Sub,,0,0,0,,{\k31}¿SI {\k14}TU {\k40}PAREJA
+Dialogue: 0,0:01:07.01,0:01:08.03,Sub,,0,0,0,,{\k52}EMPIEZA {\k14}UN {\k36}SUEÑO
+Dialogue: 0,0:01:08.03,0:01:08.86,Sub,,0,0,0,,{\k6}A {\k23}LOS {\k53}40,
+Dialogue: 0,0:01:08.86,0:01:10.19,Sub,,0,0,0,,{\k13}LE {\k67}DICES {\k53}VAMOS
+Dialogue: 0,0:01:10.19,0:01:11.45,Sub,,0,0,0,,{\k10}O {\k96}SEGURO? {\k19}TE
+Dialogue: 0,0:01:11.45,0:01:13.78,Sub,,0,0,0,,{\k57}LEO. {\k110}SUSCRÍBETE: {\k66}MAÑANA
+Dialogue: 0,0:01:13.78,0:01:15.33,Sub,,0,0,0,,{\k37}HAY {\k25}OTRA {\k92}HISTORIA.

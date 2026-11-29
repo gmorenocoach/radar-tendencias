@@ -1,0 +1,116 @@
+{
+ "titulo": "Dibujó cada olla en la pared y acabó en un museo",
+ "titulos_alternativos": [
+  "Pintó el contorno de cada sartén a una cocinera sin estrenar",
+  "Marcó cada olla en la pared… y su cocina entró al Smithsonian"
+ ],
+ "descripcion": "En una cocina de Cambridge, cada olla tiene su silueta dibujada en la pared. Quien la dibujó fue Paul Child, esposo de Julia, que casi no cocinaba antes de mudarse a París. Una historia pequeña sobre cómo se acompaña un sueño ajeno.\nFuente: Julia Child, «My Life in France» (2006); Smithsonian National Museum of American History.\nSi tu pareja empieza un sueño a los 40, ¿le dices vamos o seguro?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#amor",
+  "#pareja",
+  "#juliachild",
+  "#vinculos"
+ ],
+ "miniatura": {
+  "texto": "CADA OLLA, SU SILUETA",
+  "emocion": "sorpresa",
+  "objeto": "olla dibujada con marcador en un tablero de pared",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "En esta cocina, cada olla tiene su silueta dibujada en la pared.",
+   "emocion": "curiosidad",
+   "objeto": "tablero de pared con siluetas de ollas",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista character pointing at a kitchen pegboard with outlines of pots and pans",
+   "broll": "pegboard pots pans",
+   "segundos": 4,
+   "broll_fuente": "fbb1d2b0845f4f11.mp4"
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que esto pasó en Cambridge, Massachusetts. Allí vivían Paul Child, pintor y fotógrafo, y su esposa, Julia.",
+   "emocion": "calidez",
+   "objeto": "cocina vintage",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista waving in a cozy vintage kitchen, warm light",
+   "broll": "vintage kitchen utensils",
+   "segundos": 9,
+   "broll_fuente": "06cf4934117b68e5.mp4"
+  },
+  {
+   "n": 3,
+   "texto": "Julia, según contó en sus memorias, casi no cocinaba. Hasta que se mudó a París, en 1948, y se metió a estudiar en Le Cordon Bleu.",
+   "emocion": "asombro",
+   "objeto": "escuela de cocina en París",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with arms open in front of a Paris cooking school facade, 1948 mood",
+   "broll": "Paris cooking school",
+   "segundos": 14,
+   "broll_fuente": "c16a92992540ab54.mp4"
+  },
+  {
+   "n": 4,
+   "texto": "Pasaron los años. Y a los 49, en 1961, publicó con dos coautoras un libro enorme: Mastering the Art of French Cooking. Una cocinera tardía, con un libro gigante.",
+   "emocion": "tension",
+   "objeto": "libro de cocina grueso",
+   "pose": "escalera",
+   "prompt_visual": "cartoon barista climbing a staircase of cookbooks, determined expression",
+   "broll": "vintage cookbook pages",
+   "segundos": 11,
+   "broll_fuente": "83b13ac7d494dd13.mp4"
+  },
+  {
+   "n": 5,
+   "texto": "Y mientras ella cocinaba, Paul tomó un marcador y dibujó el contorno de cada olla y cada sartén en la pared. Para que todo tuviera su sitio.",
+   "emocion": "ternura",
+   "objeto": "marcador y silueta de sartén",
+   "pose": "agachado",
+   "prompt_visual": "cartoon barista crouching drawing a marker outline of a pan on a wall",
+   "broll": "pegboard pots pans",
+   "segundos": 9,
+   "broll_fuente": "400f30d634a8a8cc.mp4"
+  },
+  {
+   "n": 6,
+   "texto": "Hoy esa cocina, con las siluetas de Paul, está en el Museo Nacional de Historia Americana del Smithsonian. La cocina que cambió la cocina de un país la ordenó un esposo con un marcador, y el museo guarda ambas cosas.",
+   "emocion": "sorpresa",
+   "objeto": "cocina expuesta en museo",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista jumping in surprise inside a museum hall with a kitchen exhibit",
+   "broll": "Smithsonian museum exhibit",
+   "segundos": 10,
+   "broll_fuente": "36ed7056d68b1f80.mp4"
+  },
+  {
+   "n": 7,
+   "texto": "A veces amar es dibujar el contorno para que el sueño del otro tenga dónde colgarse. ¿Si tu pareja empieza un sueño a los 40, le dices vamos o seguro? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting on a stool with two coffee cups, warm smile, inviting gesture",
+   "broll": "couple cooking together",
+   "segundos": 10,
+   "broll_fuente": "cbb7f8eb0bc1f85a.mp4"
+  }
+ ],
+ "pregunta_final": "¿Vamos o seguro? Te leo.",
+ "reto_de_hoy": "¿Vamos o seguro? Te leo.",
+ "ganchos_alternativos": [
+  "Un hombre dibujó a mano cada olla de su cocina. Hoy esa pared está en un museo.",
+  "Esta pared no tiene cuadros. Tiene siluetas de sartenes… y una historia de amor.",
+  "Una cocinera tardía, un marcador y una pared: así empezó algo que hoy está en el Smithsonian."
+ ],
+ "palabras": 189,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "amor-dibujocadaollaenlaparedy",
+ "visual": "broll"
+}

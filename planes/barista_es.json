@@ -600,7 +600,10 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261129-barista_es-se-metio-un-tubo-por-el-brazo-hasta-el-corazon-y-l",
+   "resultado": "ok 248s",
+   "producido_en": "2026-11-29T18:27:42"
   },
   {
    "id": "barista_es-20261202-S",

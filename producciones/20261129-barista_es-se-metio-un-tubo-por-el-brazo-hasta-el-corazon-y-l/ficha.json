@@ -1,0 +1,34 @@
+{
+ "fuente": {
+  "tema": "Se metió un tubo por el brazo hasta el corazón… y lo despidieron",
+  "historia_id": "salud-semetiountuboporelbrazoh",
+  "fuente_historia": "Nobel Prize (Medicina 1956, nobelprize.org); Wikipedia: Werner Forssmann"
+ },
+ "historia": {
+  "titulo": "Se metió un tubo por el brazo hasta el corazón… y lo despidieron",
+  "hecho": "En 1929, en un hospital de Eberswalde (Alemania), un joven médico de 25 años, Werner Forssmann, creía que se podía llegar al corazón con un catéter fino a través de una vena. Sus superiores no lo permitieron. Entonces lo hizo con su propio brazo, con anestesia local. Caminó hasta la sala de rayos X y se tomó una radiografía que mostraba el tubo dentro de su corazón. Publicó el caso ese mismo año. La comunidad médica lo criticó, y su carrera quedó frenada durante años. En 1956 compartió el Nobel de Medicina con André Cournand y Dickinson Richards.",
+  "giro": "Lo que lo hizo perder oportunidades terminó siendo la base del cateterismo cardíaco y le dio un Nobel.",
+  "fuente": "Nobel Prize (Medicina 1956, nobelprize.org); Wikipedia: Werner Forssmann",
+  "certeza": "alta",
+  "conexion_eje": "Muchas ideas que hoy cuidan corazones fueron al principio una locura mal vista.",
+  "gancho": "Este médico se metió un tubo por el brazo hasta su propio corazón.",
+  "pregunta_binaria": "¿Valentía admirable o imprudencia que nadie debería imitar?",
+  "broll": [
+   "vintage x-ray room",
+   "human heart anatomy",
+   "1920s hospital"
+  ],
+  "id": "salud-semetiountuboporelbrazoh",
+  "eje": "salud",
+  "usada": false,
+  "creada": "2026-11-12"
+ },
+ "adn": {
+  "tema_central": "En 1929, en un hospital de Eberswalde (Alemania), un joven médico de 25 años, Werner Forssmann, creía que se podía llegar al corazón con un catéter fino a través de una vena. Sus superiores no lo permitieron. Entonces lo hizo con su propio brazo, con anestesia local. Caminó hasta la sala de rayos X y se tomó una radiografía que mostraba el tubo dentro de su corazón. Publicó el caso ese mismo año. La comunidad médica lo criticó, y su carrera quedó frenada durante años. En 1956 compartió el Nobel de Medicina con André Cournand y Dickinson Richards.",
+  "tipo_de_gancho": "historia",
+  "gancho_primeros_segundos": "Este médico se metió un tubo por el brazo hasta su propio corazón.",
+  "emocion_dominante": "sorpresa",
+  "formula_del_titulo": "[figura] + [acción extrema] + a + [persona] + [acción cotidiana]… + giro",
+  "por_que_funciona": "historia real con giro y pregunta binaria"
+ }
+}

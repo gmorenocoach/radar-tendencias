@@ -577,7 +577,10 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261129-equilibrate_es-dibujo-cada-olla-en-la-pared-y-acabo-en-un-museo",
+   "resultado": "ok 203s",
+   "producido_en": "2026-11-29T18:23:33"
   },
   {
    "id": "equilibrate_es-20261201-V",

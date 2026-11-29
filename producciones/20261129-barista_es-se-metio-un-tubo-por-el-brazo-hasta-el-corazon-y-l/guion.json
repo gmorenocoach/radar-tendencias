@@ -1,0 +1,116 @@
+{
+ "titulo": "Se metió un tubo por el brazo hasta el corazón… y lo despidieron",
+ "titulos_alternativos": [
+  "Lo despidieron por mirarse el corazón con un tubo… y ganó un Nobel",
+  "Se puso un tubo en el brazo hasta el corazón… y le dieron un Nobel"
+ ],
+ "descripcion": "En 1929, un joven médico alemán hizo algo que sus jefes le habían prohibido, y lo hizo con su propio cuerpo. Cuentan que la comunidad médica lo criticó durante años... pero la historia tenía otro final.\nFuente: Nobel Prize (Medicina 1956, nobelprize.org); Wikipedia: Werner Forssmann.\n¿Valentía admirable o imprudencia que nadie debería imitar?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#salud",
+  "#medicina",
+  "#corazon",
+  "#nobel"
+ ],
+ "miniatura": {
+  "texto": "TUBO AL CORAZÓN",
+  "emocion": "sorpresa",
+  "objeto": "radiografía de un corazón con un catéter",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Este médico se metió un tubo por el brazo hasta su propio corazón.",
+   "emocion": "sorpresa",
+   "objeto": "taza de café humeante",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise next to a steaming coffee cup, warm cafe background",
+   "broll": "human heart anatomy",
+   "segundos": 3,
+   "broll_fuente": "560a34b49f4dc9e0.mp4"
+  },
+  {
+   "n": 2,
+   "texto": "Sírvete un café, que esto pasó en 1929, en un hospital de Eberswalde, en Alemania. Cuentan que ahí trabajaba Werner Forssmann, un médico de apenas 25 años, con una idea que a muchos les sonaba a locura.",
+   "emocion": "calma",
+   "objeto": "cuaderno y taza sobre una mesa",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting on a stool with cups, vintage 1920s German hospital sketch behind him",
+   "broll": "1920s hospital",
+   "segundos": 10,
+   "broll_fuente": "c627c8d9fdbd1476.mp4"
+  },
+  {
+   "n": 3,
+   "texto": "Él creía que se podía llegar al corazón con un tubo muy fino, entrando por una vena del brazo. Se lo propuso a sus superiores. Y ellos le dijeron que no. Así, sin más.",
+   "emocion": "curiosidad",
+   "objeto": "cuaderno con un dibujo de una vena",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a notebook sketch of an arm and a thin tube, soft vintage tones",
+   "broll": "vintage medical laboratory",
+   "segundos": 8,
+   "broll_fuente": "c33046e4575d8158.mp4"
+  },
+  {
+   "n": 4,
+   "texto": "Pero Werner no se quedó en la duda. Con anestesia local, lo hizo en su propio brazo. Cuentan que, con el tubo ya adentro, se levantó y caminó hasta la sala de rayos X.",
+   "emocion": "tension",
+   "objeto": "escalera hacia la sala de rayos X",
+   "pose": "escalera",
+   "prompt_visual": "cartoon barista climbing a staircase toward a glowing door marked X-ray, dramatic warm lighting",
+   "broll": "vintage x-ray room",
+   "segundos": 10,
+   "broll_fuente": "9cc8ae4f072b2013.mp4"
+  },
+  {
+   "n": 5,
+   "texto": "Y allí se tomó una radiografía. Ahí estaba: el tubo, dentro de su corazón. Publicó el caso ese mismo año. Y la comunidad médica lo criticó. Su carrera quedó frenada durante años.",
+   "emocion": "tristeza",
+   "objeto": "radiografía sobre la mesa",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon barista lying down sadly beside a large x-ray image, muted colors, cold hospital light",
+   "broll": "old x-ray film",
+   "segundos": 10,
+   "broll_fuente": "d8f69e2c51ac7cf7.mp4"
+  },
+  {
+   "n": 6,
+   "texto": "Lo que lo hizo perder oportunidades terminó siendo la base del cateterismo cardíaco. En 1956 compartió el Nobel de Medicina con André Cournand y Dickinson Richards.",
+   "emocion": "alegria",
+   "objeto": "medalla del Nobel junto a una taza",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with open arms celebrating, golden medal and coffee cup on a table, bright warm light",
+   "broll": "Nobel Prize medal",
+   "segundos": 9,
+   "broll_fuente": "7ba6ed4c8c34d09a.mp4"
+  },
+  {
+   "n": 7,
+   "texto": "Muchas ideas que hoy cuidan corazones fueron, al principio, una locura mal vista. ¿Valentía admirable o imprudencia que nadie debería imitar? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calma",
+   "objeto": "taza de café con corazón en la espuma",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista waving goodbye holding a coffee cup with a heart in the foam, cozy cafe background",
+   "broll": "coffee cup steam",
+   "segundos": 10,
+   "broll_fuente": "9da4e8b1842b64eb.mp4"
+  }
+ ],
+ "pregunta_final": "¿Valentía admirable o imprudencia que nadie debería imitar?",
+ "reto_de_hoy": "¿Valentía admirable o imprudencia que nadie debería imitar?",
+ "ganchos_alternativos": [
+  "Lo despidieron por probar una idea con su propio corazón.",
+  "En 1929, un médico hizo lo que sus jefes le prohibieron: con su propio cuerpo.",
+  "Nadie le creyó, así que se usó a sí mismo como paciente."
+ ],
+ "palabras": 204,
+ "canal": "barista",
+ "color": "#6F4E37",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-semetiountuboporelbrazoh",
+ "visual": "broll"
+}
