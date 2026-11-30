@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H00374E6F,&H00FFFFFF,&H00201A16,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.18,Sub,,0,0,0,,{\k34}TRES {\k56}HERMANAS {\k29}DABAN
+Dialogue: 0,0:00:01.18,0:00:02.01,Sub,,0,0,0,,{\k49}VUELTAS {\k10}A {\k23}UNA
+Dialogue: 0,0:00:02.01,0:00:03.18,Sub,,0,0,0,,{\k34}MESA {\k27}CADA {\k57}NOCHE,
+Dialogue: 0,0:00:03.18,0:00:04.02,Sub,,0,0,0,,{\k55}HABLANDO {\k10}DE {\k19}SUS
+Dialogue: 0,0:00:04.02,0:00:05.75,Sub,,0,0,0,,{\k109}HISTORIAS. {\k48}CUENTAN {\k16}QUE
+Dialogue: 0,0:00:05.75,0:00:06.55,Sub,,0,0,0,,{\k21}ERA {\k23}UNA {\k36}CASA
+Dialogue: 0,0:00:06.55,0:00:08.01,Sub,,0,0,0,,{\k60}PARROQUIAL {\k19}EN {\k67}HAWORTH,
+Dialogue: 0,0:00:08.01,0:00:09.59,Sub,,0,0,0,,{\k22}EN {\k109}YORKSHIRE. {\k27}AHÍ
+Dialogue: 0,0:00:09.59,0:00:11.36,Sub,,0,0,0,,{\k57}VIVÍAN {\k70}CHARLOTTE, {\k50}EMILY
+Dialogue: 0,0:00:11.36,0:00:13.00,Sub,,0,0,0,,{\k21}Y {\k17}ANNE {\k127}BRONTË.
+Dialogue: 0,0:00:13.00,0:00:13.69,Sub,,0,0,0,,{\k46}DESPUÉS {\k10}DE {\k12}LA
+Dialogue: 0,0:00:13.69,0:00:14.65,Sub,,0,0,0,,{\k46}CENA, {\k16}EN {\k34}LUGAR
+Dialogue: 0,0:00:14.65,0:00:16.00,Sub,,0,0,0,,{\k9}DE {\k53}DORMIR, {\k72}CAMINABAN
+Dialogue: 0,0:00:16.00,0:00:17.67,Sub,,0,0,0,,{\k8}Y {\k121}CONVERSABAN. {\k38}ASÍ
+Dialogue: 0,0:00:17.67,0:00:18.91,Sub,,0,0,0,,{\k15}LO {\k48}CONTÓ {\k61}ELIZABETH
+Dialogue: 0,0:00:18.91,0:00:19.74,Sub,,0,0,0,,{\k53}GASKELL {\k14}EN {\k15}SU
+Dialogue: 0,0:00:19.74,0:00:21.32,Sub,,0,0,0,,{\k60}BIOGRAFÍA {\k13}DE {\k85}CHARLOTTE.
+Dialogue: 0,0:00:21.32,0:00:22.80,Sub,,0,0,0,,{\k31}TRES {\k91}HERMANAS, {\k27}UNA
+Dialogue: 0,0:00:22.80,0:00:23.70,Sub,,0,0,0,,{\k64}MESA, {\k14}Y {\k12}UN
+Dialogue: 0,0:00:23.70,0:00:24.79,Sub,,0,0,0,,{\k46}CÍRCULO {\k13}DE {\k50}PASOS
+Dialogue: 0,0:00:24.79,0:00:25.43,Sub,,0,0,0,,{\k9}Y {\k10}DE {\k44}IDEAS
+Dialogue: 0,0:00:25.43,0:00:26.44,Sub,,0,0,0,,{\k27}QUE {\k45}NADIE {\k29}MÁS
+Dialogue: 0,0:00:26.44,0:00:29.33,Sub,,0,0,0,,{\k109}ESCUCHABA. {\k22}EN {\k158}1846
+Dialogue: 0,0:00:29.33,0:00:31.74,Sub,,0,0,0,,{\k74}HICIERON {\k39}ALGO {\k128}VALIENTE.
+Dialogue: 0,0:00:31.74,0:00:32.58,Sub,,0,0,0,,{\k59}PAGARON {\k10}DE {\k14}SU
+Dialogue: 0,0:00:32.58,0:00:33.94,Sub,,0,0,0,,{\k71}BOLSILLO {\k27}UN {\k38}LIBRO
+Dialogue: 0,0:00:33.94,0:00:35.29,Sub,,0,0,0,,{\k12}DE {\k106}POEMAS. {\k18}LO
+Dialogue: 0,0:00:35.29,0:00:36.91,Sub,,0,0,0,,{\k59}FIRMARON {\k35}COMO {\k67}CURRER,
+Dialogue: 0,0:00:36.91,0:00:38.07,Sub,,0,0,0,,{\k57}ELLIS {\k19}Y {\k41}ACTON
+Dialogue: 0,0:00:38.07,0:00:39.38,Sub,,0,0,0,,{\k68}BELL, {\k48}NOMBRES {\k15}QUE
+Dialogue: 0,0:00:39.38,0:00:40.76,Sub,,0,0,0,,{\k63}SONABAN {\k7}A {\k68}HOMBRES,
+Dialogue: 0,0:00:40.76,0:00:42.03,Sub,,0,0,0,,{\k22}POR {\k11}SI {\k94}ACASO.
+Dialogue: 0,0:00:42.03,0:00:43.65,Sub,,0,0,0,,{\k53}IMAGINA {\k9}LA {\k100}ESPERA.
+Dialogue: 0,0:00:43.65,0:00:44.73,Sub,,0,0,0,,{\k52}CUENTAN {\k19}QUE {\k37}AHÍ
+Dialogue: 0,0:00:44.73,0:00:45.96,Sub,,0,0,0,,{\k76}EMPEZABA {\k14}LA {\k34}PARTE
+Dialogue: 0,0:00:45.96,0:00:47.79,Sub,,0,0,0,,{\k85}DIFÍCIL, {\k45}PORQUE {\k52}IMPRIMIR
+Dialogue: 0,0:00:47.79,0:00:48.59,Sub,,0,0,0,,{\k12}UN {\k44}LIBRO {\k24}ES
+Dialogue: 0,0:00:48.59,0:00:50.10,Sub,,0,0,0,,{\k79}FÁCIL. {\k17}LO {\k55}DIFÍCIL
+Dialogue: 0,0:00:50.10,0:00:50.79,Sub,,0,0,0,,{\k12}ES {\k19}QUE {\k39}ALGUIEN
+Dialogue: 0,0:00:50.79,0:00:52.64,Sub,,0,0,0,,{\k15}LO {\k129}ABRA. {\k41}AÑOS
+Dialogue: 0,0:00:52.64,0:00:53.92,Sub,,0,0,0,,{\k60}DESPUÉS, {\k52}CHARLOTTE {\k15}LO
+Dialogue: 0,0:00:53.92,0:00:54.90,Sub,,0,0,0,,{\k42}RECORDÓ {\k16}CON {\k41}TOTAL
+Dialogue: 0,0:00:54.90,0:00:56.58,Sub,,0,0,0,,{\k103}HONESTIDAD. {\k21}EL {\k43}LIBRO
+Dialogue: 0,0:00:56.58,0:00:57.90,Sub,,0,0,0,,{\k37}HABÍA {\k50}VENDIDO {\k45}SOLO
+Dialogue: 0,0:00:57.90,0:01:00.48,Sub,,0,0,0,,{\k31}DOS {\k130}EJEMPLARES. {\k96}DOS.
+Dialogue: 0,0:01:00.48,0:01:01.36,Sub,,0,0,0,,{\k26}PERO {\k41}ELLAS {\k22}NO
+Dialogue: 0,0:01:01.36,0:01:02.46,Sub,,0,0,0,,{\k49}DEJARON {\k9}DE {\k52}CAMINAR
+Dialogue: 0,0:01:02.46,0:01:03.26,Sub,,0,0,0,,{\k58}ALREDEDOR {\k9}DE {\k13}LA
+Dialogue: 0,0:01:03.26,0:01:04.28,Sub,,0,0,0,,{\k81}MESA. {\k12}Y {\k9}AL
+Dialogue: 0,0:01:04.28,0:01:05.33,Sub,,0,0,0,,{\k22}AÑO {\k62}SIGUIENTE, {\k21}EN
+Dialogue: 0,0:01:05.33,0:01:08.34,Sub,,0,0,0,,{\k188}1847, {\k72}SALIERON {\k41}JANE
+Dialogue: 0,0:01:08.34,0:01:10.18,Sub,,0,0,0,,{\k52}EYRE, {\k46}CUMBRES {\k86}BORRASCOSAS
+Dialogue: 0,0:01:10.18,0:01:11.40,Sub,,0,0,0,,{\k17}Y {\k34}AGNES {\k71}GREY.
+Dialogue: 0,0:01:11.40,0:01:12.00,Sub,,0,0,0,,{\k13}A {\k36}VECES {\k12}LO
+Dialogue: 0,0:01:12.00,0:01:12.94,Sub,,0,0,0,,{\k12}QUE {\k13}TE {\k70}SOSTIENE
+Dialogue: 0,0:01:12.94,0:01:13.57,Sub,,0,0,0,,{\k33}NO {\k17}ES {\k13}EL
+Dialogue: 0,0:01:13.57,0:01:14.94,Sub,,0,0,0,,{\k91}APLAUSO. {\k24}ES {\k22}QUIEN
+Dialogue: 0,0:01:14.94,0:01:16.50,Sub,,0,0,0,,{\k43}CAMINA {\k55}CONTIGO {\k58}ALREDEDOR
+Dialogue: 0,0:01:16.50,0:01:17.83,Sub,,0,0,0,,{\k10}DE {\k13}LA {\k110}MESA.
+Dialogue: 0,0:01:17.83,0:01:19.16,Sub,,0,0,0,,{\k69}¿SEGUIRÍAS {\k48}CREANDO {\k16}CON
+Dialogue: 0,0:01:19.16,0:01:20.28,Sub,,0,0,0,,{\k21}DOS {\k71}LECTORES {\k21}O
+Dialogue: 0,0:01:20.28,0:01:21.15,Sub,,0,0,0,,{\k57}ESPERARÍAS {\k6}A {\k24}TENER
+Dialogue: 0,0:01:21.15,0:01:22.87,Sub,,0,0,0,,{\k86}APLAUSOS? {\k16}TE {\k70}LEO.
+Dialogue: 0,0:01:22.87,0:01:24.61,Sub,,0,0,0,,{\k97}SUSCRÍBETE: {\k56}MAÑANA {\k21}HAY
+Dialogue: 0,0:01:24.61,0:01:25.77,Sub,,0,0,0,,{\k20}OTRA {\k96}HISTORIA.

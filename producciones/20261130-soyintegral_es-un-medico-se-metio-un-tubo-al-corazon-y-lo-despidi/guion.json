@@ -1,0 +1,116 @@
+{
+ "titulo": "Un médico se metió un tubo al corazón y lo despidieron",
+ "titulos_alternativos": [
+  "Un joven médico probó un catéter en sí mismo: castigo y Nobel",
+  "Un médico se tomó una radiografía del corazón y lo criticaron"
+ ],
+ "descripcion": "En 1929, un joven médico alemán probó en su propio brazo una idea que sus jefes no le dejaron probar. Lo criticaron durante años... hasta que el mundo cambió de opinión. Fuente: Nobel Prize (Medicina 1956, nobelprize.org) y Wikipedia: Werner Forssmann. ¿Valentía admirable o imprudencia que nadie debería imitar?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#salud",
+  "#corazon",
+  "#medicina",
+  "#bienestar"
+ ],
+ "miniatura": {
+  "texto": "UN TUBO AL CORAZÓN",
+  "emocion": "sorpresa",
+  "objeto": "radiografía de un tórax con un tubo fino llegando al corazón",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Este médico se metió un tubo por el brazo hasta su propio corazón.",
+   "emocion": "asombro",
+   "objeto": "taza de café y una radiografía",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise holding an old chest x-ray next to a coffee cup",
+   "broll": "vintage x-ray",
+   "segundos": 3,
+   "broll_fuente": "6421c49b93db2aaf.mp4"
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que en 1929, en un hospital de Eberswalde, en Alemania, trabajaba un joven médico de veinticinco años. Se llamaba Werner Forssmann.",
+   "emocion": "curiosidad",
+   "objeto": "cuaderno de notas",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting on a stool with coffee cups, telling a story, 1920s hospital sketch behind him",
+   "broll": "1920s hospital",
+   "segundos": 10,
+   "broll_fuente": "3ed94d4aca2cfb1c.mp4"
+  },
+  {
+   "n": 3,
+   "texto": "Werner creía que se podía llegar al corazón con un tubo muy fino, entrando por una vena del brazo. Les contó la idea a sus superiores. Y ellos le dijeron que no.",
+   "emocion": "ilusión que se apaga",
+   "objeto": "esquema de una vena y un tubo fino",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a simple diagram of an arm vein leading to a heart, vintage paper style",
+   "broll": "human heart anatomy",
+   "segundos": 15,
+   "broll_fuente": "560a34b49f4dc9e0.mp4"
+  },
+  {
+   "n": 4,
+   "texto": "Pero Werner no era de los que se quedan con la duda. Con anestesia local, se hizo el procedimiento en su propio brazo. Y luego caminó hasta la sala de rayos X, con el tubo todavía puesto.",
+   "emocion": "tensión",
+   "objeto": "escalera hacia la sala de rayos X",
+   "pose": "escalera",
+   "prompt_visual": "cartoon barista climbing a staircase toward a door marked X-ray, tense dramatic mood, 1920s hospital corridor",
+   "broll": "vintage x-ray room",
+   "segundos": 10,
+   "broll_fuente": "9cc8ae4f072b2013.mp4"
+  },
+  {
+   "n": 5,
+   "texto": "La radiografía mostró el tubo dentro de su corazón. Publicó el caso ese mismo año. Y la comunidad médica lo criticó. Su carrera quedó frenada durante años.",
+   "emocion": "tristeza",
+   "objeto": "radiografía enmarcada",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon barista lying down sadly next to an x-ray showing a thin tube reaching the heart, muted colors",
+   "broll": "old medical journal",
+   "segundos": 8,
+   "broll_fuente": "d8f69e2c51ac7cf7.mp4"
+  },
+  {
+   "n": 6,
+   "texto": "Pero la historia dio la vuelta. En 1956, Werner compartió el Premio Nobel de Medicina con André Cournand y Dickinson Richards. Lo que le cerró puertas terminó siendo la base del cateterismo cardíaco.",
+   "emocion": "alegría",
+   "objeto": "medalla dorada junto a una taza",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with arms wide open celebrating, golden medal and coffee cup, warm light",
+   "broll": "Nobel Prize medal",
+   "segundos": 8,
+   "broll_fuente": "7ba6ed4c8c34d09a.mp4"
+  },
+  {
+   "n": 7,
+   "texto": "Hoy muchas ideas que cuidan corazones nacieron como una locura mal vista. Eso no significa que debas probar nada en tu propio brazo. Para cuidar tu cuerpo hay médicos y hay procesos. Ahora cuéntame: ¿valentía admirable o imprudencia que nadie debería imitar? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "cercanía",
+   "objeto": "taza de café y cuaderno",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign with the question brave or reckless, coffee cup and notebook on a table",
+   "broll": "human heart anatomy",
+   "segundos": 12,
+   "broll_fuente": "4b3014b229cd6b22.mp4"
+  }
+ ],
+ "pregunta_final": "¿Valentía admirable o imprudencia que nadie debería imitar?",
+ "reto_de_hoy": "¿Valentía admirable o imprudencia que nadie debería imitar?",
+ "ganchos_alternativos": [
+  "Lo despidieron por meterse un tubo hasta el corazón... y años después le dieron un Nobel.",
+  "Sus jefes le dijeron que no. Él se lo hizo en el brazo y caminó hasta rayos X.",
+  "En 1929, un médico de veinticinco años hizo algo que nadie le permitió: llegar a su propio corazón."
+ ],
+ "palabras": 213,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-semetiountuboporelbrazoh",
+ "visual": "broll"
+}

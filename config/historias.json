@@ -154,8 +154,9 @@
    ],
    "id": "amor-escribianalrededordeunam",
    "eje": "amor",
-   "usada": false,
-   "creada": "2026-11-12"
+   "usada": true,
+   "creada": "2026-11-12",
+   "produccion": "20261130-barista_es-tres-hermanas-dieron-vueltas-a-una-mesa-y-vendiero"
   },
   {
    "titulo": "Darwin hizo una lista para casarse… y un perro opinó",
@@ -754,7 +755,7 @@
    "eje": "salud",
    "usada": true,
    "creada": "2026-11-12",
-   "produccion": "20261129-barista_es-se-metio-un-tubo-por-el-brazo-hasta-el-corazon-y-l"
+   "produccion": "20261130-soyintegral_es-un-medico-se-metio-un-tubo-al-corazon-y-lo-despidi"
   },
   {
    "titulo": "Un estudiante pasó 11 días sin dormir… y no se volvió loco",

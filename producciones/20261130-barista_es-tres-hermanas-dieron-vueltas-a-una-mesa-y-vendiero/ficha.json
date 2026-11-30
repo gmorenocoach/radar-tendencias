@@ -1,0 +1,34 @@
+{
+ "fuente": {
+  "tema": "Escribían alrededor de una mesa… y vendieron dos copias",
+  "historia_id": "amor-escribianalrededordeunam",
+  "fuente_historia": "Elizabeth Gaskell, «The Life of Charlotte Brontë» (1857); Charlotte Brontë, «Biographical Notice» (1850); Brontë Parsonage Museum"
+ },
+ "historia": {
+  "titulo": "Escribían alrededor de una mesa… y vendieron dos copias",
+  "hecho": "En la casa parroquial de Haworth, en Yorkshire, las hermanas Charlotte, Emily y Anne Brontë solían caminar por las noches alrededor de la mesa del comedor mientras conversaban sobre sus historias. Así lo cuenta Elizabeth Gaskell en su biografía de Charlotte. En 1846 pagaron de su bolsillo un libro de poemas firmado como Currer, Ellis y Acton Bell, seudónimos de sonido masculino. Años después Charlotte recordó que el libro vendió solo dos ejemplares. Al año siguiente, en 1847, salieron «Jane Eyre», «Cumbres borrascosas» y «Agnes Grey».",
+  "giro": "El libro que vendió dos copias fue el paso previo a tres novelas que siguen leyéndose casi dos siglos después.",
+  "fuente": "Elizabeth Gaskell, «The Life of Charlotte Brontë» (1857); Charlotte Brontë, «Biographical Notice» (1850); Brontë Parsonage Museum",
+  "certeza": "alta",
+  "conexion_eje": "Los vínculos que te acompañan cuando nadie aplaude sostienen más de lo que parece.",
+  "gancho": "Tres hermanas daban vueltas a una mesa cada noche, hablando de sus historias.",
+  "pregunta_binaria": "¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+  "broll": [
+   "old wooden dining table",
+   "Yorkshire moors",
+   "candlelit writing desk"
+  ],
+  "id": "amor-escribianalrededordeunam",
+  "eje": "amor",
+  "usada": false,
+  "creada": "2026-11-12"
+ },
+ "adn": {
+  "tema_central": "En la casa parroquial de Haworth, en Yorkshire, las hermanas Charlotte, Emily y Anne Brontë solían caminar por las noches alrededor de la mesa del comedor mientras conversaban sobre sus historias. Así lo cuenta Elizabeth Gaskell en su biografía de Charlotte. En 1846 pagaron de su bolsillo un libro de poemas firmado como Currer, Ellis y Acton Bell, seudónimos de sonido masculino. Años después Charlotte recordó que el libro vendió solo dos ejemplares. Al año siguiente, en 1847, salieron «Jane Eyre», «Cumbres borrascosas» y «Agnes Grey».",
+  "tipo_de_gancho": "historia",
+  "gancho_primeros_segundos": "Tres hermanas daban vueltas a una mesa cada noche, hablando de sus historias.",
+  "emocion_dominante": "sorpresa",
+  "formula_del_titulo": "[figura] + [acción extrema] + a + [persona] + [acción cotidiana]… + giro",
+  "por_que_funciona": "historia real con giro y pregunta binaria"
+ }
+}

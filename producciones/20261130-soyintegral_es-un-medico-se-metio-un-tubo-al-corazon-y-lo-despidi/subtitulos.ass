@@ -1,0 +1,83 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H00578B2E,&H00FFFFFF,&H00201A16,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.94,Sub,,0,0,0,,{\k41}ESTE {\k41}MÉDICO {\k13}SE
+Dialogue: 0,0:00:00.94,0:00:01.70,Sub,,0,0,0,,{\k34}METIÓ {\k13}UN {\k29}TUBO
+Dialogue: 0,0:00:01.70,0:00:02.42,Sub,,0,0,0,,{\k16}POR {\k12}EL {\k44}BRAZO
+Dialogue: 0,0:00:02.42,0:00:03.51,Sub,,0,0,0,,{\k42}HASTA {\k23}SU {\k44}PROPIO
+Dialogue: 0,0:00:03.51,0:00:05.39,Sub,,0,0,0,,{\k120}CORAZÓN. {\k52}CUENTAN {\k16}QUE
+Dialogue: 0,0:00:05.39,0:00:07.48,Sub,,0,0,0,,{\k17}EN {\k175}1929, {\k16}EN
+Dialogue: 0,0:00:07.48,0:00:08.36,Sub,,0,0,0,,{\k8}UN {\k58}HOSPITAL {\k22}DE
+Dialogue: 0,0:00:08.36,0:00:10.09,Sub,,0,0,0,,{\k87}EBERSWALDE, {\k19}EN {\k67}ALEMANIA,
+Dialogue: 0,0:00:10.09,0:00:11.30,Sub,,0,0,0,,{\k59}TRABAJABA {\k16}UN {\k45}JOVEN
+Dialogue: 0,0:00:11.30,0:00:12.65,Sub,,0,0,0,,{\k46}MÉDICO {\k10}DE {\k79}VEINTICINCO
+Dialogue: 0,0:00:12.65,0:00:14.66,Sub,,0,0,0,,{\k114}AÑOS. {\k20}SE {\k67}LLAMABA
+Dialogue: 0,0:00:14.66,0:00:17.11,Sub,,0,0,0,,{\k60}WERNER {\k138}FORSSMANN. {\k46}WERNER
+Dialogue: 0,0:00:17.11,0:00:17.81,Sub,,0,0,0,,{\k45}CREÍA {\k12}QUE {\k13}SE
+Dialogue: 0,0:00:17.81,0:00:18.63,Sub,,0,0,0,,{\k37}PODÍA {\k35}LLEGAR {\k10}AL
+Dialogue: 0,0:00:18.63,0:00:19.52,Sub,,0,0,0,,{\k55}CORAZÓN {\k20}CON {\k14}UN
+Dialogue: 0,0:00:19.52,0:00:20.79,Sub,,0,0,0,,{\k36}TUBO {\k34}MUY {\k58}FINO,
+Dialogue: 0,0:00:20.79,0:00:21.86,Sub,,0,0,0,,{\k67}ENTRANDO {\k20}POR {\k20}UNA
+Dialogue: 0,0:00:21.86,0:00:23.12,Sub,,0,0,0,,{\k28}VENA {\k18}DEL {\k80}BRAZO.
+Dialogue: 0,0:00:23.12,0:00:23.92,Sub,,0,0,0,,{\k22}LES {\k46}CONTÓ {\k12}LA
+Dialogue: 0,0:00:23.92,0:00:24.53,Sub,,0,0,0,,{\k35}IDEA {\k9}A {\k17}SUS
+Dialogue: 0,0:00:24.53,0:00:26.27,Sub,,0,0,0,,{\k101}SUPERIORES. {\k21}Y {\k52}ELLOS
+Dialogue: 0,0:00:26.27,0:00:27.14,Sub,,0,0,0,,{\k16}LE {\k56}DIJERON {\k15}QUE
+Dialogue: 0,0:00:27.14,0:00:28.69,Sub,,0,0,0,,{\k70}NO. {\k29}PERO {\k56}WERNER
+Dialogue: 0,0:00:28.69,0:00:29.27,Sub,,0,0,0,,{\k28}NO {\k20}ERA {\k10}DE
+Dialogue: 0,0:00:29.27,0:00:29.71,Sub,,0,0,0,,{\k16}LOS {\k13}QUE {\k15}SE
+Dialogue: 0,0:00:29.71,0:00:30.36,Sub,,0,0,0,,{\k37}QUEDAN {\k16}CON {\k12}LA
+Dialogue: 0,0:00:30.36,0:00:32.09,Sub,,0,0,0,,{\k78}DUDA. {\k22}CON {\k73}ANESTESIA
+Dialogue: 0,0:00:32.09,0:00:33.01,Sub,,0,0,0,,{\k50}LOCAL, {\k16}SE {\k25}HIZO
+Dialogue: 0,0:00:33.01,0:00:33.98,Sub,,0,0,0,,{\k10}EL {\k76}PROCEDIMIENTO {\k12}EN
+Dialogue: 0,0:00:33.98,0:00:35.38,Sub,,0,0,0,,{\k20}SU {\k38}PROPIO {\k81}BRAZO.
+Dialogue: 0,0:00:35.38,0:00:36.36,Sub,,0,0,0,,{\k14}Y {\k37}LUEGO {\k48}CAMINÓ
+Dialogue: 0,0:00:36.36,0:00:37.17,Sub,,0,0,0,,{\k30}HASTA {\k16}LA {\k35}SALA
+Dialogue: 0,0:00:37.17,0:00:38.35,Sub,,0,0,0,,{\k19}DE {\k42}RAYOS {\k57}X,
+Dialogue: 0,0:00:38.35,0:00:39.06,Sub,,0,0,0,,{\k20}CON {\k16}EL {\k35}TUBO
+Dialogue: 0,0:00:39.06,0:00:40.66,Sub,,0,0,0,,{\k51}TODAVÍA {\k92}PUESTO. {\k17}LA
+Dialogue: 0,0:00:40.66,0:00:41.97,Sub,,0,0,0,,{\k69}RADIOGRAFÍA {\k48}MOSTRÓ {\k15}EL
+Dialogue: 0,0:00:41.97,0:00:42.90,Sub,,0,0,0,,{\k41}TUBO {\k41}DENTRO {\k12}DE
+Dialogue: 0,0:00:42.90,0:00:44.62,Sub,,0,0,0,,{\k14}SU {\k102}CORAZÓN. {\k56}PUBLICÓ
+Dialogue: 0,0:00:44.62,0:00:45.65,Sub,,0,0,0,,{\k15}EL {\k52}CASO {\k36}ESE
+Dialogue: 0,0:00:45.65,0:00:47.00,Sub,,0,0,0,,{\k38}MISMO {\k81}AÑO. {\k15}Y
+Dialogue: 0,0:00:47.00,0:00:48.22,Sub,,0,0,0,,{\k10}LA {\k64}COMUNIDAD {\k48}MÉDICA
+Dialogue: 0,0:00:48.22,0:00:49.56,Sub,,0,0,0,,{\k12}LO {\k102}CRITICÓ. {\k21}SU
+Dialogue: 0,0:00:49.56,0:00:50.85,Sub,,0,0,0,,{\k48}CARRERA {\k29}QUEDÓ {\k52}FRENADA
+Dialogue: 0,0:00:50.85,0:00:52.66,Sub,,0,0,0,,{\k59}DURANTE {\k97}AÑOS. {\k24}PERO
+Dialogue: 0,0:00:52.66,0:00:53.68,Sub,,0,0,0,,{\k7}LA {\k70}HISTORIA {\k25}DIO
+Dialogue: 0,0:00:53.68,0:00:54.98,Sub,,0,0,0,,{\k12}LA {\k99}VUELTA. {\k20}EN
+Dialogue: 0,0:00:54.98,0:00:57.83,Sub,,0,0,0,,{\k186}1956, {\k42}WERNER {\k57}COMPARTIÓ
+Dialogue: 0,0:00:57.83,0:00:58.69,Sub,,0,0,0,,{\k13}EL {\k39}PREMIO {\k34}NOBEL
+Dialogue: 0,0:00:58.69,0:00:59.57,Sub,,0,0,0,,{\k9}DE {\k59}MEDICINA {\k20}CON
+Dialogue: 0,0:00:59.57,0:01:00.87,Sub,,0,0,0,,{\k49}ANDRÉ {\k55}COURNAND {\k27}Y
+Dialogue: 0,0:01:00.87,0:01:02.86,Sub,,0,0,0,,{\k66}DICKINSON {\k114}RICHARDS. {\k19}LO
+Dialogue: 0,0:01:02.86,0:01:03.59,Sub,,0,0,0,,{\k12}QUE {\k14}LE {\k48}CERRÓ
+Dialogue: 0,0:01:03.59,0:01:04.96,Sub,,0,0,0,,{\k57}PUERTAS {\k42}TERMINÓ {\k38}SIENDO
+Dialogue: 0,0:01:04.96,0:01:05.61,Sub,,0,0,0,,{\k13}LA {\k34}BASE {\k19}DEL
+Dialogue: 0,0:01:05.61,0:01:07.93,Sub,,0,0,0,,{\k81}CATETERISMO {\k124}CARDÍACO. {\k27}HOY
+Dialogue: 0,0:01:07.93,0:01:08.87,Sub,,0,0,0,,{\k39}MUCHAS {\k41}IDEAS {\k14}QUE
+Dialogue: 0,0:01:08.87,0:01:10.46,Sub,,0,0,0,,{\k42}CUIDAN {\k70}CORAZONES {\k48}NACIERON
+Dialogue: 0,0:01:10.46,0:01:11.27,Sub,,0,0,0,,{\k23}COMO {\k17}UNA {\k41}LOCURA
+Dialogue: 0,0:01:11.27,0:01:12.77,Sub,,0,0,0,,{\k17}MAL {\k94}VISTA. {\k38}ESO
+Dialogue: 0,0:01:12.77,0:01:13.57,Sub,,0,0,0,,{\k13}NO {\k55}SIGNIFICA {\k13}QUE
+Dialogue: 0,0:01:13.57,0:01:14.62,Sub,,0,0,0,,{\k29}DEBAS {\k42}PROBAR {\k34}NADA
+Dialogue: 0,0:01:14.62,0:01:15.19,Sub,,0,0,0,,{\k12}EN {\k13}TU {\k33}PROPIO
+Dialogue: 0,0:01:15.19,0:01:16.80,Sub,,0,0,0,,{\k95}BRAZO. {\k27}PARA {\k39}CUIDAR
+Dialogue: 0,0:01:16.80,0:01:17.65,Sub,,0,0,0,,{\k13}TU {\k51}CUERPO {\k21}HAY
+Dialogue: 0,0:01:17.65,0:01:18.68,Sub,,0,0,0,,{\k66}MÉDICOS {\k19}Y {\k19}HAY
+Dialogue: 0,0:01:18.68,0:01:21.20,Sub,,0,0,0,,{\k111}PROCESOS. {\k41}AHORA {\k100}CUÉNTAME:
+Dialogue: 0,0:01:21.20,0:01:23.01,Sub,,0,0,0,,{\k82}¿VALENTÍA {\k80}ADMIRABLE {\k19}O
+Dialogue: 0,0:01:23.01,0:01:24.42,Sub,,0,0,0,,{\k73}IMPRUDENCIA {\k23}QUE {\k44}NADIE
+Dialogue: 0,0:01:24.42,0:01:25.91,Sub,,0,0,0,,{\k53}DEBERÍA {\k74}IMITAR? {\k22}TE
+Dialogue: 0,0:01:25.91,0:01:28.46,Sub,,0,0,0,,{\k66}LEO. {\k105}SUSCRÍBETE: {\k84}MAÑANA
+Dialogue: 0,0:01:28.46,0:01:30.46,Sub,,0,0,0,,{\k45}HAY {\k45}OTRA {\k110}HISTORIA.

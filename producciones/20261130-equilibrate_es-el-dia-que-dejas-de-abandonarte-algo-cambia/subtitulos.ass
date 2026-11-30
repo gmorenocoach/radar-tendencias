@@ -1,0 +1,80 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H005F70E8,&H00FFFFFF,&H00201A16,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.43,Sub,,0,0,0,,{\k53}¿CUÁNTAS {\k35}VECES {\k55}DIJISTE
+Dialogue: 0,0:00:01.43,0:00:02.26,Sub,,0,0,0,,{\k50}SÍ, {\k22}CON {\k12}LA
+Dialogue: 0,0:00:02.26,0:00:03.51,Sub,,0,0,0,,{\k30}BOCA {\k80}SONRIENDO {\k14}Y
+Dialogue: 0,0:00:03.51,0:00:04.60,Sub,,0,0,0,,{\k15}EL {\k38}CUERPO {\k56}GRITANDO
+Dialogue: 0,0:00:04.60,0:00:05.77,Sub,,0,0,0,,{\k71}NO? {\k31}HOY {\k15}TE
+Dialogue: 0,0:00:05.77,0:00:06.66,Sub,,0,0,0,,{\k38}SIRVO {\k13}UN {\k38}CAFÉ
+Dialogue: 0,0:00:06.66,0:00:08.29,Sub,,0,0,0,,{\k35}SOBRE {\k76}ESO. {\k52}PASA
+Dialogue: 0,0:00:08.29,0:00:08.84,Sub,,0,0,0,,{\k31}MÁS {\k10}DE {\k13}LO
+Dialogue: 0,0:00:08.84,0:00:10.47,Sub,,0,0,0,,{\k13}QUE {\k78}CREES: {\k73}APRENDIMOS
+Dialogue: 0,0:00:10.47,0:00:11.33,Sub,,0,0,0,,{\k14}QUE {\k44}QUERER {\k28}ES
+Dialogue: 0,0:00:11.33,0:00:12.70,Sub,,0,0,0,,{\k95}CEDER. {\k20}QUE {\k22}QUIEN
+Dialogue: 0,0:00:12.70,0:00:13.70,Sub,,0,0,0,,{\k15}SE {\k29}PONE {\k56}PRIMERO
+Dialogue: 0,0:00:13.70,0:00:15.22,Sub,,0,0,0,,{\k27}ES {\k107}EGOÍSTA. {\k19}Y
+Dialogue: 0,0:00:15.22,0:00:16.35,Sub,,0,0,0,,{\k46}ASÍ, {\k59}POQUITO {\k7}A
+Dialogue: 0,0:00:16.35,0:00:17.28,Sub,,0,0,0,,{\k52}POCO, {\k19}TE {\k22}VAS
+Dialogue: 0,0:00:17.28,0:00:18.07,Sub,,0,0,0,,{\k51}QUEDANDO {\k12}EN {\k16}LA
+Dialogue: 0,0:00:18.07,0:00:19.04,Sub,,0,0,0,,{\k52}ÚLTIMA {\k34}FILA {\k12}DE
+Dialogue: 0,0:00:19.04,0:00:20.38,Sub,,0,0,0,,{\k18}TU {\k39}PROPIA {\k77}VIDA.
+Dialogue: 0,0:00:20.38,0:00:22.05,Sub,,0,0,0,,{\k20}Y {\k22}ESO {\k125}CUESTA.
+Dialogue: 0,0:00:22.05,0:00:23.15,Sub,,0,0,0,,{\k81}CANSANCIO {\k12}QUE {\k17}EL
+Dialogue: 0,0:00:23.15,0:00:24.97,Sub,,0,0,0,,{\k57}SUEÑO {\k30}NO {\k95}ARREGLA,
+Dialogue: 0,0:00:24.97,0:00:26.29,Sub,,0,0,0,,{\k88}RESENTIMIENTO {\k20}QUE {\k23}NO
+Dialogue: 0,0:00:26.29,0:00:27.14,Sub,,0,0,0,,{\k43}SABES {\k12}DE {\k31}DÓNDE
+Dialogue: 0,0:00:27.14,0:00:28.27,Sub,,0,0,0,,{\k84}VIENE, {\k15}Y {\k14}LA
+Dialogue: 0,0:00:28.27,0:00:29.35,Sub,,0,0,0,,{\k73}SENSACIÓN {\k14}DE {\k21}QUE
+Dialogue: 0,0:00:29.35,0:00:30.30,Sub,,0,0,0,,{\k23}YA {\k20}NO {\k52}SABES
+Dialogue: 0,0:00:30.30,0:00:32.01,Sub,,0,0,0,,{\k24}QUÉ {\k41}QUIERES {\k106}TÚ.
+Dialogue: 0,0:00:32.01,0:00:33.56,Sub,,0,0,0,,{\k42}PRIMERA {\k96}PISTA: {\k17}TU
+Dialogue: 0,0:00:33.56,0:00:34.66,Sub,,0,0,0,,{\k52}VALOR {\k35}NO {\k22}ES
+Dialogue: 0,0:00:34.66,0:00:36.28,Sub,,0,0,0,,{\k12}UN {\k130}APLAUSO. {\k21}SI
+Dialogue: 0,0:00:36.28,0:00:37.07,Sub,,0,0,0,,{\k26}SOLO {\k12}TE {\k42}SIENTES
+Dialogue: 0,0:00:37.07,0:00:37.99,Sub,,0,0,0,,{\k24}BIEN {\k37}CUANDO {\k30}OTROS
+Dialogue: 0,0:00:37.99,0:00:38.86,Sub,,0,0,0,,{\k11}TE {\k61}APRUEBAN, {\k15}TU
+Dialogue: 0,0:00:38.86,0:00:40.39,Sub,,0,0,0,,{\k63}AUTOESTIMA {\k23}ESTÁ {\k67}PRESTADA,
+Dialogue: 0,0:00:40.39,0:00:41.30,Sub,,0,0,0,,{\k15}Y {\k13}LO {\k63}PRESTADO
+Dialogue: 0,0:00:41.30,0:00:43.96,Sub,,0,0,0,,{\k15}SE {\k137}COBRA. {\k114}SEGUNDA:
+Dialogue: 0,0:00:43.96,0:00:45.07,Sub,,0,0,0,,{\k19}UN {\k61}LÍMITE {\k31}NO
+Dialogue: 0,0:00:45.07,0:00:46.19,Sub,,0,0,0,,{\k20}ES {\k20}UNA {\k72}PARED,
+Dialogue: 0,0:00:46.19,0:00:47.01,Sub,,0,0,0,,{\k22}ES {\k19}UNA {\k42}PUERTA
+Dialogue: 0,0:00:47.01,0:00:47.76,Sub,,0,0,0,,{\k20}CON {\k44}MANIJA {\k12}DE
+Dialogue: 0,0:00:47.76,0:00:48.89,Sub,,0,0,0,,{\k15}TU {\k58}LADO. {\k40}PRUEBA
+Dialogue: 0,0:00:48.89,0:00:50.16,Sub,,0,0,0,,{\k20}CON {\k67}ESTO: {\k39}«HOY
+Dialogue: 0,0:00:50.16,0:00:51.48,Sub,,0,0,0,,{\k14}NO {\k65}PUEDO, {\k53}GRACIAS
+Dialogue: 0,0:00:51.48,0:00:52.26,Sub,,0,0,0,,{\k19}POR {\k46}PENSAR {\k13}EN
+Dialogue: 0,0:00:52.26,0:00:54.09,Sub,,0,0,0,,{\k59}MÍ». {\k95}CORTO. {\k29}SIN
+Dialogue: 0,0:00:54.09,0:00:55.70,Sub,,0,0,0,,{\k66}EXCUSAS {\k66}LARGAS. {\k29}SIN
+Dialogue: 0,0:00:55.70,0:00:57.47,Sub,,0,0,0,,{\k84}CULPA. {\k23}Y {\k70}OJO:
+Dialogue: 0,0:00:57.47,0:00:58.39,Sub,,0,0,0,,{\k14}LA {\k51}PAREJA {\k27}NO
+Dialogue: 0,0:00:58.39,0:00:59.25,Sub,,0,0,0,,{\k15}ES {\k12}LA {\k59}SOLUCIÓN
+Dialogue: 0,0:00:59.25,0:01:00.40,Sub,,0,0,0,,{\k14}A {\k20}NO {\k81}QUERERTE,
+Dialogue: 0,0:01:00.40,0:01:01.87,Sub,,0,0,0,,{\k29}ES {\k10}UN {\k108}ESPEJO.
+Dialogue: 0,0:01:01.87,0:01:02.84,Sub,,0,0,0,,{\k19}SI {\k57}EMPIEZAS {\k22}POR
+Dialogue: 0,0:01:02.84,0:01:04.12,Sub,,0,0,0,,{\k16}NO {\k91}ABANDONARTE, {\k21}EL
+Dialogue: 0,0:01:04.12,0:01:05.76,Sub,,0,0,0,,{\k53}ESPEJO {\k89}CAMBIA. {\k21}NO
+Dialogue: 0,0:01:05.76,0:01:06.50,Sub,,0,0,0,,{\k13}TE {\k49}PROMETO {\k13}QUE
+Dialogue: 0,0:01:06.50,0:01:07.72,Sub,,0,0,0,,{\k27}SEA {\k64}FÁCIL, {\k31}PERO
+Dialogue: 0,0:01:07.72,0:01:08.30,Sub,,0,0,0,,{\k22}SÍ {\k14}QUE {\k22}ES
+Dialogue: 0,0:01:08.30,0:01:09.09,Sub,,0,0,0,,{\k13}UN {\k29}BUEN {\k37}LUGAR
+Dialogue: 0,0:01:09.09,0:01:10.89,Sub,,0,0,0,,{\k18}PARA {\k122}EMPEZAR. {\k41}RETO
+Dialogue: 0,0:01:10.89,0:01:12.06,Sub,,0,0,0,,{\k13}DE {\k68}HOY: {\k36}TOMA
+Dialogue: 0,0:01:12.06,0:01:12.86,Sub,,0,0,0,,{\k13}TU {\k56}CUADERNO {\k12}Y
+Dialogue: 0,0:01:12.86,0:01:14.11,Sub,,0,0,0,,{\k60}ESCRIBE {\k33}UNA {\k31}SOLA
+Dialogue: 0,0:01:14.11,0:01:15.00,Sub,,0,0,0,,{\k36}COSA {\k13}QUE {\k41}DIRÁS
+Dialogue: 0,0:01:15.00,0:01:15.88,Sub,,0,0,0,,{\k24}QUE {\k29}NO {\k35}ESTA
+Dialogue: 0,0:01:15.88,0:01:17.64,Sub,,0,0,0,,{\k85}SEMANA. {\k40}SOLO {\k51}UNA.
+Dialogue: 0,0:01:17.64,0:01:18.43,Sub,,0,0,0,,{\k56}CUÉNTAMELA {\k8}EN {\k15}LOS
+Dialogue: 0,0:01:18.43,0:01:21.15,Sub,,0,0,0,,{\k88}COMENTARIOS. {\k113}SUSCRÍBETE: {\k72}MAÑANA
+Dialogue: 0,0:01:21.15,0:01:22.76,Sub,,0,0,0,,{\k44}HAY {\k42}OTRO {\k74}RETO.

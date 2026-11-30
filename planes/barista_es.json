@@ -619,7 +619,10 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261130-barista_es-tres-hermanas-dieron-vueltas-a-una-mesa-y-vendiero",
+   "resultado": "ok 275s",
+   "producido_en": "2026-11-30T23:05:23"
   },
   {
    "id": "barista_es-20261203-S",

@@ -608,7 +608,10 @@
    "referencia_video_id": "cIB92GESyrE",
    "tipo_contenido": "atraccion",
    "nivel": "club",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261130-equilibrate_es-el-dia-que-dejas-de-abandonarte-algo-cambia",
+   "resultado": "ok 254s",
+   "producido_en": "2026-11-30T23:00:47"
   },
   {
    "id": "equilibrate_es-20261203-S",
