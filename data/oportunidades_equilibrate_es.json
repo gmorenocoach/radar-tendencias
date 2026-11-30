@@ -1,301 +1,366 @@
 {
  "perfil": "equilibrate_es",
  "canal": "Equilíbrate · Amor",
- "generado": "2026-11-19T17:27:15",
+ "generado": "2026-11-30T21:32:44",
  "videos_leidos": 35,
- "comentarios_leidos": 1293,
+ "comentarios_leidos": 1034,
  "temas": [
   {
-   "tema": "Esperar el «tiempo de Dios» sin quedarse paralizado en la soltería",
-   "menciones": 45,
-   "cita": "Confío en el tiempo de Dios",
+   "tema": "Dejar de mendigar amor y elegirse primero",
+   "menciones": 22,
+   "cita": "No mendigo amor, me elijo yo primero. Soy suficiente.",
    "origen": "viral",
-   "titulo": "Esperar no es quedarte quieto: qué hacer mientras tanto",
-   "gancho": "Confiar en el tiempo no significa dejar la vida en pausa. Veamos qué sí te toca a ti.",
-   "reto": "Escribe una cosa que puedes cuidar de ti esta semana mientras esperas y hazla hoy.",
+   "titulo": "Deja de mendigar amor: sírvete tú primero",
+   "gancho": "Llevas meses esperando que alguien te sirva la taza que tú misma puedes llenar.",
+   "reto": "Escribe en un cuaderno una frase que empiece con «Yo me elijo cuando…» y léela en voz alta.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Duda sobre si existe «el alma gemela» o es mito",
-   "menciones": 8,
-   "cita": "El problema de estos videos esta en que creemos que existe «el alma gemela»",
+   "tema": "Frase «Yo soy mi mejor proyecto» y cómo empezar a priorizarse",
+   "menciones": 22,
+   "cita": "Yo soy mi mejor proyecto, a partir de hoy me tomo en serio.",
    "origen": "viral",
-   "titulo": "¿Alma gemela o pareja compatible? Lo que nadie aclara",
-   "gancho": "Si esperas a que llegue mágicamente, quizá estés dejando de construirte tú.",
-   "reto": "Anota 3 valores que no negocias en tu vida y revisa si hoy los vives tú.",
+   "titulo": "Tu mejor proyecto eres tú (empieza con 5 minutos)",
+   "gancho": "Todos hablan de ser tu mejor proyecto, pero nadie te dice por dónde arrancar un martes cualquiera.",
+   "reto": "Elige una sola cosa pequeña para ti hoy (agua, caminata, ropa) y hazla antes de las 8 pm.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Resignación: «ya me hice a la idea de estar solo», sin esperanza",
-   "menciones": 8,
-   "cita": "Cuál alma gemela yo ya me hice a la idea de estar solo",
+   "tema": "Silencio y contacto cero tras una ruptura o distancia",
+   "menciones": 20,
+   "cita": "Estamos en silencio hace cinco semanas, ahora estoy más serena.",
    "origen": "viral",
-   "titulo": "«Ya me resigné a estar solo»: lo que hay detrás",
-   "gancho": "Resignarte y estar en paz no son lo mismo. Una duele en silencio, la otra descansa.",
-   "reto": "Escribe en tu cuaderno una frase honesta: «Hoy me siento solo cuando…» y léela en voz alta.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Silencio y contacto cero tras una ruptura o distanciamiento",
-   "menciones": 12,
-   "cita": "Estoy en ese punto donde ambos dejamos de comunicarnos, ahora estoy más serena",
-   "origen": "viral",
-   "titulo": "Dejaron de hablarse: qué te dice ese silencio de ti",
-   "gancho": "El silencio no es un truco para que vuelva. Es un espejo de lo que tú necesitas.",
-   "reto": "Antes de escribirle, anota qué buscas realmente: ¿a esa persona o la calma que tenías?",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Miedo al abandono y heridas de infancia que se repiten en pareja",
-   "menciones": 6,
-   "cita": "El silencio me hizo ver mi miedo a estar sólo y mis heridas de abandono",
-   "origen": "viral",
-   "titulo": "Tu miedo a quedarte solo no es amor: es una herida",
-   "gancho": "A veces no extrañas a la persona, extrañas no sentirte abandonado. Es distinto.",
-   "reto": "Tómate un café y escribe: «La primera vez que sentí abandono fue cuando…» Solo eso.",
+   "titulo": "Contacto cero: lo que el silencio te muestra de ti",
+   "gancho": "Cuando ambos dejan de escribirse, la pregunta no es qué hará el otro, sino qué te dice a ti ese silencio.",
+   "reto": "Anota qué sentiste hoy cuando no escribiste, sin enviárselo a nadie.",
    "formato": "largo",
    "urgencia": "alta"
   },
   {
-   "tema": "Relaciones largas que se enfrían sin explicación (cambio de cuarto, silencio)",
+   "tema": "Dudas, abandono y heridas tras la ruptura (¿volverá? ¿me extraña?)",
+   "menciones": 9,
+   "cita": "Crei que nos dabamos un tiempo, pero él ya está con otra.",
+   "origen": "viral",
+   "titulo": "¿Te extraña o solo te recuerda? Pregúntate otra cosa",
+   "gancho": "Hay una pregunta que te quita más energía que la ruptura: ¿estará pensando en mí?",
+   "reto": "Cambia esa pregunta por otra: «¿Qué necesito yo hoy?» y respóndela en tres líneas.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Dejar de agradar a otros y reconstruir autoestima baja",
+   "menciones": 11,
+   "cita": "Vivía pensando en agradar a los demás para sentirme bien.",
+   "origen": "viral",
+   "titulo": "Dejé de agradar a todos y esto pasó",
+   "gancho": "Si tu día gira en torno a caerle bien a otros, tu taza siempre está vacía para ti.",
+   "reto": "Di un «no» pequeño y amable hoy a algo que no quieres hacer.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Abandonarse por cuidar a hijos, pareja o trabajo",
+   "menciones": 8,
+   "cita": "Me dediqué a mis hijos, luego a la pareja, y me dejé a mí.",
+   "origen": "viral",
+   "titulo": "Cuidaste a todos menos a ti: por dónde volver",
+   "gancho": "No te abandonaste de golpe: fue una taza a la vez, sirviendo siempre a otros.",
+   "reto": "Reserva 10 minutos hoy solo para ti, sin pantallas, y márcalos en el calendario.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Cuidar la apariencia como acto de amor propio sin buscar validación",
+   "menciones": 9,
+   "cita": "Me arreglo para gustarme a mí, no para gustar a otros.",
+   "origen": "viral",
+   "titulo": "Arreglarte no es vanidad: es decirte «me importo»",
+   "gancho": "Hay un acto silencioso de amor propio que empieza frente al espejo, no frente a nadie más.",
+   "reto": "Hoy arréglate como si alguien importante te visitara: esa persona eres tú.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Vivir feliz sin pareja y presión social por estar acompañada",
+   "menciones": 8,
+   "cita": "Yo he vivido sin pareja y vivo feliz, me ahorré muchas energías perdidas.",
+   "origen": "viral",
+   "titulo": "Estar sola no es estar incompleta",
+   "gancho": "Nadie te dijo que estar contigo podía ser un plan, no una sala de espera.",
+   "reto": "Planea una cita contigo: café, paseo o película, y cumple la cita.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Dejar de ver contenido para «gustarle a los hombres» y mirarse hacia adentro",
+   "menciones": 3,
+   "cita": "He dejado de ver videos de cómo gustarle a los hombres.",
+   "origen": "viral",
+   "titulo": "Deja de buscar cómo gustarle a él y empieza por ti",
+   "gancho": "Cada video de cómo conquistar te aleja un poco de cómo te sientes tú contigo.",
+   "reto": "Reemplaza hoy un video de «cómo gustar» por 5 minutos de escribir qué te gusta de ti.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Recuperar la confianza en tu propia palabra con una promesa diaria",
    "menciones": 4,
-   "cita": "40 años de casados y de golpe sin ninguna explicación clara se enojó",
+   "cita": "Soy una mujer que cumple lo que se promete.",
    "origen": "viral",
-   "titulo": "Cuando tu pareja se aleja sin explicar: 3 preguntas",
-   "gancho": "No siempre te van a dar una explicación. Sí puedes decidir cómo te cuidas tú.",
-   "reto": "Escribe qué necesitas de tu pareja en una frase sin reproche y guárdala para el momento justo.",
+   "titulo": "Cumple una promesa pequeña contigo hoy",
+   "gancho": "Confías en tu palabra cuando se la das a otros, pero ¿y cuando te la das a ti?",
+   "reto": "Escribe una sola promesa mínima para hoy y márcala cuando la cumplas.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Sentir que das todo y siempre eres insuficiente (cansancio familiar)",
-   "menciones": 5,
-   "cita": "Lo hago todo y para todos siempre eres insuficiente… dan ganas de salir corriendo",
+   "tema": "Hábitos que dañan y quieres soltar (alcohol, no descansar, llorar de más)",
+   "menciones": 4,
+   "cita": "Quiero dejar de tomar alcohol, está acabando con mi vida y mi familia.",
    "origen": "viral",
-   "titulo": "Das todo y nunca alcanza: ponte en la lista",
-   "gancho": "Si cada día te dejas para el final, tu taza se vacía y nadie lo nota.",
-   "reto": "Elige 5 minutos hoy solo para ti, sin celular ni tareas, y repítelo mañana.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Ponerse primero sin culpa y fijar límites",
-   "menciones": 6,
-   "cita": "Me encanta Nilda… el amor propio y el autoconocimiento es lo más importante",
-   "origen": "viral",
-   "titulo": "Ponerte primero no es egoísmo: es el orden correcto",
-   "gancho": "Nadie puede llenar tazas ajenas con la suya vacía. Empieza por la tuya.",
-   "reto": "Di un «no» pequeño hoy a algo que no quieres hacer y nota cómo se siente.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Soledad profunda y deseo de amor y familia que nunca llegó",
-   "menciones": 7,
-   "cita": "Sólo quiero lo q nunca tuve, amor y familia",
-   "origen": "viral",
-   "titulo": "Quieres amor y familia y no llega: qué sí puedes hacer",
-   "gancho": "Pedir y esperar es válido. Mientras, hay una persona a quien sí puedes amar hoy: tú.",
-   "reto": "Escribe una carta de 3 líneas a la persona que fuiste de niño, diciéndole que no está solo.",
+   "titulo": "Cambiar un hábito empieza con una sola taza distinta",
+   "gancho": "No necesitas reinventarte esta semana, solo cambiar un gesto pequeño de hoy.",
+   "reto": "Elige un solo hábito y define el primer paso de menos de 5 minutos para hoy.",
    "formato": "largo",
-   "urgencia": "alta"
+   "urgencia": "baja"
   },
   {
-   "tema": "Ya conocí varias personas y ninguna fue «la indicada»: cansancio y desesperanza",
-   "menciones": 5,
-   "cita": "Ya conocí a 4 que pensé que eran mi alma gemela ya no tengo esperanzas",
+   "tema": "Sanar el vínculo con la madre y romper patrones heredados",
+   "menciones": 2,
+   "cita": "Mi madre me manipuló para ser como ella, ya no seguiré sus pasos.",
    "origen": "viral",
-   "titulo": "Ya me equivoqué 4 veces: ¿y si el patrón soy yo?",
-   "gancho": "No es mala suerte repetida. Es un patrón que se puede mirar sin culparte.",
-   "reto": "Anota qué tuvieron en común tus últimas 3 relaciones y subraya lo que repetiste tú.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Cansancio emocional y agobio por falta de apoyo (incluso en jóvenes)",
-   "menciones": 6,
-   "cita": "Me siento cansado y agobiado… tengo 14 años y nadie ayuda",
-   "origen": "viral",
-   "titulo": "Me siento agotado y nadie me ayuda: empieza aquí",
-   "gancho": "Cuando el cansancio es grande, lo primero no es arreglar todo: es no estar solo con eso.",
-   "reto": "Cuéntale hoy a una persona de confianza cómo te sientes, aunque sea en una sola frase.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Criar sin gritos ni golpes: qué decirles a los hijos en lugar de castigar",
-   "menciones": 10,
-   "cita": "Inténtalo de nuevo con respeto, te voy a escuchar cuando estés tranquilo",
-   "origen": "viral",
-   "titulo": "Tu hijo te responde mal: lo que sí funciona hoy",
-   "gancho": "Ni cinto ni chancla: primero te regulas tú, luego le hablas con firmeza y calma.",
-   "reto": "Hoy, cuando algo te altere, respira 3 segundos antes de contestar y nota la diferencia.",
-   "formato": "short",
-   "urgencia": "media"
+   "titulo": "No tienes que repetir la vida de tu madre",
+   "gancho": "Lo que aprendiste en casa no es tu destino: es solo tu punto de partida.",
+   "reto": "Anota un patrón de tu familia que no quieres repetir y una acción distinta que sí quieres.",
+   "formato": "largo",
+   "urgencia": "baja"
   }
  ],
  "objeciones_a_la_oferta": [
-  "Me da miedo que esperar signifique quedarme solo para siempre",
-  "Ya probé varias relaciones y no funcionó, ya no tengo esperanzas",
-  "Pensar que alguien «viene a completarme» me frena en lugar de moverme",
-  "No sé cómo ponerme primero sin sentirme egoísta o culpable",
-  "El silencio o el contacto cero duele: no sé si estoy sanando o solo evitando",
-  "No tengo tiempo ni energía: ya doy todo a mi familia y siempre es poco",
-  "Creo que mi miedo al abandono viene de la infancia y no sé por dónde empezar"
+  "No sé por dónde empezar a priorizarme sin sentir culpa",
+  "Ya lo intenté y vuelvo a abandonarme por mis hijos, mi pareja o el trabajo",
+  "No quiero soltar el vínculo aunque me duela: el duelo es largo",
+  "Me da miedo quedarme sola o que no me elijan",
+  "Siento que ya es tarde por mi edad o por todo lo que perdí",
+  "Dudo si el silencio de la otra persona significa amor o desinterés"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "«Confío en el tiempo de Dios» (repetido por muchos)",
-   "respuesta": "Confiar está bien. Pero esperar no es quedarte quieto: mientras llega, cuida tu casa por dentro. Hoy, una cosa pequeña para ti."
+   "a": "No mendigo amor, me elijo yo primero",
+   "respuesta": "Qué buena frase. Hoy hazla visible: escribe una cosa pequeña que harás por ti y cúmplela. El amor propio se entrena con hechos chicos."
   },
   {
-   "a": "«Ya me hice a la idea de estar solo» / «ya no tengo esperanzas»",
-   "respuesta": "Te leo. Estar solo no es un fracaso y resignarte tampoco es paz. Empieza por no abandonarte tú. ¿Qué harías hoy por ti?"
+   "a": "Mi pareja ya está con otra y yo sigo pensando en él",
+   "respuesta": "Duele, y está bien que duela. Ponle nombre a lo que sientes en tu cuaderno. Un paso a la vez: primero volver a ti, no a él."
   },
   {
-   "a": "El «alma gemela» no existe / es un mito",
-   "respuesta": "Tal vez no haya una mitad perdida, pero sí hay personas compatibles. Primero te construyes tú; la pareja es un espejo, no una solución."
+   "a": "Tengo más de 50 años, ¿ya es tarde para amarme?",
+   "respuesta": "No es tarde: es tu momento. Hoy elige un gesto pequeño para ti, como agua, un paseo o tu ropa favorita. Empieza ahí."
   },
   {
-   "a": "Historias de silencio y ruptura (extraño pero no escribo)",
-   "respuesta": "El silencio puede ser un respiro, no un truco. Antes de escribir, pregúntate: ¿extraño a la persona o la calma que tenía?"
+   "a": "Quiero dejar un hábito que me daña (alcohol, cigarro, etc.)",
+   "respuesta": "Qué valiente decirlo. Elige un solo primer paso de menos de 5 minutos para hoy. Y si pesa mucho, pide apoyo profesional: es de sabias."
   }
  ],
  "fuentes": [
   {
    "origen": "viral",
-   "video_id": "dnuqLcWxKQg",
-   "titulo": "Una Madre Escapó Con Su Hijo En Plena Tormenta; Un Desconocido Les Abrió La Única Puerta",
-   "n": 36
-  },
-  {
-   "origen": "viral",
-   "video_id": "H2TclpwP0vU",
-   "titulo": "El Último Momento De Paz Antes De Que Todo Cambiara",
-   "n": 69
-  },
-  {
-   "origen": "viral",
    "video_id": "JJ4VYVYzxHw",
    "titulo": "SI AMBOS DEJAN DE CONTACTARSE, ESTO TERMINARÁ PASANDO | Gabriel Rolon",
-   "n": 86
+   "n": 94
   },
   {
    "origen": "viral",
-   "video_id": "LGOkeqD3dJw",
-   "titulo": "Esta Familia De Íbices Ya No Tiene A Dónde Ir",
-   "n": 57
+   "video_id": "TqSawW52wuA",
+   "titulo": "EL DÍA QUE APRENDAS A VALORARTE, TODO COMENZARÁ A CAMBIAR | Yokoi Kenji",
+   "n": 22
   },
   {
    "origen": "viral",
-   "video_id": "L-cjHNREqZk",
-   "titulo": "3 Formas en las que Dios Te Presenta a Tu Alma Gemela",
+   "video_id": "qFtokbT3G3E",
+   "titulo": "NO SUFRAS POR NADIE: Aprende a Soltar el Apego y Recupera Tu Paz | Estoicismo ",
+   "n": 14
+  },
+  {
+   "origen": "viral",
+   "video_id": "CFLbXmb-bOs",
+   "titulo": "Cómo Convertirte en una Mujer Poderosa | Domina Tu Mente y Conoce Tu Valor",
+   "n": 20
+  },
+  {
+   "origen": "viral",
+   "video_id": "2ans_R6FP3k",
+   "titulo": "ASÍ VIVE UNA MUJER FUERTE | 15 Reglas de Amor Propio, Respeto y Poder || SHI HANG YI",
+   "n": 80
+  },
+  {
+   "origen": "viral",
+   "video_id": "TXUsVf7FdVc",
+   "titulo": "Cómo la Fe en Dios Puede Hacerte Más Fuerte Mentalmente - Reflexión Cristiana",
+   "n": 76
+  },
+  {
+   "origen": "viral",
+   "video_id": "qmGwq01XOVo",
+   "titulo": "No Pienses Tanto, Solo Confía en Dios - Reflexión Cristiana",
+   "n": 99
+  },
+  {
+   "origen": "viral",
+   "video_id": "mIPo6s6hyuI",
+   "titulo": "NUNCA MÁS VUELVAS A QUEDARTE SIN DINERO APRENDE A HACER LO BÁSICO Y CAMBIA TU VIDA | Yokoi Kenji",
+   "n": 29
+  },
+  {
+   "origen": "viral",
+   "video_id": "4aKJoCq-w1M",
+   "titulo": "SOLO EL 1% DE LAS PERSONAS SIGUE ESTA REGLA MATUTINA | Yokoi Kenji",
+   "n": 12
+  },
+  {
+   "origen": "viral",
+   "video_id": "UKV5-h3DsDw",
+   "titulo": "La FILOSOFÍA del AMOR PROPIO que TRANSFORMA la VIDA de una MUJER 🧠 | Brian Tracy",
    "n": 100
   },
   {
    "origen": "viral",
-   "video_id": "Mic4BdvioEA",
-   "titulo": "5 SALMOS PODEROSOS de la Biblia Que Debes Leer Antes de un Nuevo Día",
-   "n": 98
+   "video_id": "FRC_8jRMJB8",
+   "titulo": "Verdades que debes aceptar para dejar una relación tóxica",
+   "n": 0
   },
   {
    "origen": "viral",
-   "video_id": "jRx9aJ-bpK8",
-   "titulo": "ORACIÓN DE LAS 3 AVE MARÍAS | MADRE, DALES SALUD, FE Y PROTECCIÓN A MIS HIJOS 🙏✨",
-   "n": 95
-  },
-  {
-   "origen": "viral",
-   "video_id": "NrKmpzrLmzU",
-   "titulo": "Así Prepara Dios el Encuentro con tu Alma Gemela (3 Señales)",
-   "n": 100
+   "video_id": "hLuMuCYGbGA",
+   "titulo": "Tu Corazón Cambia Cuando Aprendes a Agradecer a Dios Aun Cuando NADA Va Bien - Reflexión Cristiana",
+   "n": 71
   },
   {
    "origen": "viral",
    "video_id": "M792ZNlLS2A",
    "titulo": "Esa Persona Hará El Próximo Movimiento, No Quiere Dejarte Ir | Gabriel Rolón",
-   "n": 41
+   "n": 43
   },
   {
    "origen": "viral",
-   "video_id": "QVQ5L2BCDEI",
-   "titulo": "La Respuesta de 3 Segundos que Detiene las Malas Contestaciones",
-   "n": 57
+   "video_id": "UnE2A1vedzE",
+   "titulo": "Señales de qué eres la del proceso",
+   "n": 0
   },
   {
    "origen": "viral",
-   "video_id": "cIB92GESyrE",
-   "titulo": "El día que empiezas a ponerte primero, tu vida cambia para siempre | Nilda Chiaraviglio",
-   "n": 22
+   "video_id": "aJE8AL3uCyc",
+   "titulo": "CUIDA TU APARIENCIA: es la forma más SILENCIOSA de AMOR PROPIO |Gabriel Rolon",
+   "n": 9
   },
   {
    "origen": "viral",
-   "video_id": "9Mx_EO1QWTU",
-   "titulo": "Cuando sanas tus heridas, recuperas la tranquilidad que habías perdido | Nilda Chiaraviglio",
-   "n": 22
-  },
-  {
-   "origen": "viral",
-   "video_id": "sKQl93EOtsg",
-   "titulo": "¿Qué Pasa Realmente Cuando Oras Acostado en la Cama? (Esto Casi Nadie Lo Ve)",
+   "video_id": "2DyzfI3cVyg",
+   "titulo": "La Guía COMPLETA para que una MUJER Invierta en SÍ MISMA: Mente, Dinero y Amor Propio 🧠| Brian Tracy",
    "n": 100
   },
   {
    "origen": "viral",
-   "video_id": "uF-tZYedvDQ",
-   "titulo": "TU ABUELA QUIERE DECIRTE ALGO💫 MENSAJE ESPIRITUAL Y CANALIZACIÓN✨",
-   "n": 85
+   "video_id": "LrxxHb6UsQI",
+   "titulo": "HAZ ESTO Y TODO TE SERÁ AÑADIDO - Mateo 6:33 - Reflexión Cristiana",
+   "n": 94
   },
   {
    "origen": "viral",
-   "video_id": "imMvAaagJV0",
-   "titulo": "10 Frases que los Padres Dicen y que Destruyen la Confianza de sus Hijos",
-   "n": 46
-  },
-  {
-   "origen": "viral",
-   "video_id": "Qv-SDrb-leg",
-   "titulo": "REFLEXION: Cómo Ser Mentalmente Más Fuerte con la Fe en Dios",
-   "n": 100
-  },
-  {
-   "origen": "viral",
-   "video_id": "jevFglqnmg8",
-   "titulo": "ORACIÓN DE LAS 3 AVE MARÍAS | MADRE, GUÍA LOS ESTUDIOS Y EL FUTURO DE MIS HIJOS",
+   "video_id": "Ws1Yv1qEamA",
+   "titulo": "Si Dios Esta Contigo, Nadie Podrá Derrotarte - Reflexión Cristiana",
    "n": 99
   },
   {
    "origen": "viral",
-   "video_id": "zxVwWEpeIhk",
-   "titulo": "Las decisiones que tomas hoy pueden transformar tu futuro para siempre | Nilda Chiaraviglio",
-   "n": 21
+   "video_id": "PqwOVZw_Oag",
+   "titulo": "DIOS TE BENDECIRÁ, SÉ PACIENTE 🙏 | El Secreto de Esperar en el Tiempo de Dios - Reflexión Cristia",
+   "n": 38
   },
   {
    "origen": "viral",
-   "video_id": "yiBB-3_Fmx8",
-   "titulo": "La relación que sueñas comienza con las decisiones que tomas hoy | Nilda Chiaraviglio",
-   "n": 49
-  },
-  {
-   "origen": "viral",
-   "video_id": "-PX8yO82xys",
-   "titulo": "Ninguna relación vale más que tu tranquilidad emocional | Nilda Chiaraviglio",
-   "n": 9
+   "video_id": "cPnFUqRCB0c",
+   "titulo": "NO TE PREOCUPES MÁS 🙏 | Aprende a Confiar en Dios y Deja la Ansiedad (Reflexión Cristiana)",
+   "n": 34
   },
   {
    "origen": "propio",
-   "video_id": "CkHVcIUKB8M",
-   "titulo": "Tu greca maneja la presión mejor que tú ☕ #shorts",
+   "video_id": "v5mOP63EWMo",
+   "titulo": "Harvard siguió a miles de hombres 80 años y halló esto #shorts",
    "n": 0
   },
   {
    "origen": "propio",
-   "video_id": "hIS9811sM7s",
-   "titulo": "Un psicólogo ofreció leche a un mono… y eligió otra mamá #shorts",
+   "video_id": "BmiITINR--U",
+   "titulo": "Un médico bebió un vaso de bacterias a propósito… y ganó #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "zrjPuefR68Q",
+   "titulo": "Te rompieron el corazón… y no es una forma de hablar ❤️‍🩹 #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "B04W_wsvtHU",
+   "titulo": "Qué le pasa a tu cuerpo cuando te ROMPEN el corazón (minuto a minuto)",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "AsNLl0q59mc",
+   "titulo": "Un cafetero dio nombre a Lloyd's sin vender un seguro #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "mKZcd7GdyGA",
+   "titulo": "Si ninguno escribe primero, esto es lo que pasa #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "TmnHmdzcT-k",
+   "titulo": "Si ninguno escribe, esto termina pasando #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "-C3DdfO9oWo",
+   "titulo": "3 señales de que extrañas a alguien que nunca existió #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "v7Z_RsHLA_E",
+   "titulo": "Antes de responder, pide 5 minutos y corta la pelea #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "2i3vHEnqLH4",
+   "titulo": "Lo que tu pareja dice vs. lo que quiere decir #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "CQDq0pmEWCk",
+   "titulo": "Si te sabes la pelea de memoria, no es por eso #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "45QtUJ3sDPY",
+   "titulo": "Anota 3 cosas que se repiten en tus relaciones #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "VEL8VV-VuEA",
+   "titulo": "3 «normales» de tu infancia que marcan cómo amas hoy #shorts",
    "n": 0
   },
   {
@@ -306,74 +371,8 @@
   },
   {
    "origen": "propio",
-   "video_id": "oCzbWip5C6s",
-   "titulo": "Cambias de pareja, no de historia #shorts",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "KPkvWK4WUqE",
-   "titulo": "Amar sin perderte: la taza que no se entrega  #amor",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "NaP9YeiIl8c",
-   "titulo": "Lo que sientes y NO dices | En vivo con Germán Moreno",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "oVc3kDmHpGA",
-   "titulo": "¿Te suena familiar esta pelea en tu pareja? Mira de dónde viene",
-   "n": 1
-  },
-  {
-   "origen": "propio",
-   "video_id": "nxQvQhacrkM",
-   "titulo": "No es que la extrañes, es que temes el silencio",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "i2kdzP3Wlag",
-   "titulo": "¿Cuándo pediste algo por última vez? #amor #shorts",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "wFvMAZqybvs",
-   "titulo": "¿Puedes estar 1 hora sin mirar el celular?  #shorts #amor",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "TE_r57TgJNs",
-   "titulo": "Dependencia emocional: 3 disfraces que parecen amor",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "sE6M8a8ySvA",
-   "titulo": "3 frases que vacían tu taza sin que lo notes",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "a52e9xBySVc",
-   "titulo": "Dar por miedo a que se vayan no es amor: es una factura",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "fsb3_0QxEOk",
-   "titulo": "Cómo soltar a quien no te conviene | Psicología del amor",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "BwvcNS85NHM",
-   "titulo": "NO sacrifiques tu PAZ por amor",
+   "video_id": "42OAMxeGpCc",
+   "titulo": "Ama con todo sin dejar de ser tú #shorts",
    "n": 0
   }
  ]

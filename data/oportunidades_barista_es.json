@@ -1,0 +1,224 @@
+{
+ "perfil": "barista_es",
+ "canal": "El Barista del Ser · Historias",
+ "generado": "2026-11-30T21:33:44",
+ "videos_leidos": 15,
+ "comentarios_leidos": 10,
+ "temas": [
+  {
+   "tema": "Cómo preparar un buen tinto sin complicarse (receta casera)",
+   "menciones": 3,
+   "cita": "Agua 2000 gramos, café 40 gramos, azúcar 100 gramos, todo junto a hervir",
+   "origen": "propio",
+   "titulo": "Tu tinto no necesita ciencia: 3 pasos para uno rico",
+   "gancho": "Hay quien lo prepara con balanza y quien lo hace a ojo; hoy te cuento qué tiene en común el mejor tinto.",
+   "reto": "Prepara hoy tu tinto cambiando una sola variable (agua, cantidad o tiempo) y anota cuál sabe mejor.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "El agua como causa del sabor amargo (dato que la gente ya validó)",
+   "menciones": 1,
+   "cita": "Entonces usas agua filtrada. Esa es el Agua",
+   "origen": "propio",
+   "titulo": "Tu café amargo no es el café: es lo que le echas",
+   "gancho": "Cambias de cafetera, de marca, de molino… y el culpable estaba en la llave del agua.",
+   "reto": "Prepara dos tazas, una con agua del grifo y otra filtrada, y comenta cuál ganó.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Quitar lo amargo con azúcar: ¿truco o parche?",
+   "menciones": 2,
+   "cita": "SOLO AÑADE AZÚCAR Y YA",
+   "origen": "propio",
+   "titulo": "¿Azúcar al café amargo? Lo que de verdad estás tapando",
+   "gancho": "El azúcar arregla la taza; no siempre arregla lo que la hizo amarga. Y en la vida pasa igual.",
+   "reto": "Hoy prueba tu café sin azúcar un solo sorbo y escribe qué notas.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Nombres y costumbres del café en cada país (tinto, perico, café con leche)",
+   "menciones": 2,
+   "cita": "Así le decimos los colombianos al café tinto… con leche le decimos perico",
+   "origen": "propio",
+   "titulo": "¿Tinto, perico o cortado? Cómo le dices tú al café",
+   "gancho": "Pides lo mismo en tres países y te sirven tres cosas distintas. Vamos a aclararlo.",
+   "reto": "Comenta cómo le dices tú a tu café de la mañana y de dónde eres.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Pedir ayuda vs. poder con todo solo (ego y amistad)",
+   "menciones": 1,
+   "cita": "Ego vs amistad",
+   "origen": "propio",
+   "titulo": "¿Ego o amistad? Lo que te cuesta pedir ayuda",
+   "gancho": "Dices que puedes solo, pero hace cuánto no le pides un favor a alguien.",
+   "reto": "Pídele hoy un favor pequeño a alguien cercano y cuenta cómo se sintió.",
+   "formato": "largo",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Interacción: qué elegirías tomar para siempre (preguntas que invitan a responder)",
+   "menciones": 1,
+   "cita": "Si te condenaran a tomar algo todos los días, ¿qué sería?",
+   "origen": "propio",
+   "titulo": "Si solo pudieras tomar una bebida de por vida, ¿cuál?",
+   "gancho": "Una sola taza para siempre. Piénsalo bien, porque tu respuesta dice más de ti de lo que crees.",
+   "reto": "Responde en comentarios con tu bebida y una razón en cinco palabras.",
+   "formato": "short",
+   "urgencia": "baja"
+  },
+  {
+   "tema": "Historias con animales y petición de capítulos (serie narrada)",
+   "menciones": 1,
+   "cita": "Comenta qué animal quieres ver en el primer capítulo",
+   "origen": "propio",
+   "titulo": "Mis mejores amigos de niño no eran personas",
+   "gancho": "Antes de aprender a hablar de emociones, aprendí a escuchar a un perro y a un gallo.",
+   "reto": "Recuerda un amigo de tu infancia (humano o no) y cuéntalo en una línea.",
+   "formato": "largo",
+   "urgencia": "baja"
+  },
+  {
+   "tema": "El café y el cansancio: pedido de explicaciones claras",
+   "menciones": 1,
+   "cita": "Qué bien explicado",
+   "origen": "propio",
+   "titulo": "Lo que tu taza de la tarde le hace a tu cansancio",
+   "gancho": "No es energía lo que sientes: es un aplazamiento. Te explico la diferencia con un ejemplo de oficina.",
+   "reto": "Hoy, antes del segundo café, toma agua y cuenta cuánto cansancio real sentías.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Conseguir buen café de tu tierra (origen y calidad)",
+   "menciones": 1,
+   "cita": "Solo te mudas donde exportan ese café y ya tienes un buen café de tu tierra",
+   "origen": "propio",
+   "titulo": "El buen café quizá lo tienes cerca y no lo sabías",
+   "gancho": "Compramos importado por costumbre y pasamos de largo al tostador de la esquina.",
+   "reto": "Busca hoy un tostador local, compra una bolsa pequeña y comparte el nombre.",
+   "formato": "short",
+   "urgencia": "baja"
+  }
+ ],
+ "objeciones_a_la_oferta": [
+  "Es demasiado complicado: la gente prefiere recetas simples y rápidas (azúcar, todo junto a hervir).",
+  "Ya sé hacerlo a mi manera, sin tanto detalle técnico.",
+  "Se me hace sospechoso que sea tan simple: piden prueba o explicación clara.",
+  "Cuesta más aceptar el consejo cuando toca el ego (pedir ayuda, no poder solo)."
+ ],
+ "respuestas_sugeridas": [
+  {
+   "a": "Recetas caseras propias (cantidades, tiempos, trucos)",
+   "respuesta": "¡Qué buena receta! Cada tinto tiene su casa. Prueba cambiar solo una cosa mañana y dime si notas la diferencia. El reto de hoy: una variable, una taza."
+  },
+  {
+   "a": "Ironía o respuestas cortas tipo «solo añade azúcar»",
+   "respuesta": "Jaja, el azúcar tapa el amargo, sí. Pero a veces conviene saber qué estás tapando. Un sorbo sin azúcar hoy, solo uno. ¿Te animas?"
+  },
+  {
+   "a": "Comentarios sobre nombres o costumbres locales del café",
+   "respuesta": "¡Me encanta! Tinto, perico, cortado: cada tierra le pone su nombre. Cuéntame cómo le dices tú y desde dónde lo pides."
+  },
+  {
+   "a": "Elogios («qué bien explicado», «gracias»)",
+   "respuesta": "Gracias a ti por la compañía. Si algo te sirvió, hazlo hoy y cuéntame cómo te fue. El reto de hoy te espera en el video."
+  }
+ ],
+ "fuentes": [
+  {
+   "origen": "propio",
+   "video_id": "gtasrbxoHp8",
+   "titulo": "El café no te da energía: te esconde el cansancio ☕ #shorts",
+   "n": 1
+  },
+  {
+   "origen": "propio",
+   "video_id": "0O3UzLEUU00",
+   "titulo": "Cuando tu tinto sabe amargo, NO es por la cafetera #shorts",
+   "n": 5
+  },
+  {
+   "origen": "propio",
+   "video_id": "5DQMIWkT15Q",
+   "titulo": "¿Y si de verdad pudieras con todo tú solo? ☕ #shorts",
+   "n": 2
+  },
+  {
+   "origen": "propio",
+   "video_id": "n7E8wlLXHYE",
+   "titulo": "¿Y si pudieras ver cuántos cafés te quedan con cada persona?",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "07mMXeylX7k",
+   "titulo": "Tu café es más complejo que un diamante ☕💎 #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "EFAPv2jS608",
+   "titulo": "Compartió su agua con una planta… en medio del océano 🌱☕ #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "u70RX57CTRA",
+   "titulo": "Sobrevivir 7 días sin luz: lo que nadie te cuenta de un apagón",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "Nd_H36vCkGU",
+   "titulo": "El mejor violinista del mundo tocó en el metro… y nadie se detuvo 🎻☕ #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "i_fSyw6zLNE",
+   "titulo": "El rencor explicado con una taza de café ☕ #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "XuSYQcGm68c",
+   "titulo": "El detalle de 2 SEGUNDOS que predice si una pareja va a TERMINAR",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "vHMY8A34oTg",
+   "titulo": "Un rey contrató 400 hombres para oler la calle👃 #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "-oz7hYBhRyQ",
+   "titulo": "Un rey condenó a un hombre a tomar café… hasta morir ☕#shorts",
+   "n": 1
+  },
+  {
+   "origen": "propio",
+   "video_id": "iXt6u6rNVpQ",
+   "titulo": "La iguana espera 3 horas sin moverse 🦎 Tú reaccionas a todo como si todo fuera urgente #shorts #cafe",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "D75ltNl0LmA",
+   "titulo": "Mis mejores amigos de niño eran perros, gatos y gallos de pelea. Hoy entendí por qué 🐾☕",
+   "n": 1
+  },
+  {
+   "origen": "propio",
+   "video_id": "XDFDcD_L0p8",
+   "titulo": "☕ El Barista del Ser llega al Festival del Café de Villa de Leyva",
+   "n": 0
+  }
+ ]
+}

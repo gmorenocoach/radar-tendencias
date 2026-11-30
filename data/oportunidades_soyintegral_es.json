@@ -1,284 +1,289 @@
 {
  "perfil": "soyintegral_es",
  "canal": "Soy Integral · Salud",
- "generado": "2026-11-19T17:28:06",
+ "generado": "2026-11-30T21:33:21",
  "videos_leidos": 21,
- "comentarios_leidos": 820,
+ "comentarios_leidos": 905,
  "temas": [
   {
-   "tema": "Despensa de emergencia: qué guardar y cómo hacerlo con poco dinero",
-   "menciones": 60,
-   "cita": "Madre mía, qué mal me siento por no tener nada organizado en casa",
+   "tema": "Cada cuánto bañarse siendo adulto mayor (diario vs. 2 veces por semana)",
+   "menciones": 45,
+   "cita": "Tengo 80 años y me baño 2 veces por semana, pero me lavo mis partes íntimas todos los días",
    "origen": "viral",
-   "titulo": "Tu despensa en 10 min: 5 cosas para empezar hoy",
-   "gancho": "No necesitas una bodega, necesitas una escalera: un paquete más cada semana y listo.",
-   "reto": "Hoy anota 5 alimentos que ya comes y compra uno extra en tu próxima salida.",
+   "titulo": "¿Bañarte a diario después de los 60? Depende de esto",
+   "gancho": "Unos se bañan dos veces al día y otros dos por semana. ¿Quién tiene razón?",
+   "reto": "Hoy nota cómo está tu piel después de la ducha: ¿tirante, seca o cómoda? Anótalo en tu cuaderno.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Miedo a apagones, escasez y crisis (tres días de oscuridad, fenómeno del niño)",
-   "menciones": 25,
-   "cita": "Nos avisaron que van a cortar el agua, por eso me estoy preparando",
+   "tema": "Picazón y piel seca por el agua caliente y el jabón",
+   "menciones": 6,
+   "cita": "Mi dermatólogo me recomendó estar 15 días sin ducharme y los picores desaparecieron",
    "origen": "viral",
-   "titulo": "Cuando el miedo te grita: así lo calmas con una taza",
-   "gancho": "Prepararte es cuidar a los tuyos. Vivir asustado es otra cosa. Te cuento la diferencia.",
-   "reto": "Escribe en tu cuaderno un miedo y una acción pequeña que sí depende de ti.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Fe y confianza: «Dios proveerá» frente a estar preparados",
-   "menciones": 30,
-   "cita": "Si no tienes dinero, pídele a Cristo Jesús que provea tu despensa",
-   "origen": "viral",
-   "titulo": "Confiar y prepararte: no pelean, se abrazan",
-   "gancho": "Orar y llenar la alacena no se contradicen. Una calma tu alma, la otra tu mesa.",
-   "reto": "Antes de dormir, agradece en voz alta tres cosas que hoy sí tuviste en tu mesa.",
+   "titulo": "Tu piel pica y quizá no es la edad: es el agua",
+   "gancho": "A veces el culpable no es tu cuerpo: es la temperatura del agua y el jabón.",
+   "reto": "Hoy baja un poco la temperatura del agua y sécate a toques, sin frotar. Mañana compara.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Cuidar los riñones: bebidas, agua con limón y qué más tomar",
-   "menciones": 30,
-   "cita": "Agua con limón, lo máximo. Perejil, cilantro, jengibre y limón licuado",
+   "tema": "Fatiga, miedo y seguridad en la ducha (silla, agitarse, pena de contarlo)",
+   "menciones": 4,
+   "cita": "A mí me fatiga el baño diario pero me da pena que lo sepan",
    "origen": "viral",
-   "titulo": "3 hábitos para cuidar tus riñones sin complicarte",
-   "gancho": "El primero cuesta cero pesos y lo tienes en la llave. Aun así casi nadie lo hace bien.",
-   "reto": "Toma un vaso de agua ahora mismo y deja otro listo en tu escritorio.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Cerveza, alcohol y riñones: contradicciones y experiencias personales",
-   "menciones": 20,
-   "cita": "¿Entonces por qué mi hermano toma cerveza siempre y no se ha enfermado?",
-   "origen": "viral",
-   "titulo": "«A mí no me pasa nada»: lo que no ves de tu hábito",
-   "gancho": "Que no sientas nada hoy no significa que tu cuerpo no esté llevando la cuenta.",
-   "reto": "Hoy cambia una bebida del día por agua y anota cómo te sientes.",
+   "titulo": "¿Ducharte te cansa? No es debilidad, es información",
+   "gancho": "Si la ducha te agota, tu cuerpo te está dando un dato, no una vergüenza.",
+   "reto": "Hoy revisa tu baño: ¿hay un lugar donde sentarte y algo firme de donde agarrarte? Apunta qué falta.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Estreñimiento: alimentos que ayudan (ciruelas, fibra, linaza)",
-   "menciones": 18,
-   "cita": "Cada noche pongo 5 ciruelas en un poco de agua y las como en ayunas",
-   "origen": "viral",
-   "titulo": "Ir al baño a diario: 3 aliados que ya tienes en casa",
-   "gancho": "Tu intestino es tu segundo cerebro y hoy te está pidiendo un favor pequeño.",
-   "reto": "Esta noche deja 3 ciruelas pasas en agua para mañana en ayunas.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Ajo: cuándo y cómo consumirlo, cantidades y condiciones de salud",
-   "menciones": 15,
-   "cita": "¿Y cuánto debería consumir? ¿Me servirá para la fibromialgia?",
-   "origen": "viral",
-   "titulo": "Ajo de noche: lo que sí y lo que no te han contado",
-   "gancho": "Todos juran que el ajo cura todo. Hoy te cuento qué pasa de verdad en tu cuerpo.",
-   "reto": "Hoy suma un diente de ajo a tu cena, y si tomas medicinas, pregunta a tu médico.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Medicamentos y analgésicos: automedicación y efectos secundarios",
-   "menciones": 8,
-   "cita": "Me automedicaba y terminé con gastritis; me encantaría haber visto esto antes",
-   "origen": "viral",
-   "titulo": "Antes de tomar esa pastilla, hazte estas 3 preguntas",
-   "gancho": "Tu dolor es un mensaje. La pastilla solo le baja el volumen.",
-   "reto": "Revisa tu botiquín hoy y saca lo vencido. Ante dolor persistente, consulta a un profesional.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Perdón y gratitud al cuerpo: hablarle a tus células, enfermedad y autocuidado",
-   "menciones": 15,
-   "cita": "Hoy les hablo a mis células, que por tanto tiempo he descuidado",
-   "origen": "viral",
-   "titulo": "Háblale a tu cuerpo como a un amigo que cuidas",
-   "gancho": "Le exiges todo a tu cuerpo y casi nunca le dices gracias. Hoy cambia eso.",
-   "reto": "Pon una mano en tu pecho y dile a tu cuerpo una frase de gratitud, 1 minuto.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Conservar y congelar alimentos para ahorrar (tomates, pimientos, carne)",
-   "menciones": 14,
-   "cita": "Muy buenas ideas, nosotros congelamos los filetes extendidos en bolsas",
-   "origen": "viral",
-   "titulo": "Congela así y deja de tirar comida (y plata)",
-   "gancho": "Cada verdura que se pudre en tu nevera es dinero que se va. Esto lo frena.",
-   "reto": "Hoy congela una verdura que estés por perder, ya porcionada.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Sabiduría de las abuelas: conservas, salazones y despensas tradicionales",
+   "tema": "No poder dormir sin bañarse: el baño como ritual nocturno",
    "menciones": 10,
-   "cita": "Mi madre guardaba lomo frito en orzas con manteca; hacía conservas al baño María",
+   "cita": "Si no me baño al acostarme no puedo dormir, es una costumbre",
    "origen": "viral",
-   "titulo": "Lo que tu abuela sabía de comer sano y gastar poco",
-   "gancho": "Sin apps ni nevera inteligente, ella nunca se quedó sin nada en la mesa.",
-   "reto": "Llama hoy a alguien mayor y pídele un truco de cocina o ahorro.",
+   "titulo": "¿Por qué sin ducha no duermes? Tu ritual, explicado",
+   "gancho": "No es manía: tu cuerpo aprendió que ducha significa ya puedes soltar.",
+   "reto": "Esta noche, tras tu rutina, apaga pantallas 10 minutos antes de acostarte y mira si te cuesta menos soltar.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Anuncios que interrumpen los cuentos y el audio para dormir",
+   "menciones": 12,
+   "cita": "Cuando ya estás a punto de dormirte, los anuncios te despiertan y se va el sueño",
+   "origen": "viral",
+   "titulo": "Cuentos para dormir sin que un anuncio te despierte",
+   "gancho": "Justo cuando te relajas entra un anuncio. Hagamos que el silencio gane esta noche.",
+   "reto": "Hoy, antes de acostarte, deja el audio listo con temporizador y el celular en modo avión.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Despertarse a las 3 de la mañana y no volver a dormir",
+   "menciones": 13,
+   "cita": "Yo aquí viendo esto a las 3am",
+   "origen": "viral",
+   "titulo": "¿Te despiertas a las 3 de la mañana? Haz esto",
+   "gancho": "A las 3 a. m. no estás roto: tu cuerpo y tu cabeza se cruzaron.",
+   "reto": "Hoy deja tu cuaderno junto a la cama: si despiertas, escribe lo que te ronda y vuelve a acostarte.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Bebidas, frutas y alimentos para dormir mejor y recetas concretas",
+   "menciones": 14,
+   "cita": "El agua de coco, ¿a qué hora me la tomo? ¿Y las semillas de calabaza?",
+   "origen": "viral",
+   "titulo": "Qué tomar antes de dormir (y a qué hora hacerlo)",
+   "gancho": "No es solo qué tomas, es cuándo. Una taza a la hora justa lo cambia.",
+   "reto": "Esta noche elige una sola bebida suave de tu cocina, tómala 1 hora antes de acostarte y anota cómo dormiste.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Desconfianza hacia los médicos y la información que cambia (huevo, colesterol, pastillas)",
+   "menciones": 8,
+   "cita": "Dijeron que no se debía comer huevo, luego se retractaron, por eso no creo en nada",
+   "origen": "viral",
+   "titulo": "¿Por qué la ciencia cambia de opinión sobre lo que comes?",
+   "gancho": "Te dijeron no al huevo y luego sí. No te mintieron: la ciencia corrige.",
+   "reto": "Hoy escribe una pregunta concreta para tu próximo médico y llévala anotada a la cita.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Cómo comer y cocinar el huevo después de los 60",
+   "menciones": 10,
+   "cita": "¿Puedes hacer un resumen de 3 minutos?",
+   "origen": "viral",
+   "titulo": "El huevo después de los 60: cómo prepararlo mejor",
+   "gancho": "Frito, duro o revuelto: la forma de prepararlo importa más de lo que crees.",
+   "reto": "Hoy prepara tu huevo cocido en vez de frito y anota cómo te sientes después.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Sarcopenia, queso cottage y cuánta proteína comer en la vejez",
+   "menciones": 14,
+   "cita": "Tengo 76 años y no me puedo levantar de la silla, me canso muchísimo",
+   "origen": "viral",
+   "titulo": "¿Te cuesta levantarte de la silla? Empieza por aquí",
+   "gancho": "Si levantarte de una silla se volvió una batalla, tu cuerpo te pide fuerza, no resignación.",
+   "reto": "Hoy siéntate y párate de la silla 5 veces despacio, con respaldo cerca. Cuenta cuántas repeticiones logras.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Cuánta agua beber y cómo hacerlo si eres mayor (o tienes diabetes)",
+   "menciones": 7,
+   "cita": "Yo tomo agua cuando tengo sed; tomar a destajo es malo",
+   "origen": "viral",
+   "titulo": "¿Cuánta agua necesitas de verdad después de los 60?",
+   "gancho": "Ni ocho vasos por obligación ni esperar a la sed. Hay un punto medio.",
+   "reto": "Hoy deja un vaso de agua visible en tu mesa y bébelo a sorbos durante la mañana.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Piel firme y suplementos: qué añadir al agua (colágeno, gelatina, vitamina C)",
+   "menciones": 5,
+   "cita": "Gelatina sin sabor + vitamina C. Saludos",
+   "origen": "viral",
+   "titulo": "¿Gelatina, colágeno, matcha? Qué tiene sentido y qué no",
+   "gancho": "Cada quien jura por algo distinto para la piel. Ordenemos el menú.",
+   "reto": "Hoy revisa lo que tomas o usas para la piel y anota qué has notado de verdad con cada cosa.",
    "formato": "largo",
    "urgencia": "baja"
   }
  ],
  "objeciones_a_la_oferta": [
-  "No tengo dinero para comprar una despensa completa ni para suplementos",
-  "Desconfío: dicen lo mismo todos los meses, es terrorismo de miedo para generar vistas",
-  "Sin gas ni electricidad no puedo cocinar, así que de qué sirve almacenar",
-  "Mi caso es distinto: conozco gente que toma o come de todo y no se enferma",
-  "La comida de hoy ya no es la de antes; está alterada por la industria",
-  "No sé cómo conservar bien los alimentos y se me dañan",
-  "Mi salud ya está comprometida (riñones, estreñimiento, fibromialgia) y no sé si esto me sirve",
-  "Prefiero confiar en Dios que preocuparme por prepararme"
+  "Ya me baño a diario y me siento bien, ¿para qué cambiarlo?",
+  "Los médicos solo recetan pastillas y no se preocupan por ti, no creo en nada de lo que dicen",
+  "La información se contradice (huevo, colesterol): ¿en quién confío?",
+  "Los videos son muy largos para una idea simple: dímelo en 3 minutos",
+  "Los anuncios me arruinan el sueño que el contenido me ayuda a conseguir",
+  "Me da pena decir que la ducha o ciertas actividades me cansan"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "No tengo dinero para guardar tanta comida",
-   "respuesta": "Tampoco lo necesitas. Un paquete extra por semana alcanza. La escalera se sube de un escalón a la vez. Hoy elige uno."
+   "a": "Me baño a diario desde hace décadas y me siento bien",
+   "respuesta": "Qué bueno que tu cuerpo te lo agradece. Si tu piel y tu energía están bien, ese hábito es tuyo. Solo vigila el agua demasiado caliente. Seguimos con tu cuaderno."
   },
   {
-   "a": "Dicen lo mismo cada mes, es puro miedo",
-   "respuesta": "Te entiendo. Por eso aquí no vendemos miedo: prepararte tranquilo es cuidarte. Respira, toma tu café y haz solo lo que depende de ti."
+   "a": "Los médicos solo recetan pastillas y no se puede creer en lo que dicen",
+   "respuesta": "Te entiendo, la desconfianza tiene sus razones. Anota tus dudas antes de la cita y pide que te las expliquen. Esto no reemplaza a tu médico."
   },
   {
-   "a": "Yo tomo o como eso y nunca me ha pasado nada",
-   "respuesta": "Qué bueno que hoy te sientes bien. Pero el cuerpo no avisa siempre. Una revisión con tu médico vale más que mil anécdotas, incluida la mía."
+   "a": "Yo aquí viendo esto a las 3 a. m. y sin sueño",
+   "respuesta": "Aquí estamos contigo en la taza de las 3 a. m. Respira lento y anota lo que te ronda en un cuaderno junto a la cama. Mañana lo miramos con calma."
   },
   {
-   "a": "Tengo una condición (fibromialgia, riñones, hígado): ¿esto me sirve?",
-   "respuesta": "Cada cuerpo es distinto. Lo que cuento acompaña, no reemplaza a tu médico. Llévale tus dudas y deja que él te guíe con tu caso."
-  },
-  {
-   "a": "Mejor confío en Dios que prepararme",
-   "respuesta": "Confiar y prepararte caminan juntos. Orar calma el alma y una despensa sencilla cuida tu mesa. Haz tu parte y suelta el resto."
+   "a": "Tengo 76 años, me canso y no puedo levantarme de la silla",
+   "respuesta": "Gracias por contarlo, eso ya es valentía. Consulta con tu médico y empieza pequeño: levantarte con apoyo, despacio. Tu cuerpo todavía te escucha."
   }
  ],
  "fuentes": [
   {
    "origen": "viral",
-   "video_id": "zC-7_ccwBeo",
-   "titulo": "6 Bebidas para tener RIÑONES Sanos y Fuertes",
-   "n": 78
+   "video_id": "iKeCXG7NU3Y",
+   "titulo": "Sonidos de Lluvia en el Bosque para Dormir 🌧️ Ruido Blanco Natural, Sueño Profundo e Insomnio ASMR",
+   "n": 31
   },
   {
    "origen": "viral",
-   "video_id": "AHE7I0hNt-4",
-   "titulo": "12 Alimentos que DEBES Comprar Antes de que Acabe Octubre (y se Vacíe el Súper)",
-   "n": 100
-  },
-  {
-   "origen": "viral",
-   "video_id": "vLE9EYWT6AY",
-   "titulo": "25 alimentos que yo guardo AÑOS sin nevera ni enchufe",
-   "n": 100
-  },
-  {
-   "origen": "viral",
-   "video_id": "LQrtMZdmCck",
-   "titulo": "Cada Tipo de Analgésico y Sus Efectos en Tu Cuerpo, Explicado",
-   "n": 48
-  },
-  {
-   "origen": "viral",
-   "video_id": "8FT5rfUb4D8",
-   "titulo": "El secreto para ir al baño a diario: 5 alimentos que matan el estreñimiento",
-   "n": 87
-  },
-  {
-   "origen": "viral",
-   "video_id": "HhL9dDRGNBA",
-   "titulo": "9 Alimentos que Están Desapareciendo del Súper en México (la Gente ya los Está Acaparando)",
-   "n": 35
-  },
-  {
-   "origen": "viral",
-   "video_id": "q5g3wy6-mZM",
-   "titulo": "Hígado Graso: 7 Alimentos que lo Desinflaman y 5 que lo Empeoran (Después de los 60)",
-   "n": 24
-  },
-  {
-   "origen": "viral",
-   "video_id": "iEBdZqdiTZg",
-   "titulo": "Esto le hace la CERVEZA a tus riñones si la tomas todos los días",
-   "n": 34
-  },
-  {
-   "origen": "viral",
-   "video_id": "Ky61xN5ib5k",
-   "titulo": "12 alimentos baratos que guardo para enero (y cómo congelarlos)",
+   "video_id": "-prwW49f0p0",
+   "titulo": "¿Tienes más de 60? ¡7 errores comunes con los huevos que envenenan silenciosamente a las personas",
    "n": 97
   },
   {
    "origen": "viral",
-   "video_id": "cImoZwQ7imc",
-   "titulo": "Hígado Graso Después de los 60: 5 Señales Silenciosas que No Debes Ignorar",
-   "n": 12
+   "video_id": "KzdIuQWwXxM",
+   "titulo": "99% Duerme en 5 Minutos (SIN ANUNCIOS) con Lluvia Fuerte 🌧️ Insomnio y Sueño Profundo",
+   "n": 39
   },
   {
    "origen": "viral",
-   "video_id": "tg8e42sgZJs",
-   "titulo": "10 ALIMENTOS que no volverás a comprar después de ver cómo se fabrican ",
-   "n": 10
+   "video_id": "1Bzj82FilHc",
+   "titulo": "3 historias para dormir súper RELAJANTES – FRENAN los pensamientos de ansiedad en 5 min",
+   "n": 30
   },
   {
    "origen": "viral",
-   "video_id": "ZZEgaDF2u-k",
-   "titulo": "13 Alimentos que NO Sabías que Podías Congelar (¡Deja de Tirar Dinero!)",
-   "n": 9
+   "video_id": "LofmEFJKqRM",
+   "titulo": "La mejor fruta para comer antes de dormir y mantener los riñones sanos: ¡un médico lo explica!",
+   "n": 57
   },
   {
    "origen": "viral",
-   "video_id": "n7ex8ENZrDw",
-   "titulo": "Habla Así a Tus Células | Meditación Profunda para Dejar de Exigirte y Sanar Desde Dentro",
+   "video_id": "WdFUlEoQy0U",
+   "titulo": "12 Bebidas Ricas en Magnesio Que Te Devuelven el Sueño",
+   "n": 95
+  },
+  {
+   "origen": "viral",
+   "video_id": "aef0tP6suvE",
+   "titulo": "99% Duerme en 5 Minutos (SIN ANUNCIOS) con Lluvia Fuerte 🌧️ Duerme Profundo y Calma la Mente",
+   "n": 21
+  },
+  {
+   "origen": "viral",
+   "video_id": "Uj9wNxNY2A0",
+   "titulo": "Cada Cosa que Hace Tu Cuerpo Mientras Duermes, Explicada en 20 Minutos: del Primer Tirón a la Alarma",
+   "n": 39
+  },
+  {
+   "origen": "viral",
+   "video_id": "TX0FJVMSFqw",
+   "titulo": "Cómo deben beber agua las personas mayores para ayudar a controlar el azúcar en sangre y cuidar la",
+   "n": 16
+  },
+  {
+   "origen": "viral",
+   "video_id": "lNAlIex14w8",
+   "titulo": "¿Cada cuánto deben bañarse los adultos mayores después de los 60? ¡7 datos impactantes!",
    "n": 100
   },
   {
    "origen": "viral",
-   "video_id": "Kwms6QN1Rdw",
-   "titulo": "¡ALERTA! 10 ALIMENTOS QUE DEBES TENER ANTES QUE TERMINE OCTUBRE ",
-   "n": 11
+   "video_id": "9S_w1oHRObA",
+   "titulo": "Queso Cottage: Dí Adiós a laSarcopenia.",
+   "n": 97
   },
   {
    "origen": "viral",
-   "video_id": "-BEd9eO85SA",
-   "titulo": "Esto le Pasa a tu Cuerpo si Comes Ajo por la Noche",
-   "n": 25
+   "video_id": "hvvO9brPNZM",
+   "titulo": "¿Por qué siempre te despiertas a las 3 de la mañana?",
+   "n": 87
   },
   {
    "origen": "viral",
-   "video_id": "1Cf1joTSBy4",
-   "titulo": "🚨 10 ALIMENTOS que DEBES tener antes de que termine 2026 ",
-   "n": 2
+   "video_id": "iVrVSuAH1VY",
+   "titulo": "Cada Filtro de Tu Cuerpo Explicado en 20 Minutos: Los 8 que Te Limpian por Dentro",
+   "n": 88
   },
   {
    "origen": "viral",
-   "video_id": "7vOVW8BZcyY",
-   "titulo": "LOS 7 ALIMENTOS QUE TE SALVARÁN LA VIDA EN UNA CRISIS (DURAN AÑOS)",
-   "n": 17
+   "video_id": "DcL1aSA3Pv0",
+   "titulo": "Mayores de 60: ¡añade ESTO al agua para reafirmar la piel, reducir las arrugas y estimular el coláge",
+   "n": 14
   },
   {
    "origen": "viral",
-   "video_id": "bahDzHhfjGY",
-   "titulo": "¿Estreñimiento? Haz ESTO cuando tu intestino se bloquee #DoctorVitae",
-   "n": 11
+   "video_id": "G4aBWtZJtpw",
+   "titulo": "99% Duerme en 5 Minutos (SIN ANUNCIOS) con Lluvia Fuerte 🌧️ Insomnio y Paz Interior",
+   "n": 14
   },
   {
    "origen": "viral",
-   "video_id": "ZC9dPIYu4kg",
-   "titulo": "Jesús ¿Cómo puedo calmar mi mente cuando la ansiedad no me deja vivir?",
-   "n": 12
+   "video_id": "cfdWIzMGlWo",
+   "titulo": "La mejor fruta para comer antes de dormir y mantener los riñones sanos: ¡un médico lo explica!",
+   "n": 15
   },
   {
    "origen": "viral",
-   "video_id": "8PWanPSV5_8",
-   "titulo": "6 Alimentos que tus RIÑONES Agradecerán que Comas",
+   "video_id": "N6ivYlFDNW0",
+   "titulo": "¿Qué pasaría si despertaras hace 20.000 años?",
+   "n": 41
+  },
+  {
+   "origen": "viral",
+   "video_id": "ygABOEj8hCU",
+   "titulo": "Sonidos de Lluvia en el Bosque para Dormir 🌧️ Sueño Reparador y Alivio de la Ansiedad",
    "n": 8
+  },
+  {
+   "origen": "viral",
+   "video_id": "03Gcm5LRkCE",
+   "titulo": "99% Duerme en 5 Minutos (SIN ANUNCIOS) con Lluvia Fuerte 🌧️ Sueño Reparador y Ansiedad",
+   "n": 10
+  },
+  {
+   "origen": "viral",
+   "video_id": "QsYifJlsZ_k",
+   "titulo": "16 Cosas Asquerosas de Tu Cuerpo que Son Totalmente Normales",
+   "n": 6
   },
   {
    "origen": "propio",
