@@ -1,0 +1,125 @@
+{
+ "titulo": "El día que dices no, empiezas a volver a ti",
+ "titulos_alternativos": [
+  "Cuando por fin te eliges, algo en ti se acomoda",
+  "Dejar de complacer: el primer paso para volver a ti"
+ ],
+ "descripcion": "¿Cuántas veces has dicho que sí cuando querías decir que no? Amor propio, límites sanos y pareja sin perderte a ti: un reto de menos de 5 minutos para empezar a elegirte hoy. Esto no reemplaza el acompañamiento de un profesional si lo necesitas. Haz el reto y cuéntamelo en los comentarios.",
+ "hashtags": [
+  "#amorpropio",
+  "#limites",
+  "#autoestima",
+  "#bienestaremocional",
+  "#crecimientopersonal",
+  "#equilibrate",
+  "#germancho"
+ ],
+ "miniatura": {
+  "texto": "¿Y TÚ, CUÁNDO?",
+  "emocion": "tristeza",
+  "objeto": "taza de café vacía",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "¿Cuántas veces has dicho que sí cuando por dentro gritabas que no?",
+   "emocion": "tristeza",
+   "objeto": "taza de café",
+   "pose": "triste_acostado",
+   "prompt_visual": "tired character lying down next to an untouched coffee cup, soft warm light",
+   "broll": "tired woman sighing",
+   "segundos": 6,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: sad, drooping eyes; lying on the floor, sad; tired character lying down next to an untouched coffee cup, soft warm light; the taza de café is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 2,
+   "texto": "Yo te lo digo en confianza, como quien te sirve un café: ponerte siempre de último no es amor, es cansancio con buena educación.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno con una lista larga",
+   "pose": "senalando",
+   "prompt_visual": "character pointing at a long to-do list in a notebook, gentle expression",
+   "broll": "woman exhausted at home",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: sad, drooping eyes; pointing forward with one long finger; character pointing at a long to-do list in a notebook, gentle expression; the cuaderno con una lista larga is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 3,
+   "texto": "Y casi nadie te lo dice, pero dedicarte tiempo no es egoísmo. Es dejar de vaciarte para llenar la taza de todos los demás.",
+   "emocion": "sorpresa",
+   "objeto": "taza rebosando",
+   "pose": "butaco_tazas",
+   "prompt_visual": "character sitting on a stool surrounded by many cups, one cup empty",
+   "broll": "pouring coffee cup",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: surprised, round eyes and open mouth; sitting on a wooden stool; character sitting on a stool surrounded by many cups, one cup empty; the taza rebosando is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 4,
+   "texto": "Eso incluye a tu pareja. Una relación sana no necesita que desaparezcas. Te acompaña mientras sigues siendo tú.",
+   "emocion": "alegria",
+   "objeto": "dos tazas juntas",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "character with open arms beside two cups side by side, warm tones",
+   "broll": "couple talking calmly",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: happy, big toothy grin; arms wide open; character with open arms beside two cups side by side, warm tones; the dos tazas juntas is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 5,
+   "texto": "Un límite sano suena sencillo: «No puedo hoy, pero gracias por pensar en mí». Sin excusas largas, sin pedir perdón por existir.",
+   "emocion": "alegria",
+   "objeto": "letrero con la palabra No",
+   "pose": "letrero",
+   "prompt_visual": "character holding a sign that says No with a calm smile",
+   "broll": "woman saying no calmly",
+   "segundos": 10,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: happy, big toothy grin; holding up a blank sign board; character holding a sign that says No with a calm smile; the letrero con la palabra No is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 6,
+   "texto": "Va a incomodar al principio. La culpa llega, y es normal. No significa que hiciste algo malo, significa que estás cambiando un hábito viejo.",
+   "emocion": "miedo",
+   "objeto": "escalera pequeña",
+   "pose": "escalera",
+   "prompt_visual": "character climbing a small staircase, one step at a time, hopeful mood",
+   "broll": "woman walking up stairs",
+   "segundos": 10,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: scared, wide eyes, raised brows; climbing a tall ladder; character climbing a small staircase, one step at a time, hopeful mood; the escalera pequeña is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: abre tu cuaderno y escribe una cosa a la que le dirás que no esta semana. Una sola. Cinco minutos. Y cuéntame en los comentarios cuál fue.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "cambio",
+   "prompt_visual": "character writing in a notebook next to a steaming coffee cup, bright mood",
+   "broll": "writing in notebook",
+   "segundos": 11,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: happy, big toothy grin; arms stretched sideways; character writing in a notebook next to a steaming coffee cup, bright mood; the cuaderno y lápiz is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 8,
+   "texto": "Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "taza de café humeante",
+   "pose": "saludando",
+   "prompt_visual": "character waving goodbye holding a steaming cup, cozy background",
+   "broll": "coffee cup steam morning",
+   "segundos": 3,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: happy, big toothy grin; standing and waving; character waving goodbye holding a steaming cup, cozy background; the taza de café humeante is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno una cosa a la que le dirás que no esta semana, y cuéntala en los comentarios.",
+ "ganchos_alternativos": [
+  "¿Cuándo fue la última vez que elegiste lo que tú querías, sin pedir permiso ni sentir culpa?",
+  "Dato incómodo: mientras más dices que sí a todos, menos te escuchas a ti. Y eso también se nota en tus relaciones.",
+  "Yo pasé años diciendo que sí a todo para que me quisieran. Hasta que una tarde, frente a una taza de café fría, me di cuenta de que nadie me estaba pidiendo que desapareciera."
+ ],
+ "palabras": 159,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

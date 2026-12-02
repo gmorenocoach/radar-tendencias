@@ -638,7 +638,10 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261202-barista_es-subasto-un-billete-de-1-a-un-grupo-y-pagaron-mas-d",
+   "resultado": "ok 195s",
+   "producido_en": "2026-12-02T07:31:55"
   },
   {
    "id": "barista_es-20261203-R",
@@ -682,7 +685,10 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261202-barista_es-un-chico-de-17-anos-paso-11-dias-sin-dormir-a-prop",
+   "resultado": "ok 214s",
+   "producido_en": "2026-12-02T07:42:44"
   },
   {
    "id": "barista_es-20261204-V",

@@ -1,0 +1,114 @@
+{
+ "titulo": "5 hábitos que tu CUERPO te agradecerá hoy",
+ "titulos_alternativos": [
+  "5 cosas que tu CUERPO agradece sin que lo notes",
+  "5 hábitos que tu SUEÑO agradecerá esta noche"
+ ],
+ "descripcion": "¿Tu cuerpo te pide ayuda y no lo escuchas? Germancho te cuenta 5 hábitos simples sobre sueño, agua, movimiento, estrés y pantallas que cuidan tu bienestar sin complicarte la vida. Salud, hábitos, descanso y bienestar laboral en un solo café. Esto no reemplaza al médico. Haz el reto de hoy y cuéntame cómo te fue.",
+ "hashtags": [
+  "#salud",
+  "#habitos",
+  "#bienestar",
+  "#sueno",
+  "#estres",
+  "#cafeconproposito",
+  "#soyintegral"
+ ],
+ "miniatura": {
+  "texto": "5 HÁBITOS CUERPO",
+  "emocion": "sorpresa",
+  "objeto": "taza de café con un cuerpo humano dibujado en el vapor",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "¿De verdad crees que tu cuerpo necesita un milagro? Casi nunca. Necesita cinco gestos pequeños.",
+   "emocion": "sorpresa",
+   "objeto": "taza de café humeante",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon character jumping in surprise next to a steaming coffee cup",
+   "broll": "steaming coffee morning",
+   "segundos": 6,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: surprised, round eyes and open mouth; jumping with arms up; cartoon character jumping in surprise next to a steaming coffee cup; the taza de café humeante is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 2,
+   "texto": "Primero, el sueño. Tu cuerpo se repara de noche. Si duermes a medias, al día siguiente todo cuesta el doble.",
+   "emocion": "tristeza",
+   "objeto": "cama con luna",
+   "pose": "triste_acostado",
+   "prompt_visual": "tired cartoon character lying down with a crescent moon above",
+   "broll": "person sleeping bedroom night",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: sad, drooping eyes; lying on the floor, sad; tired cartoon character lying down with a crescent moon above; the cama con luna is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 3,
+   "texto": "Segundo, el agua. Cuando tienes sed, ya vas atrasado. Deja una botella a la vista y bebe antes de que tu cuerpo te lo pida.",
+   "emocion": "alegria",
+   "objeto": "vaso de agua",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a glass of water on a desk",
+   "broll": "drinking water glass",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: happy, big toothy grin; pointing forward with one long finger; cartoon character pointing at a glass of water on a desk; the vaso de agua is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 4,
+   "texto": "Tercero, el movimiento. No hablo de gimnasio. Hablo de levantarte cada hora, estirar la espalda y caminar un poquito.",
+   "emocion": "alegria",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a short staircase with energy",
+   "broll": "stretching office desk",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: happy, big toothy grin; climbing a tall ladder; cartoon character climbing a short staircase with energy; the escalera is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 5,
+   "texto": "Cuarto, el estrés. Respira cuatro segundos, suelta seis. Tu cuerpo no distingue entre un jefe enojado y un tigre. Avísale que estás a salvo.",
+   "emocion": "miedo",
+   "objeto": "cuaderno con una nube de preocupaciones",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character with open arms breathing calmly, stress cloud fading away",
+   "broll": "deep breathing calm",
+   "segundos": 10,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: scared, wide eyes, raised brows; arms wide open; cartoon character with open arms breathing calmly, stress cloud fading away; the cuaderno con una nube de preocupaciones is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 6,
+   "texto": "Quinto, las pantallas. Una hora antes de dormir, el celular se queda afuera. Tu cabeza descansa y tu mañana también. Si algo te duele seguido, consulta a un profesional.",
+   "emocion": "alegria",
+   "objeto": "celular apagado junto a una taza",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign next to a switched-off phone and a cup",
+   "broll": "phone off bedside table",
+   "segundos": 11,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: happy, big toothy grin; holding up a blank sign board; cartoon character holding a sign next to a switched-off phone and a cup; the celular apagado junto a una taza is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: antes de acostarte, deja el celular lejos de la cama y escribe en tu cuaderno una sola cosa que hiciste bien por tu cuerpo. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz sobre la mesa de noche",
+   "pose": "saludando",
+   "prompt_visual": "cartoon character waving goodbye holding a notebook and pencil",
+   "broll": "writing notebook bedtime",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: happy, big toothy grin; standing and waving; cartoon character waving goodbye holding a notebook and pencil; the cuaderno y lápiz sobre la mesa de noche is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  }
+ ],
+ "reto_de_hoy": "Esta noche, deja el celular fuera de la cama y escribe en tu cuaderno una cosa que hiciste bien por tu cuerpo hoy.",
+ "ganchos_alternativos": [
+  "Dato curioso: tu cuerpo hace más por ti en una noche de sueño que cualquier suplemento en un mes. Y casi nadie lo respeta. Te cuento cinco gestos para empezar.",
+  "Hace años pensé que mi cuerpo era una máquina que aguantaba todo. Dormía poco, no tomaba agua y vivía con estrés. Hasta que me pasó la factura. Hoy te cuento cinco gestos que cambié.",
+  "¿Y si el problema no es que te falte fuerza de voluntad, sino que le estás pidiendo demasiado a un cuerpo sin cuidarlo? Mira estos cinco hábitos."
+ ],
+ "palabras": 164,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

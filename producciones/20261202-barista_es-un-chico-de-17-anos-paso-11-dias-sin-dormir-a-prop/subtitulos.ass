@@ -1,0 +1,74 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H00374E6F,&H00FFFFFF,&H00201A16,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.64,Sub,,0,0,0,,{\k17}UN {\k32}CHICO {\k14}DE
+Dialogue: 0,0:00:00.64,0:00:02.21,Sub,,0,0,0,,{\k66}17 {\k41}AÑOS {\k50}PASÓ
+Dialogue: 0,0:00:02.21,0:00:03.15,Sub,,0,0,0,,{\k43}ONCE {\k33}DÍAS {\k19}SIN
+Dialogue: 0,0:00:03.15,0:00:04.27,Sub,,0,0,0,,{\k85}DORMIR. {\k14}Y {\k14}LOS
+Dialogue: 0,0:00:04.27,0:00:06.64,Sub,,0,0,0,,{\k86}CIENTÍFICOS {\k104}MIRABAN. {\k46}CUENTAN
+Dialogue: 0,0:00:06.64,0:00:07.56,Sub,,0,0,0,,{\k15}QUE {\k25}ENTRE {\k51}DICIEMBRE
+Dialogue: 0,0:00:07.56,0:00:09.66,Sub,,0,0,0,,{\k13}DE {\k179}1963 {\k19}Y
+Dialogue: 0,0:00:09.66,0:00:12.18,Sub,,0,0,0,,{\k36}ENERO {\k14}DE {\k202}1964,
+Dialogue: 0,0:00:12.18,0:00:12.91,Sub,,0,0,0,,{\k16}EN {\k20}SAN {\k37}DIEGO,
+Dialogue: 0,0:00:12.91,0:00:14.55,Sub,,0,0,0,,{\k100}CALIFORNIA, {\k14}UN {\k50}ESTUDIANTE
+Dialogue: 0,0:00:14.55,0:00:16.23,Sub,,0,0,0,,{\k58}LLAMADO {\k46}RANDY {\k64}GARDNER
+Dialogue: 0,0:00:16.23,0:00:17.17,Sub,,0,0,0,,{\k37}TENÍA {\k8}UN {\k49}PROYECTO
+Dialogue: 0,0:00:17.17,0:00:17.90,Sub,,0,0,0,,{\k20}PARA {\k14}LA {\k39}FERIA
+Dialogue: 0,0:00:17.90,0:00:19.20,Sub,,0,0,0,,{\k12}DE {\k99}CIENCIAS. {\k20}SU
+Dialogue: 0,0:00:19.20,0:00:21.12,Sub,,0,0,0,,{\k73}IDEA: {\k21}NO {\k97}DORMIR.
+Dialogue: 0,0:00:21.12,0:00:22.30,Sub,,0,0,0,,{\k28}SUS {\k53}AMIGOS {\k37}BRUCE
+Dialogue: 0,0:00:22.30,0:00:23.48,Sub,,0,0,0,,{\k73}MCALLISTER {\k21}Y {\k23}JOE
+Dialogue: 0,0:00:23.48,0:00:24.74,Sub,,0,0,0,,{\k60}MARCIANO {\k17}SE {\k49}TURNARON
+Dialogue: 0,0:00:24.74,0:00:26.56,Sub,,0,0,0,,{\k19}PARA {\k63}MANTENERLO {\k101}DESPIERTO.
+Dialogue: 0,0:00:26.56,0:00:27.52,Sub,,0,0,0,,{\k14}Y {\k12}UN {\k70}INVESTIGADOR
+Dialogue: 0,0:00:27.52,0:00:28.26,Sub,,0,0,0,,{\k20}DEL {\k39}SUEÑO {\k15}DE
+Dialogue: 0,0:00:28.26,0:00:29.91,Sub,,0,0,0,,{\k67}STANFORD, {\k42}WILLIAM {\k56}DEMENT,
+Dialogue: 0,0:00:29.91,0:00:30.56,Sub,,0,0,0,,{\k17}SE {\k30}SUMÓ {\k17}PARA
+Dialogue: 0,0:00:30.56,0:00:32.38,Sub,,0,0,0,,{\k72}OBSERVARLO {\k12}DE {\k99}CERCA.
+Dialogue: 0,0:00:32.38,0:00:33.96,Sub,,0,0,0,,{\k61}PASARON {\k19}LAS {\k78}NOCHES.
+Dialogue: 0,0:00:33.96,0:00:35.68,Sub,,0,0,0,,{\k64}PASARON {\k20}LOS {\k88}DÍAS.
+Dialogue: 0,0:00:35.68,0:00:36.79,Sub,,0,0,0,,{\k49}RANDY {\k55}EMPEZÓ {\k8}A
+Dialogue: 0,0:00:36.79,0:00:38.20,Sub,,0,0,0,,{\k46}OLVIDAR {\k80}COSAS, {\k14}A
+Dialogue: 0,0:00:38.20,0:00:40.10,Sub,,0,0,0,,{\k62}COSTARLE {\k117}CONCENTRARSE, {\k12}A
+Dialogue: 0,0:00:40.10,0:00:41.70,Sub,,0,0,0,,{\k59}CAMBIAR {\k9}DE {\k92}HUMOR.
+Dialogue: 0,0:00:41.70,0:00:42.85,Sub,,0,0,0,,{\k52}MUCHOS {\k50}ESPERABAN {\k13}QUE
+Dialogue: 0,0:00:42.85,0:00:43.50,Sub,,0,0,0,,{\k16}SU {\k35}MENTE {\k14}SE
+Dialogue: 0,0:00:43.50,0:00:45.16,Sub,,0,0,0,,{\k106}ROMPIERA. {\k48}LLEGÓ {\k13}A
+Dialogue: 0,0:00:45.16,0:00:47.90,Sub,,0,0,0,,{\k148}264 {\k74}HORAS. {\k52}UNOS
+Dialogue: 0,0:00:47.90,0:00:49.55,Sub,,0,0,0,,{\k43}ONCE {\k36}DÍAS {\k86}ENTEROS.
+Dialogue: 0,0:00:49.55,0:00:50.41,Sub,,0,0,0,,{\k14}Y {\k40}AQUÍ {\k32}VIENE
+Dialogue: 0,0:00:50.41,0:00:51.61,Sub,,0,0,0,,{\k12}LO {\k84}CURIOSO. {\k24}NO
+Dialogue: 0,0:00:51.61,0:00:52.88,Sub,,0,0,0,,{\k14}SE {\k36}VOLVIÓ {\k78}LOCO.
+Dialogue: 0,0:00:52.88,0:00:54.12,Sub,,0,0,0,,{\k41}DURMIÓ {\k24}UNAS {\k59}CATORCE
+Dialogue: 0,0:00:54.12,0:00:54.97,Sub,,0,0,0,,{\k36}HORAS {\k6}Y {\k43}CUARENTA
+Dialogue: 0,0:00:54.97,0:00:56.30,Sub,,0,0,0,,{\k67}MINUTOS, {\k14}Y {\k51}VOLVIÓ
+Dialogue: 0,0:00:56.30,0:00:56.92,Sub,,0,0,0,,{\k9}A {\k17}UN {\k36}RITMO
+Dialogue: 0,0:00:56.92,0:00:58.41,Sub,,0,0,0,,{\k96}NORMAL. {\k21}NO {\k31}TUVO
+Dialogue: 0,0:00:58.41,0:00:59.42,Sub,,0,0,0,,{\k13}QUE {\k55}DEVOLVER {\k34}CADA
+Dialogue: 0,0:00:59.42,0:01:01.05,Sub,,0,0,0,,{\k28}HORA {\k102}PERDIDA. {\k33}AUN
+Dialogue: 0,0:01:01.05,0:01:02.22,Sub,,0,0,0,,{\k37}ASÍ, {\k43}DEMENT {\k37}DIJO
+Dialogue: 0,0:01:02.22,0:01:02.91,Sub,,0,0,0,,{\k24}QUE {\k24}NO {\k21}ERA
+Dialogue: 0,0:01:02.91,0:01:04.44,Sub,,0,0,0,,{\k24}PARA {\k107}REPETIRLO. {\k21}SI
+Dialogue: 0,0:01:04.44,0:01:05.79,Sub,,0,0,0,,{\k49}DUERMES {\k24}MAL {\k63}SEGUIDO,
+Dialogue: 0,0:01:05.79,0:01:06.53,Sub,,0,0,0,,{\k22}NO {\k16}LO {\k35}TOMES
+Dialogue: 0,0:01:06.53,0:01:07.87,Sub,,0,0,0,,{\k24}COMO {\k61}RETO: {\k49}HABLA
+Dialogue: 0,0:01:07.87,0:01:09.44,Sub,,0,0,0,,{\k27}CON {\k12}UN {\k118}PROFESIONAL.
+Dialogue: 0,0:01:09.44,0:01:10.39,Sub,,0,0,0,,{\k21}EL {\k42}CAFÉ {\k33}ESTÁ
+Dialogue: 0,0:01:10.39,0:01:11.86,Sub,,0,0,0,,{\k22}PARA {\k103}DISFRUTARSE, {\k22}NO
+Dialogue: 0,0:01:11.86,0:01:13.32,Sub,,0,0,0,,{\k22}PARA {\k69}SOSTENER {\k55}NOCHES
+Dialogue: 0,0:01:13.32,0:01:15.05,Sub,,0,0,0,,{\k94}ENTERAS. {\k63}¿DORMIR {\k16}ES
+Dialogue: 0,0:01:15.05,0:01:16.27,Sub,,0,0,0,,{\k19}UNA {\k85}NECESIDAD {\k19}O
+Dialogue: 0,0:01:16.27,0:01:17.00,Sub,,0,0,0,,{\k17}UN {\k41}HÁBITO {\k15}QUE
+Dialogue: 0,0:01:17.00,0:01:18.94,Sub,,0,0,0,,{\k17}SE {\k41}PUEDE {\k136}ENTRENAR?
+Dialogue: 0,0:01:18.94,0:01:21.08,Sub,,0,0,0,,{\k20}TE {\k74}LEO. {\k121}SUSCRÍBETE:
+Dialogue: 0,0:01:21.08,0:01:22.42,Sub,,0,0,0,,{\k70}MAÑANA {\k38}HAY {\k26}OTRA
+Dialogue: 0,0:01:22.42,0:01:23.31,Sub,,0,0,0,,{\k89}HISTORIA.

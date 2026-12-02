@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H00578B2E,&H00FFFFFF,&H00201A16,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.97,Sub,,0,0,0,,{\k19}¿DE {\k45}VERDAD {\k34}CREES
+Dialogue: 0,0:00:00.97,0:00:01.66,Sub,,0,0,0,,{\k13}QUE {\k13}TU {\k43}CUERPO
+Dialogue: 0,0:00:01.66,0:00:03.32,Sub,,0,0,0,,{\k65}NECESITA {\k12}UN {\k89}MILAGRO?
+Dialogue: 0,0:00:03.32,0:00:05.29,Sub,,0,0,0,,{\k36}CASI {\k88}NUNCA. {\k73}NECESITA
+Dialogue: 0,0:00:05.29,0:00:07.23,Sub,,0,0,0,,{\k51}CINCO {\k43}GESTOS {\k100}PEQUEÑOS.
+Dialogue: 0,0:00:07.23,0:00:09.06,Sub,,0,0,0,,{\k60}PRIMERO, {\k20}EL {\k102}SUEÑO.
+Dialogue: 0,0:00:09.06,0:00:09.86,Sub,,0,0,0,,{\k19}TU {\k44}CUERPO {\k17}SE
+Dialogue: 0,0:00:09.86,0:00:11.33,Sub,,0,0,0,,{\k41}REPARA {\k13}DE {\k94}NOCHE.
+Dialogue: 0,0:00:11.33,0:00:12.03,Sub,,0,0,0,,{\k20}SI {\k43}DUERMES {\k7}A
+Dialogue: 0,0:00:12.03,0:00:13.08,Sub,,0,0,0,,{\k65}MEDIAS, {\k20}AL {\k21}DÍA
+Dialogue: 0,0:00:13.08,0:00:14.81,Sub,,0,0,0,,{\k72}SIGUIENTE {\k55}TODO {\k46}CUESTA
+Dialogue: 0,0:00:14.81,0:00:16.92,Sub,,0,0,0,,{\k14}EL {\k106}DOBLE. {\k91}SEGUNDO,
+Dialogue: 0,0:00:16.92,0:00:18.31,Sub,,0,0,0,,{\k23}EL {\k85}AGUA. {\k31}CUANDO
+Dialogue: 0,0:00:18.31,0:00:19.43,Sub,,0,0,0,,{\k29}TIENES {\k55}SED, {\k29}YA
+Dialogue: 0,0:00:19.43,0:00:21.15,Sub,,0,0,0,,{\k27}VAS {\k108}ATRASADO. {\k37}DEJA
+Dialogue: 0,0:00:21.15,0:00:21.85,Sub,,0,0,0,,{\k16}UNA {\k45}BOTELLA {\k8}A
+Dialogue: 0,0:00:21.85,0:00:22.63,Sub,,0,0,0,,{\k10}LA {\k52}VISTA {\k15}Y
+Dialogue: 0,0:00:22.63,0:00:23.48,Sub,,0,0,0,,{\k38}BEBE {\k37}ANTES {\k9}DE
+Dialogue: 0,0:00:23.48,0:00:24.08,Sub,,0,0,0,,{\k12}QUE {\k13}TU {\k36}CUERPO
+Dialogue: 0,0:00:24.08,0:00:25.68,Sub,,0,0,0,,{\k12}TE {\k11}LO {\k138}PIDA.
+Dialogue: 0,0:00:25.68,0:00:28.14,Sub,,0,0,0,,{\k78}TERCERO, {\k20}EL {\k149}MOVIMIENTO.
+Dialogue: 0,0:00:28.14,0:00:28.80,Sub,,0,0,0,,{\k29}NO {\k28}HABLO {\k9}DE
+Dialogue: 0,0:00:28.80,0:00:30.31,Sub,,0,0,0,,{\k107}GIMNASIO. {\k36}HABLO {\k8}DE
+Dialogue: 0,0:00:30.31,0:00:32.00,Sub,,0,0,0,,{\k72}LEVANTARTE {\k31}CADA {\k65}HORA,
+Dialogue: 0,0:00:32.00,0:00:33.09,Sub,,0,0,0,,{\k45}ESTIRAR {\k7}LA {\k57}ESPALDA
+Dialogue: 0,0:00:33.09,0:00:33.89,Sub,,0,0,0,,{\k23}Y {\k48}CAMINAR {\k9}UN
+Dialogue: 0,0:00:33.89,0:00:36.07,Sub,,0,0,0,,{\k111}POQUITO. {\k89}CUARTO, {\k17}EL
+Dialogue: 0,0:00:36.07,0:00:38.10,Sub,,0,0,0,,{\k101}ESTRÉS. {\k62}RESPIRA {\k41}CUATRO
+Dialogue: 0,0:00:38.10,0:00:40.50,Sub,,0,0,0,,{\k98}SEGUNDOS, {\k46}SUELTA {\k95}SEIS.
+Dialogue: 0,0:00:40.50,0:00:41.24,Sub,,0,0,0,,{\k17}TU {\k42}CUERPO {\k15}NO
+Dialogue: 0,0:00:41.24,0:00:42.18,Sub,,0,0,0,,{\k50}DISTINGUE {\k31}ENTRE {\k13}UN
+Dialogue: 0,0:00:42.18,0:00:43.34,Sub,,0,0,0,,{\k35}JEFE {\k67}ENOJADO {\k14}Y
+Dialogue: 0,0:00:43.34,0:00:44.79,Sub,,0,0,0,,{\k14}UN {\k77}TIGRE. {\k54}AVÍSALE
+Dialogue: 0,0:00:44.79,0:00:45.29,Sub,,0,0,0,,{\k13}QUE {\k30}ESTÁS {\k7}A
+Dialogue: 0,0:00:45.29,0:00:47.58,Sub,,0,0,0,,{\k113}SALVO. {\k96}QUINTO, {\k20}LAS
+Dialogue: 0,0:00:47.58,0:00:49.42,Sub,,0,0,0,,{\k130}PANTALLAS. {\k31}UNA {\k23}HORA
+Dialogue: 0,0:00:49.42,0:00:50.35,Sub,,0,0,0,,{\k34}ANTES {\k9}DE {\k50}DORMIR,
+Dialogue: 0,0:00:50.35,0:00:51.18,Sub,,0,0,0,,{\k15}EL {\k48}CELULAR {\k20}SE
+Dialogue: 0,0:00:51.18,0:00:52.80,Sub,,0,0,0,,{\k35}QUEDA {\k110}AFUERA. {\k17}TU
+Dialogue: 0,0:00:52.80,0:00:54.11,Sub,,0,0,0,,{\k45}CABEZA {\k72}DESCANSA {\k14}Y
+Dialogue: 0,0:00:54.11,0:00:55.63,Sub,,0,0,0,,{\k13}TU {\k45}MAÑANA {\k94}TAMBIÉN.
+Dialogue: 0,0:00:55.63,0:00:56.25,Sub,,0,0,0,,{\k23}SI {\k26}ALGO {\k13}TE
+Dialogue: 0,0:00:56.25,0:00:57.78,Sub,,0,0,0,,{\k35}DUELE {\k57}SEGUIDO, {\k62}CONSULTA
+Dialogue: 0,0:00:57.78,0:00:59.47,Sub,,0,0,0,,{\k14}A {\k13}UN {\k142}PROFESIONAL.
+Dialogue: 0,0:00:59.47,0:01:00.64,Sub,,0,0,0,,{\k37}RETO {\k13}DE {\k67}HOY:
+Dialogue: 0,0:01:00.64,0:01:01.87,Sub,,0,0,0,,{\k38}ANTES {\k9}DE {\k75}ACOSTARTE,
+Dialogue: 0,0:01:01.87,0:01:02.89,Sub,,0,0,0,,{\k31}DEJA {\k13}EL {\k58}CELULAR
+Dialogue: 0,0:01:02.89,0:01:03.60,Sub,,0,0,0,,{\k49}LEJOS {\k10}DE {\k12}LA
+Dialogue: 0,0:01:03.60,0:01:04.74,Sub,,0,0,0,,{\k52}CAMA {\k17}Y {\k44}ESCRIBE
+Dialogue: 0,0:01:04.74,0:01:05.61,Sub,,0,0,0,,{\k12}EN {\k13}TU {\k63}CUADERNO
+Dialogue: 0,0:01:05.61,0:01:06.70,Sub,,0,0,0,,{\k33}UNA {\k39}SOLA {\k37}COSA
+Dialogue: 0,0:01:06.70,0:01:07.71,Sub,,0,0,0,,{\k12}QUE {\k61}HICISTE {\k28}BIEN
+Dialogue: 0,0:01:07.71,0:01:09.03,Sub,,0,0,0,,{\k21}POR {\k12}TU {\k100}CUERPO.
+Dialogue: 0,0:01:09.03,0:01:11.48,Sub,,0,0,0,,{\k125}SUSCRÍBETE: {\k68}MAÑANA {\k51}HAY
+Dialogue: 0,0:01:11.48,0:01:12.68,Sub,,0,0,0,,{\k49}OTRO {\k71}RETO.

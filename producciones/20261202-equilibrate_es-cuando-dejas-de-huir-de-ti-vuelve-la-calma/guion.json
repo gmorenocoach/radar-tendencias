@@ -1,0 +1,114 @@
+{
+ "titulo": "Cuando dejas de huir de ti, vuelve la calma",
+ "titulos_alternativos": [
+  "Tu paz no se perdió: la dejaste de visitar",
+  "Sanar duele menos que seguir cargando"
+ ],
+ "descripcion": "Hay heridas que no sabías que cargabas, y por eso el amor se siente pesado. Germancho te cuenta, con una taza de café en la mano, por qué volver a ti es el primer paso para recuperar la calma en pareja, familia y vínculos. Sanación emocional, amor propio y paz interior en menos de un minuto. Y si quieres empezar hoy, te dejo un reto de menos de 5 minutos.",
+ "hashtags": [
+  "#SanacionEmocional",
+  "#AmorPropio",
+  "#PazInterior",
+  "#HeridasEmocionales",
+  "#Equilibrate",
+  "#Germancho",
+  "#RetoDeHoy"
+ ],
+ "miniatura": {
+  "texto": "RECUPERA TU PAZ",
+  "emocion": "tristeza",
+  "objeto": "taza de café con un corazón de vapor",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Quieres que alguien te dé la paz que tú mismo dejaste de darte. ¿Y si nunca se te perdió, sino que la dejaste de visitar?",
+   "emocion": "tristeza",
+   "objeto": "taza de café",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad cartoon character lying down next to a steaming coffee cup",
+   "broll": "lonely person window",
+   "segundos": 7,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: sad, drooping eyes; lying on the floor, sad; sad cartoon character lying down next to a steaming coffee cup; the taza de café is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 2,
+   "texto": "Hay heridas que ya no sangran, pero siguen mandando. Se esconden en esa reacción exagerada, en la pareja que repites con otro nombre, en el nudo cuando alguien se aleja.",
+   "emocion": "sorpresa",
+   "objeto": "venda sobre un corazón",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a heart wrapped in a bandage",
+   "broll": "couple argument silhouette",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: surprised, round eyes and open mouth; pointing forward with one long finger; cartoon character pointing at a heart wrapped in a bandage; the venda sobre un corazón is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 3,
+   "texto": "Primero, reconócela. Ponerle nombre no es debilidad: es abrir la ventana. Lo que no nombras, decide por ti sin avisar.",
+   "emocion": "alegria",
+   "objeto": "ventana abierta",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character opening a window with arms wide, soft light",
+   "broll": "open window morning",
+   "segundos": 8,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: happy, big toothy grin; arms wide open; cartoon character opening a window with arms wide, soft light; the ventana abierta is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 4,
+   "texto": "Segundo, entiéndela sin culparte. Lo que te pasó explica por qué reaccionas así, pero no define quién eres. Una cosa es la historia y otra el destino.",
+   "emocion": "alegria",
+   "objeto": "cuaderno abierto",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character on a stool writing in an open notebook, coffee cups beside",
+   "broll": "writing journal coffee",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: happy, big toothy grin; sitting on a wooden stool; cartoon character on a stool writing in an open notebook, coffee cups beside; the cuaderno abierto is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 5,
+   "texto": "Tercero, mira cómo la herida pinta tus vínculos. Cuando duele por dentro, lees cada silencio ajeno como un rechazo. Muchas veces no es rechazo: es tu herida hablando.",
+   "emocion": "miedo",
+   "objeto": "espejo",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching looking into a small mirror, thoughtful",
+   "broll": "reflection mirror person",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: scared, wide eyes, raised brows; bent over looking down; cartoon character crouching looking into a small mirror, thoughtful; the espejo is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 6,
+   "texto": "Y cuarto, dale un lugar nuevo. Respira, pon un límite sin pelear, perdona a tu ritmo. Hacer espacio para ti no es egoísmo: es empezar a no abandonarte.",
+   "emocion": "alegria",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a small staircase toward a warm light",
+   "broll": "deep breath sunrise",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: happy, big toothy grin; climbing a tall ladder; cartoon character climbing a small staircase toward a warm light; the escalera is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: toma tu cuaderno y escribe la frase «Hoy me duele que…». Complétala con sinceridad, sin filtro, en tres minutos. Y si pesa mucho, hablarlo con un profesional también es amor propio. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign beside a notebook and pencil, smiling",
+   "broll": "hand writing notebook",
+   "segundos": 10,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a coral hoodie (hood down) and coral high-top sneakers with white soles; expression: happy, big toothy grin; holding up a blank sign board; cartoon character holding a sign beside a notebook and pencil, smiling; the cuaderno y lápiz is drawn in coral. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno la frase «Hoy me duele que…» y complétala sin filtro durante tres minutos. Después comenta cómo te sentiste.",
+ "ganchos_alternativos": [
+  "¿Cuánto tiempo llevas esperando que alguien te dé la calma que tú mismo dejaste de darte? Quizás nunca se te perdió: solo dejaste de visitarla.",
+  "Dicen que el amor sana. Pero si no te sanas tú primero, cada pareja se vuelve un parche. La calma no llega con alguien: llega cuando vuelves a ti.",
+  "Hace años me aferré a una relación que dolía y le llamaba amor. No era amor: era una herida pidiendo atención. Y la calma no volvió hasta que la miré de frente."
+ ],
+ "palabras": 197,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

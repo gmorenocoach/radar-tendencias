@@ -1,0 +1,116 @@
+{
+ "titulo": "Subastó un billete de $1 a un grupo… y pagaron más de $1",
+ "titulos_alternativos": [
+  "Vendió un dólar a un aula y le pagaron más de un dólar",
+  "Un profesor de Yale subastó un billete y todos perdieron"
+ ],
+ "descripcion": "En 1971, un economista de Yale propuso subastar un simple billete de un dólar, con una regla pequeña y traicionera. Lo que pasó después se ha repetido una y otra vez, y casi nadie lo vio venir.\nFuente: Martin Shubik, «The Dollar Auction Game», Journal of Conflict Resolution, 1971.\n¿Te retirarías temprano o seguirías subiendo para no perder lo que ya pusiste?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#dinero",
+  "#economia",
+  "#psicologia",
+  "#finanzaspersonales"
+ ],
+ "miniatura": {
+  "texto": "PAGÓ MÁS DE $1",
+  "emocion": "sorpresa",
+  "objeto": "billete de un dólar sobre una mesa",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Pon un billete de un dólar sobre la mesa. Vamos a subastarlo.",
+   "emocion": "complicidad",
+   "objeto": "billete de un dólar",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign with a one dollar bill on a wooden table, warm coffee shop light",
+   "broll": "dollar bill table",
+   "segundos": 3,
+   "broll_fuente": "754f7137753054bb.mp4"
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que en 1971 un economista de la Universidad de Yale, Martin Shubik, propuso un juego muy simple. Un billete de un dólar, un grupo de personas y una subasta con una regla pequeña.",
+   "emocion": "curiosidad",
+   "objeto": "billete y mazo de subasta",
+   "pose": "senalando",
+   "prompt_visual": "1970s university classroom, economist pointing at a dollar bill on a desk, vintage tone",
+   "broll": "auction hammer",
+   "segundos": 10,
+   "broll_fuente": "7fbb1e612dd0e743.mp4"
+  },
+  {
+   "n": 3,
+   "texto": "El mejor postor se lleva el billete y paga lo que ofreció. Hasta ahí, normal. Las ofertas empiezan en centavos y todos piensan: qué negocio tan redondo.",
+   "emocion": "entusiasmo",
+   "objeto": "manos levantadas con monedas",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "hands raised bidding with coins, excited cartoon crowd, bright colors",
+   "broll": "hands holding cash",
+   "segundos": 8,
+   "broll_fuente": "8d6bd08693cea770.mp4"
+  },
+  {
+   "n": 4,
+   "texto": "Pero la trampa estaba en el segundo lugar. El segundo mejor postor también paga su oferta, y no se lleva nada. Entonces alguien llega a 98 centavos, otro a 99, y quien va segundo piensa: mejor subo a un dólar que perder lo que ya puse.",
+   "emocion": "tensión",
+   "objeto": "escalera de ofertas",
+   "pose": "escalera",
+   "prompt_visual": "cartoon barista climbing a tall staircase of coins toward a floating dollar bill, tense mood",
+   "broll": "stairs climbing coins",
+   "segundos": 12,
+   "broll_fuente": "4218016bb098a817.mp4"
+  },
+  {
+   "n": 5,
+   "texto": "Y así se sigue escalando. Cada uno sube para no perder lo que ya puso, y el juego se alarga, se alarga, se alarga.",
+   "emocion": "agobio",
+   "objeto": "montaña de monedas",
+   "pose": "agachado",
+   "prompt_visual": "cartoon barista crouching beside a growing pile of coins, worried face, dim light",
+   "broll": "coins stacking close up",
+   "segundos": 8,
+   "broll_fuente": "aea035f633d233b1.mp4"
+  },
+  {
+   "n": 6,
+   "texto": "Y aquí viene el giro. En las repeticiones del juego, las ofertas pasaron con frecuencia de un dólar. Nadie quería ganar un dólar: querían dejar de perder lo que ya habían puesto.",
+   "emocion": "sorpresa",
+   "objeto": "billete de un dólar gigante",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista jumping in surprise next to a giant dollar bill with price tag above one dollar",
+   "broll": "dollar bill close up",
+   "segundos": 9,
+   "broll_fuente": "98ae5041e995c2e7.mp4"
+  },
+  {
+   "n": 7,
+   "texto": "A veces lo que ya gastaste en algo no debería decidir cuánto más vas a gastar. Y aun así, nos cuesta soltarlo. Te lo dejo con el café: en una subasta así, ¿te retirarías temprano o seguirías subiendo para no perder lo que ya pusiste? A o B, te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista on a stool with coffee cups, warm smile, cozy cafe, notebook on the counter",
+   "broll": "coffee cup table",
+   "segundos": 10,
+   "broll_fuente": "8e6df6d775a5821e.mp4"
+  }
+ ],
+ "pregunta_final": "¿Te retirarías temprano (A) o seguirías subiendo para no perder lo que ya pusiste (B)?",
+ "reto_de_hoy": "¿Te retirarías temprano (A) o seguirías subiendo para no perder lo que ya pusiste (B)?",
+ "ganchos_alternativos": [
+  "Un billete de un dólar se vendió por más de un dólar, y nadie fue engañado.",
+  "Imagina una subasta donde el que pierde también paga. ¿Entrarías?",
+  "En una universidad de Yale, un dólar costó más de un dólar. Te cuento cómo."
+ ],
+ "palabras": 230,
+ "canal": "barista",
+ "color": "#6F4E37",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "dinero-subastounbilletedeundola",
+ "visual": "broll"
+}

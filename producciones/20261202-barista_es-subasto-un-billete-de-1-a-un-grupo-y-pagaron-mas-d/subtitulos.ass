@@ -1,0 +1,89 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H00374E6F,&H00FFFFFF,&H00201A16,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.91,Sub,,0,0,0,,{\k31}PON {\k10}UN {\k49}BILLETE
+Dialogue: 0,0:00:00.91,0:00:01.58,Sub,,0,0,0,,{\k16}DE {\k14}UN {\k37}DÓLAR
+Dialogue: 0,0:00:01.58,0:00:02.52,Sub,,0,0,0,,{\k29}SOBRE {\k12}LA {\k53}MESA.
+Dialogue: 0,0:00:02.52,0:00:04.40,Sub,,0,0,0,,{\k38}VAMOS {\k6}A {\k144}SUBASTARLO.
+Dialogue: 0,0:00:04.40,0:00:05.07,Sub,,0,0,0,,{\k42}CUENTAN {\k13}QUE {\k13}EN
+Dialogue: 0,0:00:05.07,0:00:07.54,Sub,,0,0,0,,{\k165}1971 {\k21}UN {\k60}ECONOMISTA
+Dialogue: 0,0:00:07.54,0:00:08.41,Sub,,0,0,0,,{\k10}DE {\k9}LA {\k67}UNIVERSIDAD
+Dialogue: 0,0:00:08.41,0:00:09.52,Sub,,0,0,0,,{\k15}DE {\k46}YALE, {\k50}MARTIN
+Dialogue: 0,0:00:09.52,0:00:10.70,Sub,,0,0,0,,{\k59}SHUBIK, {\k46}PROPUSO {\k13}UN
+Dialogue: 0,0:00:10.70,0:00:12.61,Sub,,0,0,0,,{\k45}JUEGO {\k36}MUY {\k109}SIMPLE.
+Dialogue: 0,0:00:12.61,0:00:13.48,Sub,,0,0,0,,{\k19}UN {\k53}BILLETE {\k15}DE
+Dialogue: 0,0:00:13.48,0:00:14.48,Sub,,0,0,0,,{\k13}UN {\k70}DÓLAR, {\k17}UN
+Dialogue: 0,0:00:14.48,0:00:15.58,Sub,,0,0,0,,{\k36}GRUPO {\k12}DE {\k63}PERSONAS
+Dialogue: 0,0:00:15.58,0:00:16.53,Sub,,0,0,0,,{\k17}Y {\k21}UNA {\k57}SUBASTA
+Dialogue: 0,0:00:16.53,0:00:17.45,Sub,,0,0,0,,{\k26}CON {\k29}UNA {\k37}REGLA
+Dialogue: 0,0:00:17.45,0:00:19.17,Sub,,0,0,0,,{\k110}PEQUEÑA. {\k22}EL {\k39}MEJOR
+Dialogue: 0,0:00:19.17,0:00:20.09,Sub,,0,0,0,,{\k51}POSTOR {\k14}SE {\k27}LLEVA
+Dialogue: 0,0:00:20.09,0:00:20.94,Sub,,0,0,0,,{\k12}EL {\k52}BILLETE {\k22}Y
+Dialogue: 0,0:00:20.94,0:00:21.51,Sub,,0,0,0,,{\k34}PAGA {\k13}LO {\k11}QUE
+Dialogue: 0,0:00:21.51,0:00:23.08,Sub,,0,0,0,,{\k90}OFRECIÓ. {\k37}HASTA {\k29}AHÍ,
+Dialogue: 0,0:00:23.08,0:00:24.71,Sub,,0,0,0,,{\k98}NORMAL. {\k22}LAS {\k43}OFERTAS
+Dialogue: 0,0:00:24.71,0:00:25.89,Sub,,0,0,0,,{\k45}EMPIEZAN {\k8}EN {\k65}CENTAVOS
+Dialogue: 0,0:00:25.89,0:00:27.17,Sub,,0,0,0,,{\k17}Y {\k36}TODOS {\k74}PIENSAN:
+Dialogue: 0,0:00:27.17,0:00:28.15,Sub,,0,0,0,,{\k19}QUÉ {\k57}NEGOCIO {\k23}TAN
+Dialogue: 0,0:00:28.15,0:00:29.45,Sub,,0,0,0,,{\k93}REDONDO. {\k26}PERO {\k12}LA
+Dialogue: 0,0:00:29.45,0:00:30.46,Sub,,0,0,0,,{\k41}TRAMPA {\k49}ESTABA {\k12}EN
+Dialogue: 0,0:00:30.46,0:00:31.91,Sub,,0,0,0,,{\k14}EL {\k49}SEGUNDO {\k82}LUGAR.
+Dialogue: 0,0:00:31.91,0:00:32.88,Sub,,0,0,0,,{\k23}EL {\k44}SEGUNDO {\k29}MEJOR
+Dialogue: 0,0:00:32.88,0:00:34.23,Sub,,0,0,0,,{\k49}POSTOR {\k53}TAMBIÉN {\k33}PAGA
+Dialogue: 0,0:00:34.23,0:00:35.21,Sub,,0,0,0,,{\k14}SU {\k63}OFERTA, {\k22}Y
+Dialogue: 0,0:00:35.21,0:00:35.80,Sub,,0,0,0,,{\k17}NO {\k12}SE {\k30}LLEVA
+Dialogue: 0,0:00:35.80,0:00:37.62,Sub,,0,0,0,,{\k72}NADA. {\k73}ENTONCES {\k36}ALGUIEN
+Dialogue: 0,0:00:37.62,0:00:38.83,Sub,,0,0,0,,{\k34}LLEGA {\k12}A {\k77}98
+Dialogue: 0,0:00:38.83,0:00:40.35,Sub,,0,0,0,,{\k95}CENTAVOS, {\k46}OTRO {\k10}A
+Dialogue: 0,0:00:40.35,0:00:41.95,Sub,,0,0,0,,{\k117}99, {\k19}Y {\k23}QUIEN
+Dialogue: 0,0:00:41.95,0:00:43.56,Sub,,0,0,0,,{\k16}VA {\k56}SEGUNDO {\k89}PIENSA:
+Dialogue: 0,0:00:43.56,0:00:44.56,Sub,,0,0,0,,{\k53}MEJOR {\k36}SUBO {\k10}A
+Dialogue: 0,0:00:44.56,0:00:45.29,Sub,,0,0,0,,{\k16}UN {\k42}DÓLAR {\k15}QUE
+Dialogue: 0,0:00:45.29,0:00:46.06,Sub,,0,0,0,,{\k46}PERDER {\k14}LO {\k16}QUE
+Dialogue: 0,0:00:46.06,0:00:47.26,Sub,,0,0,0,,{\k20}YA {\k81}PUSE. {\k20}Y
+Dialogue: 0,0:00:47.26,0:00:48.19,Sub,,0,0,0,,{\k43}ASÍ {\k17}SE {\k33}SIGUE
+Dialogue: 0,0:00:48.19,0:00:50.13,Sub,,0,0,0,,{\k115}ESCALANDO. {\k43}CADA {\k36}UNO
+Dialogue: 0,0:00:50.13,0:00:50.93,Sub,,0,0,0,,{\k37}SUBE {\k27}PARA {\k16}NO
+Dialogue: 0,0:00:50.93,0:00:51.64,Sub,,0,0,0,,{\k43}PERDER {\k13}LO {\k15}QUE
+Dialogue: 0,0:00:51.64,0:00:52.52,Sub,,0,0,0,,{\k16}YA {\k60}PUSO, {\k12}Y
+Dialogue: 0,0:00:52.52,0:00:53.29,Sub,,0,0,0,,{\k15}EL {\k43}JUEGO {\k19}SE
+Dialogue: 0,0:00:53.29,0:00:55.23,Sub,,0,0,0,,{\k87}ALARGA, {\k19}SE {\k88}ALARGA,
+Dialogue: 0,0:00:55.23,0:00:56.52,Sub,,0,0,0,,{\k19}SE {\k93}ALARGA. {\k18}Y
+Dialogue: 0,0:00:56.52,0:00:57.39,Sub,,0,0,0,,{\k32}AQUÍ {\k38}VIENE {\k16}EL
+Dialogue: 0,0:00:57.39,0:00:58.52,Sub,,0,0,0,,{\k80}GIRO. {\k16}EN {\k17}LAS
+Dialogue: 0,0:00:58.52,0:00:59.80,Sub,,0,0,0,,{\k72}REPETICIONES {\k15}DEL {\k41}JUEGO,
+Dialogue: 0,0:00:59.80,0:01:01.00,Sub,,0,0,0,,{\k19}LAS {\k46}OFERTAS {\k55}PASARON
+Dialogue: 0,0:01:01.00,0:01:01.86,Sub,,0,0,0,,{\k15}CON {\k56}FRECUENCIA {\k15}DE
+Dialogue: 0,0:01:01.86,0:01:03.32,Sub,,0,0,0,,{\k13}UN {\k82}DÓLAR. {\k51}NADIE
+Dialogue: 0,0:01:03.32,0:01:04.19,Sub,,0,0,0,,{\k42}QUERÍA {\k36}GANAR {\k9}UN
+Dialogue: 0,0:01:04.19,0:01:05.76,Sub,,0,0,0,,{\k74}DÓLAR: {\k44}QUERÍAN {\k38}DEJAR
+Dialogue: 0,0:01:05.76,0:01:06.47,Sub,,0,0,0,,{\k12}DE {\k43}PERDER {\k16}LO
+Dialogue: 0,0:01:06.47,0:01:07.35,Sub,,0,0,0,,{\k20}QUE {\k24}YA {\k44}HABÍAN
+Dialogue: 0,0:01:07.35,0:01:08.85,Sub,,0,0,0,,{\k95}PUESTO. {\k13}A {\k42}VECES
+Dialogue: 0,0:01:08.85,0:01:09.26,Sub,,0,0,0,,{\k14}LO {\k14}QUE {\k14}YA
+Dialogue: 0,0:01:09.26,0:01:10.36,Sub,,0,0,0,,{\k58}GASTASTE {\k14}EN {\k37}ALGO
+Dialogue: 0,0:01:10.36,0:01:11.56,Sub,,0,0,0,,{\k19}NO {\k49}DEBERÍA {\k53}DECIDIR
+Dialogue: 0,0:01:11.56,0:01:12.56,Sub,,0,0,0,,{\k53}CUÁNTO {\k27}MÁS {\k20}VAS
+Dialogue: 0,0:01:12.56,0:01:13.76,Sub,,0,0,0,,{\k7}A {\k100}GASTAR. {\k13}Y
+Dialogue: 0,0:01:13.76,0:01:14.51,Sub,,0,0,0,,{\k21}AUN {\k35}ASÍ, {\k20}NOS
+Dialogue: 0,0:01:14.51,0:01:16.00,Sub,,0,0,0,,{\k29}CUESTA {\k104}SOLTARLO. {\k15}TE
+Dialogue: 0,0:01:16.00,0:01:16.52,Sub,,0,0,0,,{\k13}LO {\k24}DEJO {\k15}CON
+Dialogue: 0,0:01:16.52,0:01:17.64,Sub,,0,0,0,,{\k9}EL {\k85}CAFÉ: {\k17}EN
+Dialogue: 0,0:01:17.64,0:01:18.69,Sub,,0,0,0,,{\k16}UNA {\k48}SUBASTA {\k42}ASÍ,
+Dialogue: 0,0:01:18.69,0:01:20.20,Sub,,0,0,0,,{\k29}¿TE {\k60}RETIRARÍAS {\k62}TEMPRANO
+Dialogue: 0,0:01:20.20,0:01:21.47,Sub,,0,0,0,,{\k21}O {\k53}SEGUIRÍAS {\k52}SUBIENDO
+Dialogue: 0,0:01:21.47,0:01:22.28,Sub,,0,0,0,,{\k24}PARA {\k15}NO {\k42}PERDER
+Dialogue: 0,0:01:22.28,0:01:22.74,Sub,,0,0,0,,{\k13}LO {\k17}QUE {\k16}YA
+Dialogue: 0,0:01:22.74,0:01:24.07,Sub,,0,0,0,,{\k96}PUSISTE? {\k27}A {\k9}O
+Dialogue: 0,0:01:24.07,0:01:25.19,Sub,,0,0,0,,{\k34}B, {\k17}TE {\k62}LEO.
+Dialogue: 0,0:01:25.19,0:01:27.07,Sub,,0,0,0,,{\k102}SUSCRÍBETE: {\k59}MAÑANA {\k27}HAY
+Dialogue: 0,0:01:27.07,0:01:28.19,Sub,,0,0,0,,{\k23}OTRA {\k88}HISTORIA.

@@ -626,7 +626,10 @@
    "referencia_video_id": "cIB92GESyrE",
    "tipo_contenido": "atraccion",
    "nivel": "club",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261202-equilibrate_es-el-dia-que-dices-no-empiezas-a-volver-a-ti",
+   "resultado": "ok 235s",
+   "producido_en": "2026-12-02T07:39:10"
   },
   {
    "id": "equilibrate_es-20261203-R",
@@ -682,7 +685,10 @@
    "referencia_video_id": "9Mx_EO1QWTU",
    "tipo_contenido": "atraccion",
    "nivel": "club",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261202-equilibrate_es-cuando-dejas-de-huir-de-ti-vuelve-la-calma",
+   "resultado": "ok 216s",
+   "producido_en": "2026-12-02T07:46:20"
   },
   {
    "id": "equilibrate_es-20261205-S",

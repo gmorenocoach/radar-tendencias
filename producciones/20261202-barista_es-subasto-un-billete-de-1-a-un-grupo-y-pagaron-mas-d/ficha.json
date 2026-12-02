@@ -1,0 +1,34 @@
+{
+ "fuente": {
+  "tema": "Subastó un billete de un dólar… y pagaron más de un dólar",
+  "historia_id": "dinero-subastounbilletedeundola",
+  "fuente_historia": "Martin Shubik, «The Dollar Auction Game: A Paradox in Noncooperative Behavior and Escalation», Journal of Conflict Resolution, 1971; Wikipedia: «Dollar auction»"
+ },
+ "historia": {
+  "titulo": "Subastó un billete de un dólar… y pagaron más de un dólar",
+  "hecho": "En 1971, el economista Martin Shubik, de la Universidad de Yale, propuso un juego muy simple: subastar un billete de un dólar. La regla tenía una trampa. El mejor postor se lleva el billete y paga lo que ofreció, pero el segundo mejor también paga su oferta y no se lleva nada. Las ofertas empiezan en centavos y parece un negocio redondo. Pero cuando alguien llega a 99 centavos y otro va en 98, quien va segundo prefiere subir a un dólar antes que perder lo que ya puso, y así se sigue escalando. En las repeticiones del juego, las ofertas pasaron con frecuencia de un dólar.",
+  "giro": "Nadie quería ganar un dólar: querían dejar de perder lo que ya habían puesto, y por eso pagaron más de un dólar por un billete de un dólar.",
+  "fuente": "Martin Shubik, «The Dollar Auction Game: A Paradox in Noncooperative Behavior and Escalation», Journal of Conflict Resolution, 1971; Wikipedia: «Dollar auction»",
+  "certeza": "alta",
+  "conexion_eje": "Lo que ya gastaste en algo no debería decidir cuánto más vas a gastar, aunque a todos nos cueste soltarlo.",
+  "gancho": "Pon un billete de un dólar sobre la mesa. Vamos a subastarlo.",
+  "pregunta_binaria": "En una subasta así, ¿te retirarías temprano o seguirías subiendo para no perder lo que ya pusiste?",
+  "broll": [
+   "dollar bill table",
+   "auction hammer",
+   "hands holding cash"
+  ],
+  "id": "dinero-subastounbilletedeundola",
+  "eje": "dinero",
+  "usada": false,
+  "creada": "2026-11-12"
+ },
+ "adn": {
+  "tema_central": "En 1971, el economista Martin Shubik, de la Universidad de Yale, propuso un juego muy simple: subastar un billete de un dólar. La regla tenía una trampa. El mejor postor se lleva el billete y paga lo que ofreció, pero el segundo mejor también paga su oferta y no se lleva nada. Las ofertas empiezan en centavos y parece un negocio redondo. Pero cuando alguien llega a 99 centavos y otro va en 98, quien va segundo prefiere subir a un dólar antes que perder lo que ya puso, y así se sigue escalando. En las repeticiones del juego, las ofertas pasaron con frecuencia de un dólar.",
+  "tipo_de_gancho": "historia",
+  "gancho_primeros_segundos": "Pon un billete de un dólar sobre la mesa. Vamos a subastarlo.",
+  "emocion_dominante": "sorpresa",
+  "formula_del_titulo": "[figura] + [acción extrema] + a + [persona] + [acción cotidiana]… + giro",
+  "por_que_funciona": "historia real con giro y pregunta binaria"
+ }
+}

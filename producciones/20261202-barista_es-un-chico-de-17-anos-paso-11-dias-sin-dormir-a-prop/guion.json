@@ -1,0 +1,116 @@
+{
+ "titulo": "Un chico de 17 años pasó 11 días sin dormir a propósito",
+ "titulos_alternativos": [
+  "Un adolescente retó al sueño 11 días… y lo observó Stanford",
+  "11 días despierto a los 17: lo que pasó al final sorprendió"
+ ],
+ "descripcion": "Entre diciembre de 1963 y enero de 1964, en San Diego, un estudiante de 17 años se quedó despierto 264 horas para una feria de ciencias, con un investigador de Stanford mirando. Lo que pasó después no es lo que muchos esperaban.\nFuente: William Dement, The Promise of Sleep (1999); Stanford Medicine.\n¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#salud",
+  "#sueño",
+  "#ciencia",
+  "#bienestar"
+ ],
+ "miniatura": {
+  "texto": "11 DÍAS SIN DORMIR",
+  "emocion": "sorpresa",
+  "objeto": "taza de café y reloj despertador",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Un chico de 17 años pasó once días sin dormir. Y los científicos miraban.",
+   "emocion": "asombro",
+   "objeto": "reloj despertador",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise next to a giant alarm clock at night",
+   "broll": "alarm clock night",
+   "segundos": 3,
+   "broll_fuente": "8de8b71399243f1f.mp4"
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que entre diciembre de 1963 y enero de 1964, en San Diego, California, un estudiante llamado Randy Gardner tenía un proyecto para la feria de ciencias. Su idea: no dormir.",
+   "emocion": "curiosidad",
+   "objeto": "cuaderno",
+   "pose": "saludando",
+   "prompt_visual": "1960s teenage boy at a desk with a science fair poster, San Diego bedroom, warm retro tones",
+   "broll": "1960s science fair",
+   "segundos": 10,
+   "broll_fuente": "fd3982e69de5fa26.mp4"
+  },
+  {
+   "n": 3,
+   "texto": "Sus amigos Bruce McAllister y Joe Marciano se turnaron para mantenerlo despierto. Y un investigador del sueño de Stanford, William Dement, se sumó para observarlo de cerca.",
+   "emocion": "complicidad",
+   "objeto": "taza",
+   "pose": "senalando",
+   "prompt_visual": "two teenage friends and a scientist in glasses watching a tired teen in a 1960s room",
+   "broll": "1960s sleep laboratory",
+   "segundos": 8,
+   "broll_fuente": "26748cf683e4ace5.mp4"
+  },
+  {
+   "n": 4,
+   "texto": "Pasaron las noches. Pasaron los días. Randy empezó a olvidar cosas, a costarle concentrarse, a cambiar de humor. Muchos esperaban que su mente se rompiera.",
+   "emocion": "tensión",
+   "objeto": "taza vacía",
+   "pose": "aburrido",
+   "prompt_visual": "exhausted teenager with heavy eyelids at night, empty coffee cup on the table, dim light",
+   "broll": "sleepless night bed",
+   "segundos": 9,
+   "broll_fuente": "2aa65fda481fbe78.mp4"
+  },
+  {
+   "n": 5,
+   "texto": "Llegó a 264 horas. Unos once días enteros. Y aquí viene lo curioso.",
+   "emocion": "expectativa",
+   "objeto": "escalera de números",
+   "pose": "escalera",
+   "prompt_visual": "cartoon barista climbing a tall staircase with a glowing 264 at the top",
+   "broll": "clock hands spinning",
+   "segundos": 7,
+   "broll_fuente": "8de8b71399243f1f.mp4"
+  },
+  {
+   "n": 6,
+   "texto": "No se volvió loco. Durmió unas catorce horas y cuarenta minutos, y volvió a un ritmo normal. No tuvo que devolver cada hora perdida. Aun así, Dement dijo que no era para repetirlo.",
+   "emocion": "alivio",
+   "objeto": "cama",
+   "pose": "triste_acostado",
+   "prompt_visual": "teenager sleeping peacefully in a bed, soft morning light, cartoon barista tucking a blanket",
+   "broll": "person sleeping peacefully",
+   "segundos": 10,
+   "broll_fuente": "b90f31c16881cd26.mp4"
+  },
+  {
+   "n": 7,
+   "texto": "Si duermes mal seguido, no lo tomes como reto: habla con un profesional. El café está para disfrutarse, no para sostener noches enteras. ¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza humeante",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting on a stool with steaming cups, cozy cafe at night, warm light",
+   "broll": "coffee cup steam",
+   "segundos": 13,
+   "broll_fuente": "8de8b71399243f1f.mp4"
+  }
+ ],
+ "pregunta_final": "¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "reto_de_hoy": "¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "ganchos_alternativos": [
+  "Once días sin dormir, a los 17 años, con un científico de Stanford tomando notas.",
+  "Te dicen que sin dormir te vuelves loco. Un estudiante de San Diego quiso comprobarlo.",
+  "264 horas despierto. Y no, no terminó como esperaban."
+ ],
+ "palabras": 184,
+ "canal": "barista",
+ "color": "#6F4E37",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-unestudiantepaso11diassi",
+ "visual": "broll"
+}

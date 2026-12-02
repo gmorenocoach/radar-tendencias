@@ -520,8 +520,9 @@
    ],
    "id": "dinero-subastounbilletedeundola",
    "eje": "dinero",
-   "usada": false,
-   "creada": "2026-11-12"
+   "usada": true,
+   "creada": "2026-11-12",
+   "produccion": "20261202-barista_es-subasto-un-billete-de-1-a-un-grupo-y-pagaron-mas-d"
   },
   {
    "titulo": "Puso 24 mermeladas en una mesa… y vendió menos",
@@ -773,9 +774,10 @@
    ],
    "id": "salud-unestudiantepaso11diassi",
    "eje": "salud",
-   "usada": false,
+   "usada": true,
    "creada": "2026-11-12",
-   "produccion_en": "20261113-soyintegral_en-a-teen-skipped-sleep-for-11-days-while-scientists-"
+   "produccion_en": "20261113-soyintegral_en-a-teen-skipped-sleep-for-11-days-while-scientists-",
+   "produccion": "20261202-barista_es-un-chico-de-17-anos-paso-11-dias-sin-dormir-a-prop"
   },
   {
    "titulo": "6 remedios, 12 marineros… y la Armada tardó casi 50 años",
