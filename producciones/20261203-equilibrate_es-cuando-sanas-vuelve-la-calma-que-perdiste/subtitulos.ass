@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H005F70E8,&H00FFFFFF,&H00201A16,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.11,Sub,,0,0,0,,{\k49}¿SIENTES {\k13}QUE {\k50}PERDISTE
+Dialogue: 0,0:00:01.11,0:00:02.14,Sub,,0,0,0,,{\k13}TU {\k80}TRANQUILIDAD {\k9}Y
+Dialogue: 0,0:00:02.14,0:00:02.84,Sub,,0,0,0,,{\k19}NO {\k41}SABES {\k12}EN
+Dialogue: 0,0:00:02.84,0:00:04.32,Sub,,0,0,0,,{\k13}QUÉ {\k43}MOMENTO {\k92}PASÓ?
+Dialogue: 0,0:00:04.32,0:00:06.63,Sub,,0,0,0,,{\k87}TRANQUILO, {\k100}TRANQUILA. {\k44}CASI
+Dialogue: 0,0:00:06.63,0:00:08.22,Sub,,0,0,0,,{\k41}NUNCA {\k15}SE {\k103}PERDIÓ.
+Dialogue: 0,0:00:08.22,0:00:09.23,Sub,,0,0,0,,{\k30}QUEDÓ {\k49}TAPADA {\k22}POR
+Dialogue: 0,0:00:09.23,0:00:10.15,Sub,,0,0,0,,{\k27}ALGO {\k13}QUE {\k52}DOLIÓ
+Dialogue: 0,0:00:10.15,0:00:11.37,Sub,,0,0,0,,{\k22}Y {\k44}NUNCA {\k56}TERMINÓ
+Dialogue: 0,0:00:11.37,0:00:12.72,Sub,,0,0,0,,{\k13}DE {\k96}SANAR. {\k27}UNA
+Dialogue: 0,0:00:12.72,0:00:14.18,Sub,,0,0,0,,{\k34}HERIDA {\k81}EMOCIONAL {\k30}NO
+Dialogue: 0,0:00:14.18,0:00:15.80,Sub,,0,0,0,,{\k51}SIEMPRE {\k99}GRITA. {\k13}A
+Dialogue: 0,0:00:15.80,0:00:16.87,Sub,,0,0,0,,{\k36}VECES {\k15}SE {\k56}DISFRAZA
+Dialogue: 0,0:00:16.87,0:00:18.17,Sub,,0,0,0,,{\k12}DE {\k105}CANSANCIO, {\k14}DE
+Dialogue: 0,0:00:18.17,0:00:19.59,Sub,,0,0,0,,{\k110}IRRITACIÓN, {\k16}O {\k15}DE
+Dialogue: 0,0:00:19.59,0:00:21.22,Sub,,0,0,0,,{\k35}ESE {\k65}«ESTOY {\k64}BIEN»
+Dialogue: 0,0:00:21.22,0:00:22.18,Sub,,0,0,0,,{\k26}QUE {\k37}YA {\k32}NI
+Dialogue: 0,0:00:22.18,0:00:23.78,Sub,,0,0,0,,{\k29}TÚ {\k14}TE {\k117}CREES.
+Dialogue: 0,0:00:23.78,0:00:24.52,Sub,,0,0,0,,{\k20}Y {\k17}SE {\k37}NOTA
+Dialogue: 0,0:00:24.52,0:00:25.67,Sub,,0,0,0,,{\k13}EN {\k13}EL {\k89}AMOR:
+Dialogue: 0,0:00:25.67,0:00:27.04,Sub,,0,0,0,,{\k77}REACCIONAS {\k48}FUERTE {\k13}EN
+Dialogue: 0,0:00:27.04,0:00:28.13,Sub,,0,0,0,,{\k12}LA {\k80}PAREJA, {\k17}TE
+Dialogue: 0,0:00:28.13,0:00:29.09,Sub,,0,0,0,,{\k43}CUESTA {\k41}PEDIR {\k13}LO
+Dialogue: 0,0:00:29.09,0:00:30.94,Sub,,0,0,0,,{\k12}QUE {\k109}NECESITAS, {\k64}REPITES
+Dialogue: 0,0:00:30.94,0:00:32.09,Sub,,0,0,0,,{\k16}LA {\k37}MISMA {\k62}DISCUSIÓN
+Dialogue: 0,0:00:32.09,0:00:33.45,Sub,,0,0,0,,{\k12}EN {\k106}CASA. {\k19}TU
+Dialogue: 0,0:00:33.45,0:00:34.48,Sub,,0,0,0,,{\k59}PAREJA {\k31}ES {\k13}UN
+Dialogue: 0,0:00:34.48,0:00:35.76,Sub,,0,0,0,,{\k78}ESPEJO, {\k28}NO {\k22}UNA
+Dialogue: 0,0:00:35.76,0:00:37.12,Sub,,0,0,0,,{\k106}SOLUCIÓN. {\k15}Y {\k15}EL
+Dialogue: 0,0:00:37.12,0:00:38.22,Sub,,0,0,0,,{\k33}AMOR {\k51}EMPIEZA {\k27}POR
+Dialogue: 0,0:00:38.22,0:00:39.61,Sub,,0,0,0,,{\k20}NO {\k75}ABANDONARTE {\k44}CUANDO
+Dialogue: 0,0:00:39.61,0:00:41.10,Sub,,0,0,0,,{\k33}ALGO {\k15}TE {\k101}DUELE.
+Dialogue: 0,0:00:41.10,0:00:42.19,Sub,,0,0,0,,{\k58}SANAR {\k33}NO {\k19}ES
+Dialogue: 0,0:00:42.19,0:00:43.48,Sub,,0,0,0,,{\k43}BORRAR {\k12}EL {\k74}PASADO.
+Dialogue: 0,0:00:43.48,0:00:44.56,Sub,,0,0,0,,{\k34}ES {\k56}MIRARLO {\k18}SIN
+Dialogue: 0,0:00:44.56,0:00:46.17,Sub,,0,0,0,,{\k86}JUICIO, {\k65}RESPIRAR {\k10}Y
+Dialogue: 0,0:00:46.17,0:00:47.72,Sub,,0,0,0,,{\k102}ESCUCHARTE, {\k41}UNO {\k12}O
+Dialogue: 0,0:00:47.72,0:00:48.90,Sub,,0,0,0,,{\k22}DOS {\k75}MINUTOS, {\k21}COMO
+Dialogue: 0,0:00:48.90,0:00:50.21,Sub,,0,0,0,,{\k81}ESCUCHARÍAS {\k9}A {\k41}ALGUIEN
+Dialogue: 0,0:00:50.21,0:00:51.54,Sub,,0,0,0,,{\k15}QUE {\k89}QUIERES. {\k28}SI
+Dialogue: 0,0:00:51.54,0:00:52.84,Sub,,0,0,0,,{\k36}PESA {\k79}DEMASIADO, {\k15}UN
+Dialogue: 0,0:00:52.84,0:00:55.34,Sub,,0,0,0,,{\k74}PROFESIONAL {\k37}PUEDE {\k139}ACOMPAÑARTE.
+Dialogue: 0,0:00:55.34,0:00:56.55,Sub,,0,0,0,,{\k41}RETO {\k13}DE {\k67}HOY:
+Dialogue: 0,0:00:56.55,0:00:57.47,Sub,,0,0,0,,{\k19}EN {\k13}TU {\k60}CUADERNO
+Dialogue: 0,0:00:57.47,0:00:58.83,Sub,,0,0,0,,{\k65}ESCRIBE {\k55}«HOY {\k16}ME
+Dialogue: 0,0:00:58.83,0:01:00.44,Sub,,0,0,0,,{\k95}DUELE…» {\k15}Y {\k51}TERMINA
+Dialogue: 0,0:01:00.44,0:01:01.16,Sub,,0,0,0,,{\k12}LA {\k37}FRASE {\k23}CON
+Dialogue: 0,0:01:01.16,0:01:03.31,Sub,,0,0,0,,{\k49}TOTAL {\k134}HONESTIDAD. {\k33}DOS
+Dialogue: 0,0:01:03.31,0:01:05.05,Sub,,0,0,0,,{\k87}MINUTOS, {\k35}SIN {\k52}CORREGIR
+Dialogue: 0,0:01:05.05,0:01:08.11,Sub,,0,0,0,,{\k88}NADA. {\k143}SUSCRÍBETE: {\k74}MAÑANA
+Dialogue: 0,0:01:08.11,0:01:09.85,Sub,,0,0,0,,{\k50}HAY {\k51}OTRO {\k73}RETO.

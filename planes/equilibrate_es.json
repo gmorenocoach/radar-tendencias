@@ -703,7 +703,10 @@
    "referencia_video_id": "9Mx_EO1QWTU",
    "tipo_contenido": "atraccion",
    "nivel": "club",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261203-equilibrate_es-cuando-sanas-vuelve-la-calma-que-perdiste",
+   "resultado": "ok 197s",
+   "producido_en": "2026-12-03T12:07:07"
   },
   {
    "id": "equilibrate_es-20261205-C",

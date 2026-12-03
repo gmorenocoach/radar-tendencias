@@ -1,0 +1,34 @@
+{
+ "fuente": {
+  "tema": "Darwin hizo una lista para casarse… y un perro opinó",
+  "historia_id": "amor-darwinhizounalistaparaca",
+  "fuente_historia": "Darwin Correspondence Project (Universidad de Cambridge), notas sobre el matrimonio de 1838"
+ },
+ "historia": {
+  "titulo": "Darwin hizo una lista para casarse… y un perro opinó",
+  "hecho": "En 1838, Charles Darwin, soltero y de unos 29 años, escribió en una hoja dos columnas: casarse y no casarse. En los pros anotó tener una compañera constante y, entre bromas, que eso era mejor que tener un perro. En los contras puso la pérdida de tiempo y tener menos dinero para libros. Al final escribió tres veces la palabra casarse y cerró con la abreviatura latina Q.E.D., o sea, lo que había que demostrar. En enero de 1839 se casó con su prima Emma Wedgwood, con quien tuvo diez hijos.",
+  "giro": "El hombre que pesó el matrimonio como un experimento terminó dejando que ganara la compañía, no la lógica de los contras.",
+  "fuente": "Darwin Correspondence Project (Universidad de Cambridge), notas sobre el matrimonio de 1838",
+  "certeza": "alta",
+  "conexion_eje": "Puedes hacer la lista completa y aun así descubrir que lo que decide es con quién quieres compartir la mesa.",
+  "gancho": "Un científico hizo una lista de pros y contras para casarse… y mencionó a su perro.",
+  "pregunta_binaria": "Para decidir en el amor, ¿lista de pros y contras o corazón?",
+  "broll": [
+   "Victorian handwritten letter",
+   "old notebook pen",
+   "English countryside house"
+  ],
+  "id": "amor-darwinhizounalistaparaca",
+  "eje": "amor",
+  "usada": false,
+  "creada": "2026-11-12"
+ },
+ "adn": {
+  "tema_central": "En 1838, Charles Darwin, soltero y de unos 29 años, escribió en una hoja dos columnas: casarse y no casarse. En los pros anotó tener una compañera constante y, entre bromas, que eso era mejor que tener un perro. En los contras puso la pérdida de tiempo y tener menos dinero para libros. Al final escribió tres veces la palabra casarse y cerró con la abreviatura latina Q.E.D., o sea, lo que había que demostrar. En enero de 1839 se casó con su prima Emma Wedgwood, con quien tuvo diez hijos.",
+  "tipo_de_gancho": "historia",
+  "gancho_primeros_segundos": "Un científico hizo una lista de pros y contras para casarse… y mencionó a su perro.",
+  "emocion_dominante": "sorpresa",
+  "formula_del_titulo": "[figura] + [acción extrema] + a + [persona] + [acción cotidiana]… + giro",
+  "por_que_funciona": "historia real con giro y pregunta binaria"
+ }
+}

@@ -1,0 +1,87 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H00374E6F,&H00FFFFFF,&H00201A16,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.14,Sub,,0,0,0,,{\k16}UN {\k65}CIENTÍFICO {\k32}HIZO
+Dialogue: 0,0:00:01.14,0:00:01.79,Sub,,0,0,0,,{\k20}UNA {\k32}LISTA {\k13}DE
+Dialogue: 0,0:00:01.79,0:00:02.69,Sub,,0,0,0,,{\k38}PROS {\k9}Y {\k43}CONTRAS
+Dialogue: 0,0:00:02.69,0:00:04.06,Sub,,0,0,0,,{\k20}PARA {\k101}CASARSE… {\k16}Y
+Dialogue: 0,0:00:04.06,0:00:04.92,Sub,,0,0,0,,{\k60}MENCIONÓ {\k9}A {\k16}SU
+Dialogue: 0,0:00:04.92,0:00:06.44,Sub,,0,0,0,,{\k88}PERRO. {\k49}CUENTAN {\k15}QUE
+Dialogue: 0,0:00:06.44,0:00:08.46,Sub,,0,0,0,,{\k17}EN {\k172}1838, {\k13}EN
+Dialogue: 0,0:00:08.46,0:00:09.83,Sub,,0,0,0,,{\k84}INGLATERRA, {\k41}VIVÍA {\k13}UN
+Dialogue: 0,0:00:09.83,0:00:10.76,Sub,,0,0,0,,{\k27}HOMBRE {\k51}SOLTERO {\k15}DE
+Dialogue: 0,0:00:10.76,0:00:12.81,Sub,,0,0,0,,{\k33}UNOS {\k72}29 {\k100}AÑOS.
+Dialogue: 0,0:00:12.81,0:00:14.04,Sub,,0,0,0,,{\k17}SE {\k55}LLAMABA {\k51}CHARLES
+Dialogue: 0,0:00:14.04,0:00:15.99,Sub,,0,0,0,,{\k108}DARWIN. {\k70}SÍ, {\k17}EL
+Dialogue: 0,0:00:15.99,0:00:17.40,Sub,,0,0,0,,{\k10}DE {\k9}LA {\k122}EVOLUCIÓN.
+Dialogue: 0,0:00:17.40,0:00:18.01,Sub,,0,0,0,,{\k21}Y {\k29}ANTES {\k10}DE
+Dialogue: 0,0:00:18.01,0:00:19.31,Sub,,0,0,0,,{\k48}CAMBIAR {\k13}LA {\k70}CIENCIA,
+Dialogue: 0,0:00:19.31,0:00:20.35,Sub,,0,0,0,,{\k42}TENÍA {\k21}UNA {\k42}DUDA
+Dialogue: 0,0:00:20.35,0:00:21.87,Sub,,0,0,0,,{\k35}MUY {\k80}HUMANA: {\k37}¿ME
+Dialogue: 0,0:00:21.87,0:00:23.10,Sub,,0,0,0,,{\k67}CASO {\k35}O {\k21}NO
+Dialogue: 0,0:00:23.10,0:00:24.20,Sub,,0,0,0,,{\k14}ME {\k70}CASO? {\k25}COMO
+Dialogue: 0,0:00:24.20,0:00:25.38,Sub,,0,0,0,,{\k21}BUEN {\k82}CIENTÍFICO, {\k15}LO
+Dialogue: 0,0:00:25.38,0:00:26.20,Sub,,0,0,0,,{\k37}TRATÓ {\k31}COMO {\k14}UN
+Dialogue: 0,0:00:26.20,0:00:27.91,Sub,,0,0,0,,{\k113}EXPERIMENTO. {\k37}TOMÓ {\k21}UNA
+Dialogue: 0,0:00:27.91,0:00:28.54,Sub,,0,0,0,,{\k38}HOJA {\k13}Y {\k12}LA
+Dialogue: 0,0:00:28.54,0:00:29.33,Sub,,0,0,0,,{\k41}PARTIÓ {\k13}EN {\k26}DOS
+Dialogue: 0,0:00:29.33,0:00:31.53,Sub,,0,0,0,,{\k95}COLUMNAS: {\k101}CASARSE, {\k24}Y
+Dialogue: 0,0:00:31.53,0:00:33.15,Sub,,0,0,0,,{\k17}NO {\k107}CASARSE. {\k37}PROS
+Dialogue: 0,0:00:33.15,0:00:33.96,Sub,,0,0,0,,{\k15}DE {\k12}UN {\k55}LADO,
+Dialogue: 0,0:00:33.96,0:00:35.26,Sub,,0,0,0,,{\k46}CONTRAS {\k19}DEL {\k65}OTRO.
+Dialogue: 0,0:00:35.26,0:00:36.91,Sub,,0,0,0,,{\k44}TODO {\k29}MUY {\k92}ORDENADO.
+Dialogue: 0,0:00:36.91,0:00:38.64,Sub,,0,0,0,,{\k44}TODO {\k31}MUY {\k98}LÓGICO.
+Dialogue: 0,0:00:38.64,0:00:39.35,Sub,,0,0,0,,{\k16}EN {\k19}LOS {\k36}PROS
+Dialogue: 0,0:00:39.35,0:00:40.22,Sub,,0,0,0,,{\k38}ANOTÓ {\k31}TENER {\k17}UNA
+Dialogue: 0,0:00:40.22,0:00:41.99,Sub,,0,0,0,,{\k58}COMPAÑERA {\k99}CONSTANTE. {\k21}Y,
+Dialogue: 0,0:00:41.99,0:00:43.28,Sub,,0,0,0,,{\k28}ENTRE {\k45}BROMAS, {\k56}ESCRIBIÓ
+Dialogue: 0,0:00:43.28,0:00:44.00,Sub,,0,0,0,,{\k15}QUE {\k36}ESO {\k21}ERA
+Dialogue: 0,0:00:44.00,0:00:44.87,Sub,,0,0,0,,{\k37}MEJOR {\k14}QUE {\k36}TENER
+Dialogue: 0,0:00:44.87,0:00:45.98,Sub,,0,0,0,,{\k9}UN {\k86}PERRO. {\k15}EN
+Dialogue: 0,0:00:45.98,0:00:47.09,Sub,,0,0,0,,{\k19}LOS {\k53}CONTRAS, {\k40}PUSO
+Dialogue: 0,0:00:47.09,0:00:47.81,Sub,,0,0,0,,{\k13}LA {\k46}PÉRDIDA {\k13}DE
+Dialogue: 0,0:00:47.81,0:00:48.83,Sub,,0,0,0,,{\k50}TIEMPO {\k14}Y {\k38}TENER
+Dialogue: 0,0:00:48.83,0:00:49.78,Sub,,0,0,0,,{\k38}MENOS {\k36}DINERO {\k21}PARA
+Dialogue: 0,0:00:49.78,0:00:51.45,Sub,,0,0,0,,{\k93}LIBROS. {\k57}CUENTAN {\k17}QUE
+Dialogue: 0,0:00:51.45,0:00:52.36,Sub,,0,0,0,,{\k36}AHÍ {\k16}LA {\k38}COSA
+Dialogue: 0,0:00:52.36,0:00:53.70,Sub,,0,0,0,,{\k15}SE {\k34}PUSO {\k85}SERIA.
+Dialogue: 0,0:00:53.70,0:00:54.86,Sub,,0,0,0,,{\k13}Y {\k62}ENTONCES {\k42}PASÓ
+Dialogue: 0,0:00:54.86,0:00:56.19,Sub,,0,0,0,,{\k12}LO {\k106}INESPERADO. {\k16}AL
+Dialogue: 0,0:00:56.19,0:00:56.70,Sub,,0,0,0,,{\k30}FINAL {\k10}DE {\k11}LA
+Dialogue: 0,0:00:56.70,0:00:57.96,Sub,,0,0,0,,{\k32}HOJA {\k59}ESCRIBIÓ {\k34}TRES
+Dialogue: 0,0:00:57.96,0:00:59.00,Sub,,0,0,0,,{\k39}VECES {\k13}LA {\k52}PALABRA
+Dialogue: 0,0:00:59.00,0:01:00.24,Sub,,0,0,0,,{\k100}CASARSE. {\k14}Y {\k10}LA
+Dialogue: 0,0:01:00.24,0:01:00.92,Sub,,0,0,0,,{\k34}CERRÓ {\k15}CON {\k19}LAS
+Dialogue: 0,0:01:00.92,0:01:02.52,Sub,,0,0,0,,{\k46}LETRAS {\k98}Q.E.D.: {\k16}LO
+Dialogue: 0,0:01:02.52,0:01:03.25,Sub,,0,0,0,,{\k14}QUE {\k46}HABÍA {\k13}QUE
+Dialogue: 0,0:01:03.25,0:01:05.12,Sub,,0,0,0,,{\k109}DEMOSTRAR. {\k24}LOS {\k53}CONTRAS
+Dialogue: 0,0:01:05.12,0:01:05.99,Sub,,0,0,0,,{\k23}NO {\k55}PERDIERON {\k9}EN
+Dialogue: 0,0:01:05.99,0:01:07.50,Sub,,0,0,0,,{\k10}LA {\k70}CUENTA. {\k71}PERDIERON
+Dialogue: 0,0:01:07.50,0:01:08.78,Sub,,0,0,0,,{\k12}EN {\k13}EL {\k103}CORAZÓN.
+Dialogue: 0,0:01:08.78,0:01:09.52,Sub,,0,0,0,,{\k22}EN {\k36}ENERO {\k16}DE
+Dialogue: 0,0:01:09.52,0:01:11.45,Sub,,0,0,0,,{\k149}1839 {\k15}SE {\k29}CASÓ
+Dialogue: 0,0:01:11.45,0:01:12.20,Sub,,0,0,0,,{\k15}CON {\k14}SU {\k46}PRIMA
+Dialogue: 0,0:01:12.20,0:01:13.46,Sub,,0,0,0,,{\k38}EMMA {\k72}WEDGWOOD, {\k15}Y
+Dialogue: 0,0:01:13.46,0:01:15.23,Sub,,0,0,0,,{\k55}TUVIERON {\k30}DIEZ {\k93}HIJOS.
+Dialogue: 0,0:01:15.23,0:01:16.13,Sub,,0,0,0,,{\k43}PUEDES {\k34}HACER {\k13}LA
+Dialogue: 0,0:01:16.13,0:01:17.39,Sub,,0,0,0,,{\k34}LISTA {\k79}COMPLETA {\k14}Y
+Dialogue: 0,0:01:17.39,0:01:18.42,Sub,,0,0,0,,{\k22}AUN {\k28}ASÍ {\k53}DESCUBRIR
+Dialogue: 0,0:01:18.42,0:01:18.81,Sub,,0,0,0,,{\k13}QUE {\k13}LO {\k13}QUE
+Dialogue: 0,0:01:18.81,0:01:19.92,Sub,,0,0,0,,{\k57}DECIDE {\k30}ES {\k24}CON
+Dialogue: 0,0:01:19.92,0:01:21.23,Sub,,0,0,0,,{\k30}QUIÉN {\k38}QUIERES {\k63}COMPARTIR
+Dialogue: 0,0:01:21.23,0:01:22.71,Sub,,0,0,0,,{\k13}LA {\k107}MESA. {\k28}PARA
+Dialogue: 0,0:01:22.71,0:01:23.45,Sub,,0,0,0,,{\k50}DECIDIR {\k12}EN {\k13}EL
+Dialogue: 0,0:01:23.45,0:01:24.60,Sub,,0,0,0,,{\k51}AMOR, {\k51}¿LISTA {\k13}DE
+Dialogue: 0,0:01:24.60,0:01:25.50,Sub,,0,0,0,,{\k28}PROS {\k9}Y {\k52}CONTRAS
+Dialogue: 0,0:01:25.50,0:01:26.86,Sub,,0,0,0,,{\k14}O {\k106}CORAZÓN? {\k17}TE
+Dialogue: 0,0:01:26.86,0:01:29.42,Sub,,0,0,0,,{\k70}LEO. {\k115}SUSCRÍBETE: {\k71}MAÑANA
+Dialogue: 0,0:01:29.42,0:01:31.07,Sub,,0,0,0,,{\k41}HAY {\k28}OTRA {\k96}HISTORIA.

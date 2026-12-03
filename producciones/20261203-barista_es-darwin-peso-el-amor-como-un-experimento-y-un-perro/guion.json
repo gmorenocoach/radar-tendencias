@@ -1,0 +1,105 @@
+{
+ "titulo": "Darwin pesó el amor como un experimento y un perro opinó",
+ "titulos_alternativos": [
+  "Darwin hizo una lista para casarse y mencionó a su perro",
+  "Un científico midió el matrimonio con dos columnas y ganó la compañía"
+ ],
+ "descripcion": "En 1838, Charles Darwin escribió dos columnas en una hoja: casarse y no casarse. Había pros, contras y hasta una broma sobre su perro. Lo que pasó después te va a hacer pensar en cómo decides tú.\nFuente: Darwin Correspondence Project (Universidad de Cambridge), notas sobre el matrimonio de 1838.\nPara decidir en el amor, ¿lista de pros y contras o corazón? Te leo.",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#amor",
+  "#darwin",
+  "#relaciones",
+  "#decisiones"
+ ],
+ "miniatura": {
+  "texto": "DARWIN Y SU LISTA",
+  "emocion": "sorpresa",
+  "objeto": "hoja con dos columnas y una taza de café",
+  "pose": "letrero"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Un científico hizo una lista de pros y contras para casarse… y mencionó a su perro.",
+   "emocion": "sorpresa",
+   "objeto": "hoja con dos columnas",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise holding a handwritten two-column list, warm cafe background",
+   "broll": "old handwritten list",
+   "segundos": 3,
+   "broll_fuente": "d8f69e2c51ac7cf7.mp4"
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que en 1838, en Inglaterra, vivía un hombre soltero de unos 29 años. Se llamaba Charles Darwin. Sí, el de la evolución. Y antes de cambiar la ciencia, tenía una duda muy humana: ¿me caso o no me caso?",
+   "emocion": "curiosidad",
+   "objeto": "Darwin joven con pluma",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting on a stool with cups, storytelling mood, Victorian England sketch behind",
+   "broll": "Victorian handwritten letter",
+   "segundos": 10,
+   "broll_fuente": "47418d831f04bcbd.mp4"
+  },
+  {
+   "n": 3,
+   "texto": "Como buen científico, lo trató como un experimento. Tomó una hoja y la partió en dos columnas: casarse, y no casarse. Pros de un lado, contras del otro. Todo muy ordenado. Todo muy lógico.",
+   "emocion": "concentración",
+   "objeto": "hoja y pluma",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a paper split into two columns, notebook and pen on table",
+   "broll": "old notebook pen",
+   "segundos": 15,
+   "broll_fuente": "d8f69e2c51ac7cf7.mp4"
+  },
+  {
+   "n": 4,
+   "texto": "En los pros anotó tener una compañera constante. Y, entre bromas, escribió que eso era mejor que tener un perro. En los contras, puso la pérdida de tiempo y tener menos dinero para libros. Cuentan que ahí la cosa se puso seria.",
+   "emocion": "duda",
+   "objeto": "lista con perro dibujado",
+   "pose": "agachado",
+   "prompt_visual": "cartoon barista crouching over a table reading a list, small dog peeking beside, cozy warm light",
+   "broll": "English countryside house",
+   "segundos": 10,
+   "broll_fuente": "d1a737026d8e146c.mp4"
+  },
+  {
+   "n": 5,
+   "texto": "Y entonces pasó lo inesperado. Al final de la hoja escribió tres veces la palabra casarse. Y la cerró con las letras Q.E.D.: lo que había que demostrar. Los contras no perdieron en la cuenta. Perdieron en el corazón.",
+   "emocion": "asombro",
+   "objeto": "palabra casarse repetida tres veces",
+   "pose": "cambio",
+   "prompt_visual": "cartoon barista in a dramatic reveal pose, paper with the word repeated three times glowing softly",
+   "broll": "old letter pen writing",
+   "segundos": 8,
+   "broll_fuente": "1350ef101f101d0d.mp4"
+  },
+  {
+   "n": 6,
+   "texto": "En enero de 1839 se casó con su prima Emma Wedgwood, y tuvieron diez hijos. Puedes hacer la lista completa y aun así descubrir que lo que decide es con quién quieres compartir la mesa. Para decidir en el amor, ¿lista de pros y contras o corazón? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "mesa con dos tazas de café",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with open arms beside a table with two coffee cups, warm sunset cafe light",
+   "broll": "two coffee cups table",
+   "segundos": 14,
+   "broll_fuente": "8de8b71399243f1f.mp4"
+  }
+ ],
+ "pregunta_final": "Para decidir en el amor, ¿lista de pros y contras o corazón?",
+ "reto_de_hoy": "Para decidir en el amor, ¿lista de pros y contras o corazón?",
+ "ganchos_alternativos": [
+  "Charles Darwin escribió dos columnas para decidir si casarse… y un perro apareció en la lista.",
+  "Antes de la evolución, Darwin resolvió algo más difícil: si casarse. Y lo hizo con una hoja y una broma sobre su perro.",
+  "Cuentan que el hombre más lógico de su siglo tomó una decisión de amor con una tabla… y terminó escribiendo una palabra tres veces."
+ ],
+ "palabras": 225,
+ "canal": "barista",
+ "color": "#6F4E37",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "amor-darwinhizounalistaparaca",
+ "visual": "broll"
+}
