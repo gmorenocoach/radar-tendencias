@@ -1,175 +1,199 @@
 {
  "perfil": "soyintegral_es",
  "canal": "Soy Integral · Salud",
- "generado": "2026-11-30T21:33:21",
+ "generado": "2026-12-03T10:21:14",
  "videos_leidos": 21,
- "comentarios_leidos": 905,
+ "comentarios_leidos": 1342,
  "temas": [
   {
-   "tema": "Cada cuánto bañarse siendo adulto mayor (diario vs. 2 veces por semana)",
+   "tema": "Cada cuánto bañarse después de los 60 (diario vs. 2 veces por semana)",
    "menciones": 45,
    "cita": "Tengo 80 años y me baño 2 veces por semana, pero me lavo mis partes íntimas todos los días",
    "origen": "viral",
-   "titulo": "¿Bañarte a diario después de los 60? Depende de esto",
-   "gancho": "Unos se bañan dos veces al día y otros dos por semana. ¿Quién tiene razón?",
-   "reto": "Hoy nota cómo está tu piel después de la ducha: ¿tirante, seca o cómoda? Anótalo en tu cuaderno.",
+   "titulo": "¿Cada cuánto bañarte después de los 60? Tu piel responde",
+   "gancho": "Unos se bañan a diario, otros dos veces por semana. ¿Quién tiene razón? Tu piel te da la pista.",
+   "reto": "Hoy, al secarte, toca tu piel: ¿tirante o cómoda? Anótalo en tu cuaderno.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Picazón y piel seca por el agua caliente y el jabón",
+   "tema": "Agua fría, tibia o caliente al bañarse",
    "menciones": 6,
-   "cita": "Mi dermatólogo me recomendó estar 15 días sin ducharme y los picores desaparecieron",
+   "cita": "Nunca me baño con agua caliente, el agua del tiempo es mejor para mí",
    "origen": "viral",
-   "titulo": "Tu piel pica y quizá no es la edad: es el agua",
-   "gancho": "A veces el culpable no es tu cuerpo: es la temperatura del agua y el jabón.",
-   "reto": "Hoy baja un poco la temperatura del agua y sécate a toques, sin frotar. Mañana compara.",
+   "titulo": "Agua fría o caliente: qué le dice tu cuerpo a la ducha",
+   "gancho": "Hay quien jura por el agua fría a las 5 am y quien no soporta el vapor. Escucha tu taza interna.",
+   "reto": "Termina tu próxima ducha con 10 segundos de agua tibia y nota cómo respondes.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Fatiga, miedo y seguridad en la ducha (silla, agitarse, pena de contarlo)",
+   "tema": "Bañarse seguro: silla de ducha, fatiga y miedo a resbalar",
    "menciones": 4,
-   "cita": "A mí me fatiga el baño diario pero me da pena que lo sepan",
+   "cita": "Compré una silla para la ducha, tengo 83 años y me baño tranquila y feliz",
    "origen": "viral",
-   "titulo": "¿Ducharte te cansa? No es debilidad, es información",
-   "gancho": "Si la ducha te agota, tu cuerpo te está dando un dato, no una vergüenza.",
-   "reto": "Hoy revisa tu baño: ¿hay un lugar donde sentarte y algo firme de donde agarrarte? Apunta qué falta.",
+   "titulo": "Una silla en la ducha: el truco que te cuida sin quitarte nada",
+   "gancho": "Bañarte sin agitarte ni cansarte no es rendirse, es cuidarte con inteligencia.",
+   "reto": "Revisa hoy tu baño: ¿hay tapete antideslizante y un buen apoyo? Corrige una cosa.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "No poder dormir sin bañarse: el baño como ritual nocturno",
+   "tema": "Dormir mal: despertar a las 3 am y mente que no apaga",
    "menciones": 10,
-   "cita": "Si no me baño al acostarme no puedo dormir, es una costumbre",
-   "origen": "viral",
-   "titulo": "¿Por qué sin ducha no duermes? Tu ritual, explicado",
-   "gancho": "No es manía: tu cuerpo aprendió que ducha significa ya puedes soltar.",
-   "reto": "Esta noche, tras tu rutina, apaga pantallas 10 minutos antes de acostarte y mira si te cuesta menos soltar.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Anuncios que interrumpen los cuentos y el audio para dormir",
-   "menciones": 12,
-   "cita": "Cuando ya estás a punto de dormirte, los anuncios te despiertan y se va el sueño",
-   "origen": "viral",
-   "titulo": "Cuentos para dormir sin que un anuncio te despierte",
-   "gancho": "Justo cuando te relajas entra un anuncio. Hagamos que el silencio gane esta noche.",
-   "reto": "Hoy, antes de acostarte, deja el audio listo con temporizador y el celular en modo avión.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Despertarse a las 3 de la mañana y no volver a dormir",
-   "menciones": 13,
    "cita": "Yo aquí viendo esto a las 3am",
    "origen": "viral",
-   "titulo": "¿Te despiertas a las 3 de la mañana? Haz esto",
-   "gancho": "A las 3 a. m. no estás roto: tu cuerpo y tu cabeza se cruzaron.",
-   "reto": "Hoy deja tu cuaderno junto a la cama: si despiertas, escribe lo que te ronda y vuelve a acostarte.",
+   "titulo": "¿Te despiertas a las 3 am? Esto puede estar pasando",
+   "gancho": "No eres el único: a las 3 am tu mente se sirve su propia taza de pensamientos.",
+   "reto": "Esta noche deja un cuaderno junto a la cama y anota lo que te preocupa antes de dormir.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Bebidas, frutas y alimentos para dormir mejor y recetas concretas",
-   "menciones": 14,
-   "cita": "El agua de coco, ¿a qué hora me la tomo? ¿Y las semillas de calabaza?",
+   "tema": "Rutina para dormir: bebidas, magnesio, lluvia y calma nocturna",
+   "menciones": 15,
+   "cita": "Al escuchar del atole de amaranto y el pinole me acordé de mi abuelita",
    "origen": "viral",
-   "titulo": "Qué tomar antes de dormir (y a qué hora hacerlo)",
-   "gancho": "No es solo qué tomas, es cuándo. Una taza a la hora justa lo cambia.",
-   "reto": "Esta noche elige una sola bebida suave de tu cocina, tómala 1 hora antes de acostarte y anota cómo dormiste.",
+   "titulo": "La taza de la noche: una rutina simple para soltar el día",
+   "gancho": "Tu abuela ya lo sabía: algo tibio, luz baja y cero prisa.",
+   "reto": "Esta noche apaga la pantalla 20 minutos antes y prepárate algo tibio sin cafeína.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Desconfianza hacia los médicos y la información que cambia (huevo, colesterol, pastillas)",
+   "tema": "Huevo, colesterol y desconfianza en lo que dicen los médicos",
    "menciones": 8,
-   "cita": "Dijeron que no se debía comer huevo, luego se retractaron, por eso no creo en nada",
+   "cita": "Dijeron que no se debía comer por el colesterol y después se retractaron, por eso no creo",
    "origen": "viral",
-   "titulo": "¿Por qué la ciencia cambia de opinión sobre lo que comes?",
-   "gancho": "Te dijeron no al huevo y luego sí. No te mintieron: la ciencia corrige.",
-   "reto": "Hoy escribe una pregunta concreta para tu próximo médico y llévala anotada a la cita.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Cómo comer y cocinar el huevo después de los 60",
-   "menciones": 10,
-   "cita": "¿Puedes hacer un resumen de 3 minutos?",
-   "origen": "viral",
-   "titulo": "El huevo después de los 60: cómo prepararlo mejor",
-   "gancho": "Frito, duro o revuelto: la forma de prepararlo importa más de lo que crees.",
-   "reto": "Hoy prepara tu huevo cocido en vez de frito y anota cómo te sientes después.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Sarcopenia, queso cottage y cuánta proteína comer en la vejez",
-   "menciones": 14,
-   "cita": "Tengo 76 años y no me puedo levantar de la silla, me canso muchísimo",
-   "origen": "viral",
-   "titulo": "¿Te cuesta levantarte de la silla? Empieza por aquí",
-   "gancho": "Si levantarte de una silla se volvió una batalla, tu cuerpo te pide fuerza, no resignación.",
-   "reto": "Hoy siéntate y párate de la silla 5 veces despacio, con respaldo cerca. Cuenta cuántas repeticiones logras.",
-   "formato": "short",
+   "titulo": "Huevo y colesterol: por qué ya no sabes a quién creerle",
+   "gancho": "Te dijeron que sí, luego que no, luego que sí. Normal que estés confundido.",
+   "reto": "Anota hoy cómo comes tus huevos y llévale esa duda a tu médico en tu próxima cita.",
+   "formato": "largo",
    "urgencia": "alta"
   },
   {
-   "tema": "Cuánta agua beber y cómo hacerlo si eres mayor (o tienes diabetes)",
-   "menciones": 7,
-   "cita": "Yo tomo agua cuando tengo sed; tomar a destajo es malo",
+   "tema": "Dónde guardar los huevos: refrigerador o ambiente",
+   "menciones": 3,
+   "cita": "No es cierto lo de la temperatura, en los supermercados están a temperatura ambiente",
    "origen": "viral",
-   "titulo": "¿Cuánta agua necesitas de verdad después de los 60?",
-   "gancho": "Ni ocho vasos por obligación ni esperar a la sed. Hay un punto medio.",
-   "reto": "Hoy deja un vaso de agua visible en tu mesa y bébelo a sorbos durante la mañana.",
+   "titulo": "¿Huevos en la nevera o afuera? Lo que casi nadie aclara",
+   "gancho": "En el súper están afuera, en casa te dicen que adentro. ¿Quién tiene razón?",
+   "reto": "Mira hoy la etiqueta de tus huevos y revisa dónde los guardas.",
+   "formato": "short",
+   "urgencia": "baja"
+  },
+  {
+   "tema": "Queso cottage y comer sano pasados los 60 (sarcopenia, qué desayunar)",
+   "menciones": 9,
+   "cita": "Desayuno papaya con queso cottage y un sándwich de jamón de pavo, ¿estará bien?",
+   "origen": "viral",
+   "titulo": "¿Qué desayunar después de los 60? Tu plato en 3 pasos",
+   "gancho": "No hace falta un menú perfecto: hace falta un desayuno que te sostenga la mañana.",
+   "reto": "Mañana suma una fuente de proteína a tu desayuno y observa cómo te sientes a media mañana.",
+   "formato": "largo",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Moverse y mantenerse independiente a los 70, 80 y más",
+   "menciones": 10,
+   "cita": "Tengo 79 años y me valgo por mí misma: cocino, lavo, atiendo mis plantas",
+   "origen": "viral",
+   "titulo": "Valerte por ti mismo a los 70+: lo que sí depende de ti",
+   "gancho": "Cocinar, caminar y cuidar tus plantas también es entrenamiento diario.",
+   "reto": "Hoy camina 5 minutos o sube escaleras una vez más de lo habitual.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Piel firme y suplementos: qué añadir al agua (colágeno, gelatina, vitamina C)",
+   "tema": "Beber agua bien y diabetes en adultos mayores",
    "menciones": 5,
-   "cita": "Gelatina sin sabor + vitamina C. Saludos",
+   "cita": "Yo soy diabético, lo primero en la mañana es medio litro de agua con limón",
    "origen": "viral",
-   "titulo": "¿Gelatina, colágeno, matcha? Qué tiene sentido y qué no",
-   "gancho": "Cada quien jura por algo distinto para la piel. Ordenemos el menú.",
-   "reto": "Hoy revisa lo que tomas o usas para la piel y anota qué has notado de verdad con cada cosa.",
+   "titulo": "¿Cuánta agua tomar después de los 60? Sin exagerar",
+   "gancho": "Ni a la fuerza ni nunca: tomar agua también tiene su ritmo.",
+   "reto": "Ponle un vaso de agua a tu lado hoy y toma un sorbo cada vez que mires la hora.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Qué comprar en súper y mercado: etiquetas y alimentos que no son lo que dicen",
+   "menciones": 40,
+   "cita": "Venden jamón que no es jamón, atún que no es atún, yogurt que no es yogurt",
+   "origen": "viral",
+   "titulo": "Tu súper en 5 minutos: aprende a leer la etiqueta",
+   "gancho": "Si no sabes qué dice la etiqueta, el que decide es el empaque, no tú.",
+   "reto": "Hoy lee la lista de ingredientes de un producto de tu alacena y cuenta cuántos reconoces.",
    "formato": "largo",
-   "urgencia": "baja"
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Comida tradicional mexicana como base de salud",
+   "menciones": 9,
+   "cita": "Qué rico es comer frijoles con tortilla y unas rajas de jalapeño",
+   "origen": "viral",
+   "titulo": "Frijol, nopal y tortilla: lo que ya tenías en tu cocina",
+   "gancho": "Lo que comía tu abuela tenía lógica: fibra, maíz y cero complicaciones.",
+   "reto": "Esta semana sirve un plato de frijoles con nopal y cuéntame cómo te sentó.",
+   "formato": "short",
+   "urgencia": "media"
   }
  ],
  "objeciones_a_la_oferta": [
-  "Ya me baño a diario y me siento bien, ¿para qué cambiarlo?",
-  "Los médicos solo recetan pastillas y no se preocupan por ti, no creo en nada de lo que dicen",
-  "La información se contradice (huevo, colesterol): ¿en quién confío?",
-  "Los videos son muy largos para una idea simple: dímelo en 3 minutos",
-  "Los anuncios me arruinan el sueño que el contenido me ayuda a conseguir",
-  "Me da pena decir que la ducha o ciertas actividades me cansan"
+  "No sé a quién creerle: los médicos se contradicen y los videos también",
+  "Me da pena o fatiga cambiar un hábito que llevo toda la vida",
+  "Todo suena demasiado largo o con mucha vuelta: quiero lo puntual y sin rodeos",
+  "Pienso que es campaña o publicidad disfrazada de consejo",
+  "No tengo tiempo ni energía para otra rutina más",
+  "A mi edad ya me siento bien: ¿para qué cambiar algo que me funciona?"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "Me baño a diario desde hace décadas y me siento bien",
-   "respuesta": "Qué bueno que tu cuerpo te lo agradece. Si tu piel y tu energía están bien, ese hábito es tuyo. Solo vigila el agua demasiado caliente. Seguimos con tu cuaderno."
+   "a": "Me baño todos los días y me siento bien",
+   "respuesta": "Qué bueno que te sientes bien. Si tu piel está cómoda y sin picazón, sigue así. Lo que importa es cómo responde tu cuerpo, no una regla única."
   },
   {
-   "a": "Los médicos solo recetan pastillas y no se puede creer en lo que dicen",
-   "respuesta": "Te entiendo, la desconfianza tiene sus razones. Anota tus dudas antes de la cita y pide que te las expliquen. Esto no reemplaza a tu médico."
+   "a": "Yo tengo X años y hago todo eso: ¿es normal mi caso?",
+   "respuesta": "Me encanta leerte. Cada cuerpo es distinto: si algo te preocupa, llévalo a tu médico. Y seguimos con el reto de hoy, uno pequeño."
   },
   {
-   "a": "Yo aquí viendo esto a las 3 a. m. y sin sueño",
-   "respuesta": "Aquí estamos contigo en la taza de las 3 a. m. Respira lento y anota lo que te ronda en un cuaderno junto a la cama. Mañana lo miramos con calma."
+   "a": "No sé a quién creerle: antes decían que no y ahora sí",
+   "respuesta": "Te entiendo, la confusión cansa. Prueba con una duda concreta, anótala y pregúntasela a un profesional que te conozca. Eso sí te sirve."
   },
   {
-   "a": "Tengo 76 años, me canso y no puedo levantarme de la silla",
-   "respuesta": "Gracias por contarlo, eso ya es valentía. Consulta con tu médico y empieza pequeño: levantarte con apoyo, despacio. Tu cuerpo todavía te escucha."
+   "a": "Ya veo este video a las 3 am: no puedo dormir",
+   "respuesta": "Aquí estamos, taza en mano. Deja un cuaderno junto a la cama: anota lo que te da vueltas y vuelve a respirar. Si se repite mucho, consúltalo."
   }
  ],
  "fuentes": [
   {
    "origen": "viral",
+   "video_id": "XSlcbbMlgAI",
+   "titulo": "20 alimentos que NUNCA deberías comprar en Bodega Aurrera en México.",
+   "n": 99
+  },
+  {
+   "origen": "viral",
+   "video_id": "-3e91tYj7Xw",
+   "titulo": "Estos 12 Alimentos que DEBES Almacenar Antes del 15 de Diciembre",
+   "n": 37
+  },
+  {
+   "origen": "viral",
+   "video_id": "c1v9F4OEkEs",
+   "titulo": "20 alimentos que NUNCA deberías comprar en Tiendas 3B en México.",
+   "n": 100
+  },
+  {
+   "origen": "viral",
    "video_id": "iKeCXG7NU3Y",
    "titulo": "Sonidos de Lluvia en el Bosque para Dormir 🌧️ Ruido Blanco Natural, Sueño Profundo e Insomnio ASMR",
-   "n": 31
+   "n": 29
+  },
+  {
+   "origen": "viral",
+   "video_id": "qnLrSIkPiQ4",
+   "titulo": "17 Cosas Urgentes Que La Iglesia Mormona DICE Que DEBES Almacenar YA",
+   "n": 96
   },
   {
    "origen": "viral",
@@ -181,19 +205,25 @@
    "origen": "viral",
    "video_id": "KzdIuQWwXxM",
    "titulo": "99% Duerme en 5 Minutos (SIN ANUNCIOS) con Lluvia Fuerte 🌧️ Insomnio y Sueño Profundo",
-   "n": 39
+   "n": 46
   },
   {
    "origen": "viral",
-   "video_id": "1Bzj82FilHc",
-   "titulo": "3 historias para dormir súper RELAJANTES – FRENAN los pensamientos de ansiedad en 5 min",
-   "n": 30
+   "video_id": "EaaZO1j_nV0",
+   "titulo": "NO compres estas 13 MARCAS DE LECHE MEXICANAS (Solo 6 son REALMENTE LECHE DE VERDAD...)",
+   "n": 50
+  },
+  {
+   "origen": "viral",
+   "video_id": "FMFgE6A2jIA",
+   "titulo": "Los Mormones Guardan Estos 8 Alimentos Por 30 Años ($34 Dólares Al Mes En Walmart)",
+   "n": 28
   },
   {
    "origen": "viral",
    "video_id": "LofmEFJKqRM",
    "titulo": "La mejor fruta para comer antes de dormir y mantener los riñones sanos: ¡un médico lo explica!",
-   "n": 57
+   "n": 58
   },
   {
    "origen": "viral",
@@ -203,9 +233,15 @@
   },
   {
    "origen": "viral",
+   "video_id": "qng-3WyQc7s",
+   "titulo": "20 Alimentos que les Daban Huesos de Acero a los Aztecas Sin Tomar Leche",
+   "n": 99
+  },
+  {
+   "origen": "viral",
    "video_id": "aef0tP6suvE",
    "titulo": "99% Duerme en 5 Minutos (SIN ANUNCIOS) con Lluvia Fuerte 🌧️ Duerme Profundo y Calma la Mente",
-   "n": 21
+   "n": 41
   },
   {
    "origen": "viral",
@@ -217,7 +253,7 @@
    "origen": "viral",
    "video_id": "TX0FJVMSFqw",
    "titulo": "Cómo deben beber agua las personas mayores para ayudar a controlar el azúcar en sangre y cuidar la",
-   "n": 16
+   "n": 18
   },
   {
    "origen": "viral",
@@ -229,61 +265,25 @@
    "origen": "viral",
    "video_id": "9S_w1oHRObA",
    "titulo": "Queso Cottage: Dí Adiós a laSarcopenia.",
-   "n": 97
+   "n": 98
+  },
+  {
+   "origen": "viral",
+   "video_id": "c8GVL3eX0AM",
+   "titulo": "8 Marcas de Mantequilla que Nunca Debes Comprar en México (Y 3 que Sí Son Puras)",
+   "n": 35
   },
   {
    "origen": "viral",
    "video_id": "hvvO9brPNZM",
    "titulo": "¿Por qué siempre te despiertas a las 3 de la mañana?",
-   "n": 87
+   "n": 89
   },
   {
    "origen": "viral",
    "video_id": "iVrVSuAH1VY",
    "titulo": "Cada Filtro de Tu Cuerpo Explicado en 20 Minutos: Los 8 que Te Limpian por Dentro",
    "n": 88
-  },
-  {
-   "origen": "viral",
-   "video_id": "DcL1aSA3Pv0",
-   "titulo": "Mayores de 60: ¡añade ESTO al agua para reafirmar la piel, reducir las arrugas y estimular el coláge",
-   "n": 14
-  },
-  {
-   "origen": "viral",
-   "video_id": "G4aBWtZJtpw",
-   "titulo": "99% Duerme en 5 Minutos (SIN ANUNCIOS) con Lluvia Fuerte 🌧️ Insomnio y Paz Interior",
-   "n": 14
-  },
-  {
-   "origen": "viral",
-   "video_id": "cfdWIzMGlWo",
-   "titulo": "La mejor fruta para comer antes de dormir y mantener los riñones sanos: ¡un médico lo explica!",
-   "n": 15
-  },
-  {
-   "origen": "viral",
-   "video_id": "N6ivYlFDNW0",
-   "titulo": "¿Qué pasaría si despertaras hace 20.000 años?",
-   "n": 41
-  },
-  {
-   "origen": "viral",
-   "video_id": "ygABOEj8hCU",
-   "titulo": "Sonidos de Lluvia en el Bosque para Dormir 🌧️ Sueño Reparador y Alivio de la Ansiedad",
-   "n": 8
-  },
-  {
-   "origen": "viral",
-   "video_id": "03Gcm5LRkCE",
-   "titulo": "99% Duerme en 5 Minutos (SIN ANUNCIOS) con Lluvia Fuerte 🌧️ Sueño Reparador y Ansiedad",
-   "n": 10
-  },
-  {
-   "origen": "viral",
-   "video_id": "QsYifJlsZ_k",
-   "titulo": "16 Cosas Asquerosas de Tu Cuerpo que Son Totalmente Normales",
-   "n": 6
   },
   {
    "origen": "propio",

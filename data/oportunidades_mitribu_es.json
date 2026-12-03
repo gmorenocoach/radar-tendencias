@@ -1,13 +1,201 @@
 {
  "perfil": "mitribu_es",
  "canal": "Mi Tribu · Dinero",
- "generado": "2026-11-30T21:32:53",
- "videos_leidos": 1,
- "comentarios_leidos": 0,
- "temas": [],
- "objeciones_a_la_oferta": [],
- "respuestas_sugeridas": [],
+ "generado": "2026-12-03T10:20:47",
+ "videos_leidos": 8,
+ "comentarios_leidos": 218,
+ "temas": [
+  {
+   "tema": "¿Dónde lo compro y cuánto cuesta? (mini cajero alcancía)",
+   "menciones": 30,
+   "cita": "Dónde lo venden yo lo quiero",
+   "origen": "viral",
+   "titulo": "No necesitas cajero: ahorra con 3 sobres y una taza",
+   "gancho": "Todos preguntan dónde comprar la alcancía; la mayoría de los ahorros no empieza con un aparato.",
+   "reto": "Toma una taza o un frasco que ya tengas, ponle tu nombre y mete hoy la primera moneda.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Miedo a perder la tarjeta o la contraseña del ahorro",
+   "menciones": 8,
+   "cita": "Qué pasa si se le pierde la tarjeta",
+   "origen": "viral",
+   "titulo": "Tu ahorro no debería depender de una contraseña",
+   "gancho": "Si el ahorro depende de una tarjeta que puedes perder, tu sistema tiene un hueco. Lo arreglamos en un minuto.",
+   "reto": "Anota en tu cuaderno dónde está tu ahorro y quién más sabe cómo llegar a él.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Ahorrar sin caer en la tentación de romper la alcancía",
+   "menciones": 6,
+   "cita": "Yo al día siguiente con un martillo porque se me olvidó la contraseña",
+   "origen": "viral",
+   "titulo": "¿Por qué rompes tu alcancía al día siguiente?",
+   "gancho": "No es falta de voluntad: es que tu ahorro no tiene un propósito escrito. Un barista te lo explica con una taza.",
+   "reto": "Escribe en un papel para qué es tu ahorro y pégalo donde lo veas.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Desconfianza ante ofertas: precios inflados y «descuentos» falsos",
+   "menciones": 12,
+   "cita": "Inflan los precios y después te dicen que están en ofertas",
+   "origen": "viral",
+   "titulo": "Antes de comprar en oferta, haz esta pregunta",
+   "gancho": "Si el descuento te emociona más que el producto, quizá estás comprando la emoción. Ojo con esa taza.",
+   "reto": "Hoy, antes de comprar algo en oferta, espera 10 minutos y pregúntate: ¿lo necesitaba ayer?",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Comprar menos como forma de ahorrar (no comprar lo que no necesitas)",
+   "menciones": 5,
+   "cita": "Si no compras lo que no necesitas ahorras más",
+   "origen": "viral",
+   "titulo": "Ahorrar no es buscar cupones: es comprar menos",
+   "gancho": "El mejor descuento es el que no necesitas usar. Hablemos de la lista que te salva el mes.",
+   "reto": "Haz una lista de 3 compras que pospondrás esta semana y anótalas en tu cuaderno.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "¿Cuánto dinero se necesita para vivir bien? (España y ciudades caras)",
+   "menciones": 25,
+   "cita": "Que es eso de vivir bien???? Con 1200€ ,por eso no vivimos",
+   "origen": "viral",
+   "titulo": "¿Cuánto necesitas para vivir tranquilo? Empieza aquí",
+   "gancho": "Nadie coincide en la cifra porque «vivir bien» no se mide igual para todos. Defínelo tú primero.",
+   "reto": "Escribe tus 5 gastos fijos y súmalos: ese es tu número base real.",
+   "formato": "largo",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Alquiler que se come el sueldo y sueldos que no alcanzan",
+   "menciones": 10,
+   "cita": "Barcelona 1800€?? Será con piso pagado, porque si tienes que pagar alquiler",
+   "origen": "viral",
+   "titulo": "Si el alquiler se come tu sueldo, haz esto primero",
+   "gancho": "Antes de culparte, mira qué porcentaje de tu ingreso se va en vivienda. Ese número manda.",
+   "reto": "Calcula hoy qué porcentaje de tu ingreso va a vivienda y anótalo.",
+   "formato": "largo",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Dudas prácticas: ¿esto funciona en mi país? ¿cuál es la app o el cupón?",
+   "menciones": 10,
+   "cita": "Gracias por la información pero cuál es la aplicación de cupones???",
+   "origen": "viral",
+   "titulo": "Antes de seguir un truco de ahorro, revisa esto 3 veces",
+   "gancho": "Muchos trucos funcionan en un país y en otro no. Tu mejor herramienta es una pregunta antes de actuar.",
+   "reto": "Antes de probar un truco que viste, verifica en una segunda fuente si aplica donde vives.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Seguridad al comprar por internet y calidad real del producto barato",
+   "menciones": 7,
+   "cita": "Comprar por internet no es seguro ni práctico",
+   "origen": "viral",
+   "titulo": "Lo barato que sale caro: 3 señales antes de pagar",
+   "gancho": "El precio bajo no es el único dato. Hay tres señales que miro antes de pagar cualquier cosa online.",
+   "reto": "En tu próxima compra online, revisa vendedor, reseñas y política de devolución antes de pagar.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Escepticismo: «publicidad encubierta» y trucos que parecen trampa",
+   "menciones": 8,
+   "cita": "Publicidad encubierta de Amazon para que compres en Amazon",
+   "origen": "viral",
+   "titulo": "Cómo saber si un consejo de dinero es publicidad",
+   "gancho": "Si alguien gana cuando tú compras, hazle una pregunta extra. Así se filtra el ruido.",
+   "reto": "Hoy, ante un consejo de dinero que veas, pregúntate: ¿quién gana si le hago caso?",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Ahorro como rasgo de identidad: «ser esa persona»",
+   "menciones": 3,
+   "cita": "Etiquetar esa persona: ❌ Ser esa persona: ✅",
+   "origen": "viral",
+   "titulo": "No etiquetes al que ahorra: conviértete en él",
+   "gancho": "Ahorrar no es un talento, es un hábito que se practica en pequeño. Y empieza hoy.",
+   "reto": "Aparta hoy una cantidad pequeña, la que sea, y decide que eso es lo que hace alguien que ahorra.",
+   "formato": "short",
+   "urgencia": "baja"
+  }
+ ],
+ "objeciones_a_la_oferta": [
+  "No me alcanza el sueldo ni para empezar a ahorrar",
+  "No confío en las ofertas ni en lo que venden por internet",
+  "Tengo miedo de perder el dinero o la tarjeta donde lo guardo",
+  "Si lo guardo, termino gastándolo o rompiendo la alcancía",
+  "Los trucos que veo no funcionan en mi país o no sé dónde conseguirlos",
+  "Todo parece publicidad disfrazada de consejo"
+ ],
+ "respuestas_sugeridas": [
+  {
+   "a": "¿Dónde lo venden / cuánto cuesta?",
+   "respuesta": "Ese aparato es lo de menos. Hoy empieza con una taza que ya tengas en casa. El hábito vale más que el cajero. ☕"
+  },
+  {
+   "a": "Los precios están inflados, las ofertas son mentira",
+   "respuesta": "A veces sí. Por eso tu mejor descuento es esperar 10 minutos y preguntarte si lo necesitabas ayer."
+  },
+  {
+   "a": "Con mi sueldo no se puede ahorrar / vivir bien",
+   "respuesta": "Te leo. Empieza por ver cuánto se va en vivienda. No es culpa tuya: primero mira el número."
+  },
+  {
+   "a": "¿Qué pasa si pierdo la tarjeta o la contraseña?",
+   "respuesta": "Buena pregunta. Un ahorro sano tiene respaldo: anota en tu cuaderno dónde está y quién más puede ayudarte."
+  }
+ ],
  "fuentes": [
+  {
+   "origen": "viral",
+   "video_id": "LZdStuNPJHY",
+   "titulo": "Formas de ahorrar en Amazon #amazoncoupon",
+   "n": 99
+  },
+  {
+   "origen": "viral",
+   "video_id": "JeAWVUNQpaA",
+   "titulo": "Este mini cajero alcancía te dará ganas de ahorrar #ahorrointeligente #ahorros",
+   "n": 82
+  },
+  {
+   "origen": "viral",
+   "video_id": "ED3RtgLge0o",
+   "titulo": "Organizar nuestras deudas puede ser el comienzo para recuperar el control de las finanzas",
+   "n": 0
+  },
+  {
+   "origen": "viral",
+   "video_id": "0ZyaspZrrug",
+   "titulo": "Aprendimos a guardar, pero ¿aprendimos realmente a manejar nuestras finanzas?",
+   "n": 0
+  },
+  {
+   "origen": "viral",
+   "video_id": "4XTbU3tam3M",
+   "titulo": "¿Cuánto dinero necesitas para vivir en España en 2026? 💸🏙️",
+   "n": 29
+  },
+  {
+   "origen": "viral",
+   "video_id": "gi_MOd39CQQ",
+   "titulo": "Nuestra forma de entender el dinero también cambia con el tiempo",
+   "n": 0
+  },
+  {
+   "origen": "viral",
+   "video_id": "MQP17FvMjZc",
+   "titulo": "Trucos del repartidor de Amazon para ahorrar #amazoncoupon",
+   "n": 8
+  },
   {
    "origen": "propio",
    "video_id": "propio1",

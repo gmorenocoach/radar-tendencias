@@ -1,135 +1,147 @@
 {
  "perfil": "barista_es",
  "canal": "El Barista del Ser · Historias",
- "generado": "2026-11-30T21:33:44",
+ "generado": "2026-12-03T10:21:36",
  "videos_leidos": 15,
- "comentarios_leidos": 10,
+ "comentarios_leidos": 11,
  "temas": [
   {
-   "tema": "Cómo preparar un buen tinto sin complicarse (receta casera)",
-   "menciones": 3,
-   "cita": "Agua 2000 gramos, café 40 gramos, azúcar 100 gramos, todo junto a hervir",
+   "tema": "Por qué el café sabe amargo y cómo prepararlo mejor",
+   "menciones": 5,
+   "cita": "Agua 2000 gramos, café 40 gramos, azúcar 100 gramos… un delicioso tinto sin tanto complique",
    "origen": "propio",
-   "titulo": "Tu tinto no necesita ciencia: 3 pasos para uno rico",
-   "gancho": "Hay quien lo prepara con balanza y quien lo hace a ojo; hoy te cuento qué tiene en común el mejor tinto.",
-   "reto": "Prepara hoy tu tinto cambiando una sola variable (agua, cantidad o tiempo) y anota cuál sabe mejor.",
+   "titulo": "Tu tinto amargo no es culpa de la cafetera",
+   "gancho": "Antes de culpar a la cafetera, mira lo que le echas a la taza.",
+   "reto": "Prepara hoy tu tinto cambiando una sola cosa: agua filtrada o menos tiempo de hervor. Cuéntame cuál.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "El agua como causa del sabor amargo (dato que la gente ya validó)",
+   "tema": "Receta casera simple de tinto al estilo colombiano",
+   "menciones": 3,
+   "cita": "Póngalo todo junto a hervir y apenas empieza a hervir apague",
+   "origen": "propio",
+   "titulo": "El tinto de la abuela en 3 pasos, sin complique",
+   "gancho": "La receta que hace cualquier abuela, sin balanza ni app.",
+   "reto": "Prepara tu tinto como en casa, sin medir nada, y fíjate cómo cambia tu mañana.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Cómo le dicen al café en cada país (tinto, perico, café con leche)",
+   "menciones": 2,
+   "cita": "Así le decimos los colombianos al café tinto… al café con leche le decimos perico",
+   "origen": "propio",
+   "titulo": "Tinto, perico o café: ¿cómo le dices tú al tuyo?",
+   "gancho": "Un mismo café, mil nombres. ¿El tuyo cuál es?",
+   "reto": "Comenta cómo le dicen al café en tu tierra y a quién le sirves el primero del día.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Aroma vs sabor del café: se disfruta lo que se huele",
    "menciones": 1,
+   "cita": "El café no sabe a lo que huele. Pruébenlo con los ojos cerrados.",
+   "origen": "propio",
+   "titulo": "Cierra los ojos: el café no sabe a lo que huele",
+   "gancho": "Lo que amas de tu café quizá no es el sabor. Hagamos la prueba.",
+   "reto": "Toma el primer sorbo de hoy con los ojos cerrados y anota qué notas.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Azúcar o no: cómo endulzar el tinto amargo",
+   "menciones": 2,
+   "cita": "XD SOLO AÑADE AZÚCAR Y YA",
+   "origen": "propio",
+   "titulo": "¿Azúcar al tinto amargo? Lo que nadie te dice",
+   "gancho": "Echarle azúcar tapa el problema, no lo arregla. ¿Y si fuera otra cosa?",
+   "reto": "Hoy prueba tu café con la mitad del azúcar de siempre y cuéntame qué pasó.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Calidad del agua y el origen del café",
+   "menciones": 2,
    "cita": "Entonces usas agua filtrada. Esa es el Agua",
    "origen": "propio",
-   "titulo": "Tu café amargo no es el café: es lo que le echas",
-   "gancho": "Cambias de cafetera, de marca, de molino… y el culpable estaba en la llave del agua.",
-   "reto": "Prepara dos tazas, una con agua del grifo y otra filtrada, y comenta cuál ganó.",
+   "titulo": "El ingrediente del café que casi nadie cuida",
+   "gancho": "El 98% de tu taza es agua. ¿Y a esa cuánta atención le pones?",
+   "reto": "Hoy prepara tu café con agua filtrada o reposada y compara con el de siempre.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Quitar lo amargo con azúcar: ¿truco o parche?",
+   "tema": "Ego vs amistad: ¿puedes con todo tú solo?",
    "menciones": 2,
-   "cita": "SOLO AÑADE AZÚCAR Y YA",
-   "origen": "propio",
-   "titulo": "¿Azúcar al café amargo? Lo que de verdad estás tapando",
-   "gancho": "El azúcar arregla la taza; no siempre arregla lo que la hizo amarga. Y en la vida pasa igual.",
-   "reto": "Hoy prueba tu café sin azúcar un solo sorbo y escribe qué notas.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Nombres y costumbres del café en cada país (tinto, perico, café con leche)",
-   "menciones": 2,
-   "cita": "Así le decimos los colombianos al café tinto… con leche le decimos perico",
-   "origen": "propio",
-   "titulo": "¿Tinto, perico o cortado? Cómo le dices tú al café",
-   "gancho": "Pides lo mismo en tres países y te sirven tres cosas distintas. Vamos a aclararlo.",
-   "reto": "Comenta cómo le dices tú a tu café de la mañana y de dónde eres.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Pedir ayuda vs. poder con todo solo (ego y amistad)",
-   "menciones": 1,
    "cita": "Ego vs amistad",
    "origen": "propio",
-   "titulo": "¿Ego o amistad? Lo que te cuesta pedir ayuda",
-   "gancho": "Dices que puedes solo, pero hace cuánto no le pides un favor a alguien.",
-   "reto": "Pídele hoy un favor pequeño a alguien cercano y cuenta cómo se sintió.",
+   "titulo": "¿Puedes con todo tú solo? Tu taza dice que no",
+   "gancho": "Cargar solo no es fortaleza. A veces es ego con buena fachada.",
+   "reto": "Pídele hoy a alguien una ayuda pequeña y observa qué sientes al hacerlo.",
    "formato": "largo",
    "urgencia": "media"
   },
   {
-   "tema": "Interacción: qué elegirías tomar para siempre (preguntas que invitan a responder)",
+   "tema": "Proyección: lo que veo en otros habla de mí",
    "menciones": 1,
+   "cita": "A me projecto",
+   "origen": "propio",
+   "titulo": "Eso que te molesta de otros, ¿es tuyo?",
+   "gancho": "Lo que te irrita en otro suele tener tu firma. Sírvete un café y mira.",
+   "reto": "Anota algo que te molestó hoy de alguien y pregúntate dónde lo haces tú.",
+   "formato": "largo",
+   "urgencia": "baja"
+  },
+  {
+   "tema": "Participar con historias: pregunta abierta al público",
+   "menciones": 2,
    "cita": "Si te condenaran a tomar algo todos los días, ¿qué sería?",
    "origen": "propio",
-   "titulo": "Si solo pudieras tomar una bebida de por vida, ¿cuál?",
-   "gancho": "Una sola taza para siempre. Piénsalo bien, porque tu respuesta dice más de ti de lo que crees.",
-   "reto": "Responde en comentarios con tu bebida y una razón en cinco palabras.",
-   "formato": "short",
-   "urgencia": "baja"
-  },
-  {
-   "tema": "Historias con animales y petición de capítulos (serie narrada)",
-   "menciones": 1,
-   "cita": "Comenta qué animal quieres ver en el primer capítulo",
-   "origen": "propio",
-   "titulo": "Mis mejores amigos de niño no eran personas",
-   "gancho": "Antes de aprender a hablar de emociones, aprendí a escuchar a un perro y a un gallo.",
-   "reto": "Recuerda un amigo de tu infancia (humano o no) y cuéntalo en una línea.",
-   "formato": "largo",
-   "urgencia": "baja"
-  },
-  {
-   "tema": "El café y el cansancio: pedido de explicaciones claras",
-   "menciones": 1,
-   "cita": "Qué bien explicado",
-   "origen": "propio",
-   "titulo": "Lo que tu taza de la tarde le hace a tu cansancio",
-   "gancho": "No es energía lo que sientes: es un aplazamiento. Te explico la diferencia con un ejemplo de oficina.",
-   "reto": "Hoy, antes del segundo café, toma agua y cuenta cuánto cansancio real sentías.",
+   "titulo": "Si solo pudieras tomar una cosa por siempre, ¿cuál?",
+   "gancho": "Una condena deliciosa: una sola bebida para toda la vida. Elige bien.",
+   "reto": "Responde en comentarios y dime por qué esa y no el café.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Conseguir buen café de tu tierra (origen y calidad)",
+   "tema": "Café, cansancio y energía: explicaciones claras",
    "menciones": 1,
-   "cita": "Solo te mudas donde exportan ese café y ya tienes un buen café de tu tierra",
+   "cita": "Que bien explicado",
    "origen": "propio",
-   "titulo": "El buen café quizá lo tienes cerca y no lo sabías",
-   "gancho": "Compramos importado por costumbre y pasamos de largo al tostador de la esquina.",
-   "reto": "Busca hoy un tostador local, compra una bolsa pequeña y comparte el nombre.",
+   "titulo": "Lo que tu café esconde cuando dices estar cansado",
+   "gancho": "Si necesitas tres tazas para arrancar, tu cuerpo quizá te pide otra cosa.",
+   "reto": "Hoy toma agua y camina cinco minutos antes de tu segundo café; anota la diferencia.",
    "formato": "short",
    "urgencia": "baja"
   }
  ],
  "objeciones_a_la_oferta": [
-  "Es demasiado complicado: la gente prefiere recetas simples y rápidas (azúcar, todo junto a hervir).",
-  "Ya sé hacerlo a mi manera, sin tanto detalle técnico.",
-  "Se me hace sospechoso que sea tan simple: piden prueba o explicación clara.",
-  "Cuesta más aceptar el consejo cuando toca el ego (pedir ayuda, no poder solo)."
+  "Eso se arregla fácil con azúcar, no necesito tanto cuento",
+  "Ya conozco mi café y lo preparo como siempre, ¿para qué cambiar?",
+  "Cada tierra tiene su manera: lo mío es distinto a lo que muestras"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "Recetas caseras propias (cantidades, tiempos, trucos)",
-   "respuesta": "¡Qué buena receta! Cada tinto tiene su casa. Prueba cambiar solo una cosa mañana y dime si notas la diferencia. El reto de hoy: una variable, una taza."
+   "a": "Receta propia con medidas (agua, café, azúcar, hervir)",
+   "respuesta": "¡Qué receta tan de casa! Eso es un tinto con historia. Prueba esta semana bajarle un poquito al hervor y cuéntame si cambia algo en tu taza."
   },
   {
-   "a": "Ironía o respuestas cortas tipo «solo añade azúcar»",
-   "respuesta": "Jaja, el azúcar tapa el amargo, sí. Pero a veces conviene saber qué estás tapando. Un sorbo sin azúcar hoy, solo uno. ¿Te animas?"
+   "a": "Aclaración de cómo le dicen al café en su país",
+   "respuesta": "Gracias por la lección de barrio. Un mismo café, mil nombres. Tu Reto de hoy: invita a alguien a tomarse uno y pregúntale cómo lo llama."
   },
   {
-   "a": "Comentarios sobre nombres o costumbres locales del café",
-   "respuesta": "¡Me encanta! Tinto, perico, cortado: cada tierra le pone su nombre. Cuéntame cómo le dices tú y desde dónde lo pides."
-  },
-  {
-   "a": "Elogios («qué bien explicado», «gracias»)",
-   "respuesta": "Gracias a ti por la compañía. Si algo te sirvió, hazlo hoy y cuéntame cómo te fue. El reto de hoy te espera en el video."
+   "a": "Dato curioso o corrección sobre el café (aroma, sabor)",
+   "respuesta": "Buen apunte. Hagamos la prueba juntos: cierra los ojos en el primer sorbo de hoy y cuéntame qué notas. Yo apuesto a que te sorprende."
   }
  ],
  "fuentes": [
+  {
+   "origen": "propio",
+   "video_id": "umCcPkW1LS0",
+   "titulo": "¿A qué vas a oler tú cuando ya no estés? #shorts",
+   "n": 1
+  },
   {
    "origen": "propio",
    "video_id": "gtasrbxoHp8",
@@ -213,12 +225,6 @@
    "video_id": "D75ltNl0LmA",
    "titulo": "Mis mejores amigos de niño eran perros, gatos y gallos de pelea. Hoy entendí por qué 🐾☕",
    "n": 1
-  },
-  {
-   "origen": "propio",
-   "video_id": "XDFDcD_L0p8",
-   "titulo": "☕ El Barista del Ser llega al Festival del Café de Villa de Leyva",
-   "n": 0
   }
  ]
 }

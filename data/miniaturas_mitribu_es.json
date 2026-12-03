@@ -1,27 +1,51 @@
 {
  "perfil": "mitribu_es",
- "n": 1,
+ "n": 7,
  "promedio": {
-  "brillo": 80,
-  "pct_oscuro": 38,
-  "pct_amarillo": 2,
-  "pct_piel": 7,
-  "pct_saturado": 3
+  "brillo": 57,
+  "pct_oscuro": 66,
+  "pct_amarillo": 0,
+  "pct_piel": 5,
+  "pct_saturado": 1
  },
  "promedio_top10": {
-  "brillo": 80,
-  "pct_oscuro": 38,
-  "pct_amarillo": 2,
-  "pct_piel": 7,
-  "pct_saturado": 3
+  "brillo": 57,
+  "pct_oscuro": 66,
+  "pct_amarillo": 0,
+  "pct_piel": 5,
+  "pct_saturado": 1
  },
  "lectura": {
   "pct_miniaturas_oscuras": 100,
-  "pct_con_rostro_probable": 0,
-  "pct_con_amarillo": 100
+  "pct_con_rostro_probable": 29,
+  "pct_con_amarillo": 14
  },
  "recomendacion": "Mixto: probar clara y oscura con 'Prueba y compara'",
  "ejemplos": [
+  {
+   "video_id": "LZdStuNPJHY",
+   "titulo": "Formas de ahorrar en Amazon #amazoncoupon",
+   "vistas": 2218371,
+   "ratio": 583.8,
+   "miniatura": "https://i.ytimg.com/vi/LZdStuNPJHY/maxresdefault.jpg",
+   "brillo": 71,
+   "pct_oscuro": 58,
+   "pct_amarillo": 0,
+   "pct_piel": 11,
+   "pct_saturado": 0
+  },
+  {
+   "video_id": "JeAWVUNQpaA",
+   "titulo": "Este mini cajero alcancía te dará ganas de ahorrar #ahorrointeligente #ahorros",
+   "vistas": 206052,
+   "ratio": 74.9,
+   "miniatura": "https://i.ytimg.com/vi/JeAWVUNQpaA/maxresdefault.jpg",
+   "brillo": 66,
+   "pct_oscuro": 61,
+   "pct_amarillo": 0,
+   "pct_piel": 8,
+   "pct_saturado": 0
+  },
   {
    "video_id": "4XTbU3tam3M",
    "titulo": "¿Cuánto dinero necesitas para vivir en España en 2026? 💸🏙️",
@@ -33,6 +57,54 @@
    "pct_amarillo": 2,
    "pct_piel": 7,
    "pct_saturado": 3
+  },
+  {
+   "video_id": "MQP17FvMjZc",
+   "titulo": "Trucos del repartidor de Amazon para ahorrar #amazoncoupon",
+   "vistas": 86619,
+   "ratio": 22.8,
+   "miniatura": "https://i.ytimg.com/vi/MQP17FvMjZc/maxresdefault.jpg",
+   "brillo": 58,
+   "pct_oscuro": 67,
+   "pct_amarillo": 0,
+   "pct_piel": 1,
+   "pct_saturado": 1
+  },
+  {
+   "video_id": "ED3RtgLge0o",
+   "titulo": "Organizar nuestras deudas puede ser el comienzo para recuperar el control de las finanzas",
+   "vistas": 79403,
+   "ratio": 54.0,
+   "miniatura": "https://i.ytimg.com/vi/ED3RtgLge0o/maxresdefault.jpg",
+   "brillo": 65,
+   "pct_oscuro": 62,
+   "pct_amarillo": 0,
+   "pct_piel": 7,
+   "pct_saturado": 0
+  },
+  {
+   "video_id": "0ZyaspZrrug",
+   "titulo": "Aprendimos a guardar, pero ¿aprendimos realmente a manejar nuestras finanzas?",
+   "vistas": 73546,
+   "ratio": 50.0,
+   "miniatura": "https://i.ytimg.com/vi/0ZyaspZrrug/maxresdefault.jpg",
+   "brillo": 29,
+   "pct_oscuro": 84,
+   "pct_amarillo": 0,
+   "pct_piel": 3,
+   "pct_saturado": 0
+  },
+  {
+   "video_id": "gi_MOd39CQQ",
+   "titulo": "Nuestra forma de entender el dinero también cambia con el tiempo",
+   "vistas": 54439,
+   "ratio": 37.0,
+   "miniatura": "https://i.ytimg.com/vi/gi_MOd39CQQ/maxresdefault.jpg",
+   "brillo": 27,
+   "pct_oscuro": 89,
+   "pct_amarillo": 0,
+   "pct_piel": 1,
+   "pct_saturado": 0
   }
  ]
 }
