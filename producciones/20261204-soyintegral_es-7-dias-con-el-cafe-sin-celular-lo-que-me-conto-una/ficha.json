@@ -1,0 +1,49 @@
+{
+ "fuente": {
+  "tema": "Una persona de tu equipo hizo el reto 7 días. Gancho: Una líder de un equipo me escribió: Germán, llevo una semana tomando mi café sin celular y mi reunión de lunes ya no me da miedo.. Formato de conversión: Short de historia, 50 s: narrado por Germancho, sin cifras ni promesas de resultado. Muestra el reto (5 minutos al día con el cuaderno) y lo que esa persona contó con sus palabras. Cierre: Si quieres que tu equipo pruebe algo así, escríbeme."
+ },
+ "adn": {
+  "tema_central": "El reto de 7 días que una líder de tu equipo hizo con su café matutino sin celular y cómo cambió su relación con la reunión de los lunes",
+  "promesa_del_titulo": "Descubrir cómo un hábito pequeño de 5 minutos al día con un cuaderno hizo que una líder dejara de temerle a su reunión de lunes, contado con sus propias palabras",
+  "gancho_primeros_segundos": "Una líder de un equipo me escribió: «Germán, llevo una semana tomando mi café sin celular y mi reunión de lunes ya no me da miedo». (Voz de Germancho a cámara, plano cercano, taza de café y cuaderno visibles desde el primer segundo, subtítulo grande con la frase del mensaje)",
+  "tipo_de_gancho": "Testimonio inesperado / contradicción: un cambio mínimo (café sin celular) se vincula con un miedo grande (la reunión del lunes). Genera curiosidad por entender cómo algo tan simple pudo tener ese efecto.",
+  "estructura": [
+   "0-4 s | Gancho: Germancho lee el mensaje de la líder con el texto en pantalla",
+   "4-12 s | Contexto: quién es ella (una persona de mi equipo) y qué se le propuso: el reto de 7 días",
+   "12-25 s | El reto mostrado: 5 minutos al día con el cuaderno, café en mano, sin celular; imágenes simples del cuaderno, la taza y la mañana",
+   "25-40 s | Sus palabras: Germancho recoge lo que ella contó, citado tal cual, sin cifras ni promesas; solo su experiencia",
+   "40-46 s | Giro reflexivo: lo pequeño del gesto frente a lo grande de lo que movió, dicho sin prometer que a todos les pasará lo mismo",
+   "46-50 s | Cierre con invitación: «Si quieres que tu equipo pruebe algo así, escríbeme»"
+  ],
+  "ritmo": "Rápido pero respirado, ideal para 50 s. Cortes cada 3-5 segundos, sin música invasiva, con un sonido ambiente suave de cafetería o cocina. Una pausa breve antes de la cita de la líder para darle peso. Subtítulos dinámicos que resalten las palabras clave (café, celular, lunes, miedo).",
+  "tono": "Cercano, humano y honesto. Germancho narra como quien comparte una historia real de su equipo, sin vender ni dar lecciones. Calidez de líder que escucha, sin tono de gurú ni de promesa milagrosa.",
+  "cta_final": "Si quieres que tu equipo pruebe algo así, escríbeme.",
+  "formula_del_titulo": "Testimonio + contradicción sencilla: [Hábito pequeño] + [miedo grande que dejó de dar miedo] + [quién lo contó]",
+  "titulo_con_numero": "7 días con el café sin celular: lo que me contó una líder de mi equipo",
+  "palabras_clave": [
+   "reto 7 días",
+   "café sin celular",
+   "reunión de lunes",
+   "liderazgo",
+   "equipo",
+   "hábitos",
+   "cuaderno",
+   "5 minutos al día",
+   "historia real",
+   "bienestar laboral"
+  ],
+  "emocion_dominante": "Alivio y curiosidad esperanzada: identificación con el miedo a la reunión del lunes y ganas de probar un gesto simple.",
+  "formula_miniatura": "Primer plano de una taza de café con un cuaderno al lado y el celular tachado o boca abajo; texto corto y grande: «Ya no me da miedo». Rostro de Germancho con gesto de sorpresa tranquila a un lado. Fondo cálido, alto contraste, máximo 4 palabras.",
+  "por_que_funciona": "Abre con una cita real y específica que genera curiosidad inmediata (¿qué relación hay entre un café y el miedo al lunes?). Es una historia de una tercera persona, lo que da credibilidad sin necesidad de cifras ni promesas. El reto es pequeño y replicable (5 minutos, un cuaderno), lo que baja la barrera para probarlo. El formato corto de historia sostiene la retención y el cierre invita a una acción directa y de bajo compromiso.",
+  "riesgos_a_evitar": [
+   "Incluir cifras, porcentajes o resultados medibles: el brief pide cero números y cero promesas de resultado",
+   "Presentar el caso como garantía de que a todos les funcionará: debe ser la experiencia de una persona",
+   "Parafrasear o inventar lo que dijo la líder: usar sus palabras tal cual y con su consentimiento",
+   "Exponer su identidad sin permiso o dar detalles que la señalen ante su equipo",
+   "Tono de gurú o de venta dura en el cierre: mantener la invitación sencilla y humana",
+   "Alargar la explicación del reto más allá de unos segundos: mostrarlo, no explicarlo",
+   "Gancho tardío: la cita debe aparecer en los primeros 3-4 segundos",
+   "Saturar de música o efectos que tapen la voz y resten intimidad a la historia"
+  ]
+ }
+}

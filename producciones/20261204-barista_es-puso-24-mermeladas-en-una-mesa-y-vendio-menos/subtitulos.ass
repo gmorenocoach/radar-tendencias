@@ -1,0 +1,95 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H00374E6F,&H00FFFFFF,&H00201A16,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.84,Sub,,0,0,0,,{\k37}DOS {\k36}MESAS {\k10}DE
+Dialogue: 0,0:00:00.84,0:00:01.72,Sub,,0,0,0,,{\k60}MERMELADA {\k16}EN {\k12}UN
+Dialogue: 0,0:00:01.72,0:00:03.16,Sub,,0,0,0,,{\k114}SUPERMERCADO, {\k13}Y {\k17}UNA
+Dialogue: 0,0:00:03.16,0:00:04.00,Sub,,0,0,0,,{\k43}VENTA {\k23}QUE {\k19}NO
+Dialogue: 0,0:00:04.00,0:00:05.78,Sub,,0,0,0,,{\k112}CUADRABA. {\k50}CUENTAN {\k16}QUE
+Dialogue: 0,0:00:05.78,0:00:06.30,Sub,,0,0,0,,{\k13}EN {\k12}EL {\k28}AÑO
+Dialogue: 0,0:00:06.30,0:00:07.21,Sub,,0,0,0,,{\k65}2000, {\k17}EN {\k8}UN
+Dialogue: 0,0:00:07.21,0:00:09.32,Sub,,0,0,0,,{\k70}SUPERMERCADO {\k55}LLAMADO {\k87}DRAEGER'S,
+Dialogue: 0,0:00:09.32,0:00:10.36,Sub,,0,0,0,,{\k23}EN {\k37}MENLO {\k43}PARK,
+Dialogue: 0,0:00:10.36,0:00:12.38,Sub,,0,0,0,,{\k109}CALIFORNIA, {\k26}DOS {\k67}PSICÓLOGAS
+Dialogue: 0,0:00:12.38,0:00:13.51,Sub,,0,0,0,,{\k57}MONTARON {\k23}UNA {\k34}MESA
+Dialogue: 0,0:00:13.51,0:00:14.99,Sub,,0,0,0,,{\k13}DE {\k117}DEGUSTACIÓN. {\k17}SE
+Dialogue: 0,0:00:14.99,0:00:16.74,Sub,,0,0,0,,{\k55}LLAMABAN {\k51}SHEENA {\k70}IYENGAR
+Dialogue: 0,0:00:16.74,0:00:18.22,Sub,,0,0,0,,{\k21}Y {\k37}MARK {\k89}LEPPER.
+Dialogue: 0,0:00:18.22,0:00:19.50,Sub,,0,0,0,,{\k48}BUENO, {\k23}UNA {\k58}PSICÓLOGA
+Dialogue: 0,0:00:19.50,0:00:20.48,Sub,,0,0,0,,{\k8}Y {\k8}UN {\k81}PSICÓLOGO,
+Dialogue: 0,0:00:20.48,0:00:21.42,Sub,,0,0,0,,{\k26}PARA {\k22}SER {\k46}JUSTOS
+Dialogue: 0,0:00:21.42,0:00:22.56,Sub,,0,0,0,,{\k17}CON {\k7}LA {\k89}HISTORIA.
+Dialogue: 0,0:00:22.56,0:00:23.30,Sub,,0,0,0,,{\k16}LA {\k35}IDEA {\k23}ERA
+Dialogue: 0,0:00:23.30,0:00:25.02,Sub,,0,0,0,,{\k93}SIMPLE. {\k22}POR {\k57}MOMENTOS,
+Dialogue: 0,0:00:25.02,0:00:25.90,Sub,,0,0,0,,{\k14}LA {\k26}MESA {\k49}MOSTRABA
+Dialogue: 0,0:00:25.90,0:00:27.32,Sub,,0,0,0,,{\k79}24 {\k53}SABORES {\k9}DE
+Dialogue: 0,0:00:27.32,0:00:29.12,Sub,,0,0,0,,{\k88}MERMELADA. {\k22}POR {\k70}MOMENTOS,
+Dialogue: 0,0:00:29.12,0:00:30.53,Sub,,0,0,0,,{\k40}SOLO {\k86}6. {\k16}Y
+Dialogue: 0,0:00:30.53,0:00:31.64,Sub,,0,0,0,,{\k23}AHÍ {\k14}SE {\k73}QUEDARON,
+Dialogue: 0,0:00:31.64,0:00:32.80,Sub,,0,0,0,,{\k55}MIRANDO {\k19}QUÉ {\k43}HACÍA
+Dialogue: 0,0:00:32.80,0:00:33.99,Sub,,0,0,0,,{\k13}LA {\k89}GENTE. {\k17}LA
+Dialogue: 0,0:00:33.99,0:00:34.91,Sub,,0,0,0,,{\k28}MESA {\k42}GRANDE {\k22}FUE
+Dialogue: 0,0:00:34.91,0:00:36.37,Sub,,0,0,0,,{\k12}LA {\k99}ESTRELLA. {\k36}CERCA
+Dialogue: 0,0:00:36.37,0:00:37.67,Sub,,0,0,0,,{\k19}DEL {\k63}60 {\k49}%
+Dialogue: 0,0:00:37.67,0:00:38.05,Sub,,0,0,0,,{\k9}DE {\k15}LOS {\k13}QUE
+Dialogue: 0,0:00:38.05,0:00:39.21,Sub,,0,0,0,,{\k53}PASABAN {\k16}SE {\k47}DETUVO
+Dialogue: 0,0:00:39.21,0:00:40.33,Sub,,0,0,0,,{\k7}A {\k87}PROBAR. {\k19}EN
+Dialogue: 0,0:00:40.33,0:00:41.55,Sub,,0,0,0,,{\k10}LA {\k69}PEQUEÑA, {\k43}CERCA
+Dialogue: 0,0:00:41.55,0:00:43.22,Sub,,0,0,0,,{\k22}DEL {\k52}40 {\k93}%.
+Dialogue: 0,0:00:43.22,0:00:44.57,Sub,,0,0,0,,{\k33}MÁS {\k75}SABORES, {\k27}MÁS
+Dialogue: 0,0:00:44.57,0:00:46.28,Sub,,0,0,0,,{\k104}CURIOSOS. {\k31}HASTA {\k35}AHÍ,
+Dialogue: 0,0:00:46.28,0:00:47.54,Sub,,0,0,0,,{\k24}TODO {\k74}BIEN. {\k28}PERO
+Dialogue: 0,0:00:47.54,0:00:48.26,Sub,,0,0,0,,{\k34}LLEGÓ {\k12}LA {\k27}HORA
+Dialogue: 0,0:00:48.26,0:00:49.41,Sub,,0,0,0,,{\k12}DE {\k86}PAGAR. {\k17}Y
+Dialogue: 0,0:00:49.41,0:00:50.20,Sub,,0,0,0,,{\k29}AHÍ {\k17}LA {\k33}COSA
+Dialogue: 0,0:00:50.20,0:00:51.80,Sub,,0,0,0,,{\k13}SE {\k109}COMPLICÓ. {\k38}FRENTE
+Dialogue: 0,0:00:51.80,0:00:53.01,Sub,,0,0,0,,{\k9}A {\k43}TANTAS {\k69}OPCIONES,
+Dialogue: 0,0:00:53.01,0:00:54.24,Sub,,0,0,0,,{\k15}LA {\k34}GENTE {\k74}PROBABA,
+Dialogue: 0,0:00:54.24,0:00:56.11,Sub,,0,0,0,,{\k84}COMPARABA, {\k80}DUDABA, {\k23}Y
+Dialogue: 0,0:00:56.11,0:00:56.73,Sub,,0,0,0,,{\k20}SE {\k22}IBA {\k20}CON
+Dialogue: 0,0:00:56.73,0:00:58.06,Sub,,0,0,0,,{\k16}LAS {\k31}MANOS {\k86}VACÍAS.
+Dialogue: 0,0:00:58.06,0:00:58.47,Sub,,0,0,0,,{\k15}DE {\k14}LOS {\k12}QUE
+Dialogue: 0,0:00:58.47,0:00:59.14,Sub,,0,0,0,,{\k44}PROBARON {\k10}EN {\k13}LA
+Dialogue: 0,0:00:59.14,0:01:00.36,Sub,,0,0,0,,{\k30}MESA {\k12}DE {\k80}24,
+Dialogue: 0,0:01:00.36,0:01:01.32,Sub,,0,0,0,,{\k34}SOLO {\k38}CERCA {\k24}DEL
+Dialogue: 0,0:01:01.32,0:01:02.32,Sub,,0,0,0,,{\k36}3 {\k52}% {\k12}SE
+Dialogue: 0,0:01:02.32,0:01:03.74,Sub,,0,0,0,,{\k32}LLEVÓ {\k13}UN {\k96}FRASCO.
+Dialogue: 0,0:01:03.74,0:01:04.31,Sub,,0,0,0,,{\k19}EN {\k10}LA {\k28}MESA
+Dialogue: 0,0:01:04.31,0:01:05.19,Sub,,0,0,0,,{\k15}DE {\k34}6, {\k39}COMPRÓ
+Dialogue: 0,0:01:05.19,0:01:06.32,Sub,,0,0,0,,{\k43}CERCA {\k22}DEL {\k48}30
+Dialogue: 0,0:01:06.32,0:01:07.59,Sub,,0,0,0,,{\k85}%. {\k17}LA {\k26}MESA
+Dialogue: 0,0:01:07.59,0:01:08.44,Sub,,0,0,0,,{\k13}QUE {\k42}ATRAÍA {\k30}MENOS
+Dialogue: 0,0:01:08.44,0:01:09.76,Sub,,0,0,0,,{\k49}GENTE {\k44}VENDIÓ {\k39}DIEZ
+Dialogue: 0,0:01:09.76,0:01:11.80,Sub,,0,0,0,,{\k41}VECES {\k82}MÁS. {\k80}OJO:
+Dialogue: 0,0:01:11.80,0:01:13.27,Sub,,0,0,0,,{\k48}ESTUDIOS {\k71}POSTERIORES {\k29}DIERON
+Dialogue: 0,0:01:13.27,0:01:14.97,Sub,,0,0,0,,{\k64}RESULTADOS {\k80}MIXTOS, {\k26}ASÍ
+Dialogue: 0,0:01:14.97,0:01:15.65,Sub,,0,0,0,,{\k14}QUE {\k29}ESTO {\k26}ES
+Dialogue: 0,0:01:15.65,0:01:16.85,Sub,,0,0,0,,{\k22}UNA {\k72}PISTA, {\k26}NO
+Dialogue: 0,0:01:16.85,0:01:18.22,Sub,,0,0,0,,{\k22}UNA {\k92}LEY. {\k23}PERO
+Dialogue: 0,0:01:18.22,0:01:18.95,Sub,,0,0,0,,{\k5}A {\k49}VECES, {\k20}CON
+Dialogue: 0,0:01:18.95,0:01:19.80,Sub,,0,0,0,,{\k11}EL {\k39}DINERO {\k35}PASA
+Dialogue: 0,0:01:19.80,0:01:21.23,Sub,,0,0,0,,{\k79}IGUAL: {\k19}EL {\k46}PROBLEMA
+Dialogue: 0,0:01:21.23,0:01:22.09,Sub,,0,0,0,,{\k28}NO {\k14}ES {\k44}DECIDIR
+Dialogue: 0,0:01:22.09,0:01:23.44,Sub,,0,0,0,,{\k46}BIEN, {\k46}SINO {\k42}PODER
+Dialogue: 0,0:01:23.44,0:01:25.77,Sub,,0,0,0,,{\k103}DECIDIR. {\k67}SALUD, {\k63}DINERO
+Dialogue: 0,0:01:25.77,0:01:27.19,Sub,,0,0,0,,{\k14}Y {\k67}AMOR: {\k60}HISTORIAS
+Dialogue: 0,0:01:27.19,0:01:28.42,Sub,,0,0,0,,{\k50}REALES {\k59}ALREDEDOR {\k14}DE
+Dialogue: 0,0:01:28.42,0:01:29.88,Sub,,0,0,0,,{\k13}UN {\k104}CAFÉ. {\k29}HOY
+Dialogue: 0,0:01:29.88,0:01:31.13,Sub,,0,0,0,,{\k13}TE {\k33}DEJO {\k79}ESTO:
+Dialogue: 0,0:01:31.13,0:01:31.95,Sub,,0,0,0,,{\k22}PARA {\k43}DECIDIR {\k17}UNA
+Dialogue: 0,0:01:31.95,0:01:33.33,Sub,,0,0,0,,{\k59}COMPRA, {\k53}¿PREFIERES {\k25}6
+Dialogue: 0,0:01:33.33,0:01:34.35,Sub,,0,0,0,,{\k42}OPCIONES {\k49}CLARAS {\k12}O
+Dialogue: 0,0:01:34.35,0:01:35.99,Sub,,0,0,0,,{\k63}24 {\k19}PARA {\k83}EXPLORAR?
+Dialogue: 0,0:01:35.99,0:01:37.01,Sub,,0,0,0,,{\k36}¿A {\k9}O {\k57}B?
+Dialogue: 0,0:01:37.01,0:01:39.23,Sub,,0,0,0,,{\k19}TE {\k87}LEO. {\k116}SUSCRÍBETE:
+Dialogue: 0,0:01:39.23,0:01:40.52,Sub,,0,0,0,,{\k59}MAÑANA {\k36}HAY {\k34}OTRA
+Dialogue: 0,0:01:40.52,0:01:41.33,Sub,,0,0,0,,{\k81}HISTORIA.

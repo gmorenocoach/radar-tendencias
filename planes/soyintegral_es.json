@@ -457,7 +457,10 @@
    "referencia_video_id": "",
    "tipo_contenido": "conversion",
    "nivel": "empresa",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261204-soyintegral_es-7-dias-con-el-cafe-sin-celular-lo-que-me-conto-una",
+   "resultado": "ok 293s",
+   "producido_en": "2026-12-04T18:37:13"
   },
   {
    "id": "soyintegral_es-20261207-S",

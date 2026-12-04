@@ -541,8 +541,9 @@
    ],
    "id": "dinero-puso24mermeladasenunames",
    "eje": "dinero",
-   "usada": false,
-   "creada": "2026-11-12"
+   "usada": true,
+   "creada": "2026-11-12",
+   "produccion": "20261204-barista_es-puso-24-mermeladas-en-una-mesa-y-vendio-menos"
   },
   {
    "titulo": "Un rey prohibió el café para ahorrar… y puso espías",

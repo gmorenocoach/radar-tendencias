@@ -1,0 +1,34 @@
+{
+ "fuente": {
+  "tema": "Puso 24 mermeladas en una mesa… y vendió menos",
+  "historia_id": "dinero-puso24mermeladasenunames",
+  "fuente_historia": "Iyengar y Lepper, «When Choice is Demotivating», Journal of Personality and Social Psychology, 2000; Wikipedia: «Overchoice»"
+ },
+ "historia": {
+  "titulo": "Puso 24 mermeladas en una mesa… y vendió menos",
+  "hecho": "En 2000, las psicólogas y científicas del comportamiento Sheena Iyengar y Mark Lepper montaron una mesa de degustación de mermeladas en Draeger's, un supermercado de Menlo Park, California. Por momentos la mesa mostraba 24 sabores y por momentos solo 6. La mesa de 24 atrajo más curiosos: cerca del 60 % de los que pasaban se detuvo, frente a cerca del 40 % en la de 6. Pero a la hora de comprar, solo alrededor del 3 % de quienes probaron en la mesa grande se llevó un frasco. En la mesa pequeña compró cerca del 30 %. Estudios posteriores han dado resultados mixtos, así que es una pista, no una ley.",
+  "giro": "La mesa con más opciones atrajo más gente, pero vendió muchísimo menos.",
+  "fuente": "Iyengar y Lepper, «When Choice is Demotivating», Journal of Personality and Social Psychology, 2000; Wikipedia: «Overchoice»",
+  "certeza": "alta",
+  "conexion_eje": "Cuando tienes demasiadas opciones para gastar o invertir, a veces el problema no es decidir bien, sino poder decidir.",
+  "gancho": "Dos mesas de mermelada en un supermercado, y una venta que no cuadraba.",
+  "pregunta_binaria": "Para decidir una compra, ¿prefieres tener 6 opciones claras o 24 para explorar?",
+  "broll": [
+   "supermarket jam jars",
+   "grocery store shelves",
+   "shopper choosing product"
+  ],
+  "id": "dinero-puso24mermeladasenunames",
+  "eje": "dinero",
+  "usada": false,
+  "creada": "2026-11-12"
+ },
+ "adn": {
+  "tema_central": "En 2000, las psicólogas y científicas del comportamiento Sheena Iyengar y Mark Lepper montaron una mesa de degustación de mermeladas en Draeger's, un supermercado de Menlo Park, California. Por momentos la mesa mostraba 24 sabores y por momentos solo 6. La mesa de 24 atrajo más curiosos: cerca del 60 % de los que pasaban se detuvo, frente a cerca del 40 % en la de 6. Pero a la hora de comprar, solo alrededor del 3 % de quienes probaron en la mesa grande se llevó un frasco. En la mesa pequeña compró cerca del 30 %. Estudios posteriores han dado resultados mixtos, así que es una pista, no una ley.",
+  "tipo_de_gancho": "historia",
+  "gancho_primeros_segundos": "Dos mesas de mermelada en un supermercado, y una venta que no cuadraba.",
+  "emocion_dominante": "sorpresa",
+  "formula_del_titulo": "[figura] + [acción extrema] + a + [persona] + [acción cotidiana]… + giro",
+  "por_que_funciona": "historia real con giro y pregunta binaria"
+ }
+}

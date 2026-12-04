@@ -736,7 +736,10 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261204-barista_es-puso-24-mermeladas-en-una-mesa-y-vendio-menos",
+   "resultado": "ok 319s",
+   "producido_en": "2026-12-04T18:32:20"
   },
   {
    "id": "barista_es-20261207-S",

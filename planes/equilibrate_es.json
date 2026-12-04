@@ -730,7 +730,10 @@
    "referencia_video_id": "",
    "tipo_contenido": "conversion",
    "nivel": "clase",
-   "estado": "planificado"
+   "estado": "producido",
+   "produccion_id": "20261204-equilibrate_es-sin-recetas-3-pasos-para-sentir-mejor-tu-amor",
+   "resultado": "ok 241s",
+   "producido_en": "2026-12-04T18:27:01"
   },
   {
    "id": "equilibrate_es-20261206-V",

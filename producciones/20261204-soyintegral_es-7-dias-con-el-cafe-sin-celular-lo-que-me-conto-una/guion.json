@@ -1,0 +1,115 @@
+{
+ "titulo": "7 días con el café sin celular: lo que me contó una líder",
+ "titulos_alternativos": [
+  "Ya no me da miedo el lunes: el café sin celular",
+  "Un café sin celular y el lunes cambió para ella"
+ ],
+ "descripcion": "Una líder de equipo probó el reto de 7 días: su café de la mañana sin celular y 5 minutos con un cuaderno. Esto fue lo que me contó. Hábitos pequeños, bienestar laboral y la reunión del lunes. Tu reto de hoy te espera: tómate tu café sin pantalla y escribe una línea.",
+ "hashtags": [
+  "#CaféSinCelular",
+  "#BienestarLaboral",
+  "#Hábitos",
+  "#Liderazgo",
+  "#ReunionDeLunes",
+  "#CaféConPropósito",
+  "#SoyIntegral",
+  "#RetoDeHoy"
+ ],
+ "miniatura": {
+  "texto": "Ya no me da miedo",
+  "emocion": "sorpresa",
+  "objeto": "taza de café con cuaderno y celular boca abajo",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Una líder de mi equipo me escribió: «Germán, llevo una semana tomando mi café sin celular y mi reunión de lunes ya no me da miedo».",
+   "emocion": "sorpresa",
+   "objeto": "celular con el mensaje en pantalla",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon coach holding a phone showing a message, steaming coffee cup and notebook on the table, surprised friendly face",
+   "broll": "woman reading phone message",
+   "segundos": 8,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: surprised, round eyes and open mouth; jumping with arms up; cartoon coach holding a phone showing a message, steaming coffee cup and notebook on the table, surprised friendly face; the celular con el mensaje en pantalla is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 2,
+   "texto": "Ella lidera un equipo, y los lunes le pesaban un montón. Le propuse un reto: siete días, un café por la mañana y cero celular.",
+   "emocion": "alegria",
+   "objeto": "taza de café",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista character waving, coffee cup in hand, calendar with seven days marked, warm morning kitchen",
+   "broll": "morning coffee kitchen",
+   "segundos": 8,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: happy, big toothy grin; standing and waving; cartoon barista character waving, coffee cup in hand, calendar with seven days marked, warm morning kitchen; the taza de café is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 3,
+   "texto": "El reto era pequeño: cinco minutos al día con tu taza y un cuaderno. Sin pantallas, sin prisa.",
+   "emocion": "alegria",
+   "objeto": "cuaderno abierto con lápiz",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character sitting on a stool with several coffee cups, open notebook and pencil, calm morning light",
+   "broll": "writing notebook coffee",
+   "segundos": 8,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: happy, big toothy grin; sitting on a wooden stool; cartoon character sitting on a stool with several coffee cups, open notebook and pencil, calm morning light; the cuaderno abierto con lápiz is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 4,
+   "texto": "Cada mañana ella se sentaba, tomaba su café y escribía lo que sentía. Nada más. Mira cómo se ve ese momento.",
+   "emocion": "tristeza",
+   "objeto": "celular boca abajo junto a la taza",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching at a small table, phone face down beside a coffee cup, notebook in front, peaceful mood",
+   "broll": "phone face down table",
+   "segundos": 8,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: sad, drooping eyes; bent over looking down; cartoon character crouching at a small table, phone face down beside a coffee cup, notebook in front, peaceful mood; the celular boca abajo junto a la taza is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 5,
+   "texto": "Y esto me contó, con sus palabras: «Antes sentía el lunes encima desde el domingo. Ahora llego con la cabeza más tranquila».",
+   "emocion": "alegria",
+   "objeto": "bocadillo de texto con la cita",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign with a speech bubble quote, soft smile, coffee steam rising, cozy background",
+   "broll": "calm woman office morning",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: happy, big toothy grin; holding up a blank sign board; cartoon character holding a sign with a speech bubble quote, soft smile, coffee steam rising, cozy background; the bocadillo de texto con la cita is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 6,
+   "texto": "Mira lo pequeño del gesto, y lo grande que movió. No sé si a ti te pasará igual, es su experiencia. Pero vale la pena probarlo.",
+   "emocion": "alegria",
+   "objeto": "escalera de tres escalones junto a una taza",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a short staircase with a coffee cup at the top, hopeful expression, warm colors",
+   "broll": "person climbing stairs sunrise",
+   "segundos": 9,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: happy, big toothy grin; climbing a tall ladder; cartoon character climbing a short staircase with a coffee cup at the top, hopeful expression, warm colors; the escalera de tres escalones junto a una taza is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: toma tu próximo café sin celular, cinco minutos, y escribe una sola línea de cómo te sientes. Si quieres que tu equipo pruebe algo así, escríbeme. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "taza de café con cuaderno",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character with open arms, coffee cup and notebook beside, big friendly smile, subscribe-style warm background",
+   "broll": "coffee cup notebook table",
+   "segundos": 10,
+   "prompt_final": "This is Germancho. Keep this SAME character identical (same head, hair, face, proportions, line style, hoodie and sneakers) and only change his pose, expression and the object: the head is a flat INVERTED TRIANGLE (wide at the top, pointed chin) with spiky scribbled hair on the top edge, two friendly open oval eyes drawn as outlines with a small dot pupil (NOT solid black eyes), a gentle smile, no nose, no ears; very long thin neck, stick-thin body, extremely long wire legs, twig hands with long fingers; loose multi-stroke pen lines. Do NOT redesign the face or head shape, do NOT make it a skull, alien or realistic head. Change ONLY his clothes and the scene: he wears a forest green hoodie (hood down) and forest green high-top sneakers with white soles; expression: happy, big toothy grin; arms wide open; cartoon character with open arms, coffee cup and notebook beside, big friendly smile, subscribe-style warm background; the taza de café con cuaderno is drawn in forest green. Everything else is black ink on a plain flat off-white paper background. No dark background, no shading gradients, no signature, no watermark, no text, no extra colors. Vertical 9:16 composition, character large and centered, children's-book sketch illustration. Absolutely no written words, letters, labels or captions anywhere in the image."
+  }
+ ],
+ "reto_de_hoy": "Toma tu próximo café sin celular durante cinco minutos y escribe en un cuaderno una sola línea sobre cómo te sientes.",
+ "ganchos_alternativos": [
+  "¿Y si tu miedo a la reunión del lunes no se resolviera con una estrategia, sino con una taza de café sin celular? Una líder de mi equipo lo probó.",
+  "Un café. Cinco minutos. Cero celular. Eso fue todo lo que hizo una líder de mi equipo durante siete días, y su lunes dejó de darle miedo.",
+  "Hace una semana, una líder de mi equipo me contó que le temía a su reunión de lunes. Le propuse algo tan simple que pensé que no serviría: tomar su café sin celular."
+ ],
+ "palabras": 172,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "conversion",
+ "nivel": "empresa",
+ "visual": "ilustracion"
+}

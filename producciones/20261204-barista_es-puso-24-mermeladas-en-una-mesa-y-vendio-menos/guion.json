@@ -1,0 +1,127 @@
+{
+ "titulo": "Puso 24 mermeladas en una mesa… y vendió menos",
+ "titulos_alternativos": [
+  "Dos mesas de mermelada y una venta que no cuadraba",
+  "Armó una mesa con 24 sabores a la gente… y casi nadie compró"
+ ],
+ "descripcion": "En 2000, dos psicólogas montaron una mesa de mermeladas en un supermercado de California. Con 24 sabores llegó más gente, pero con 6 se vendió muchísimo más. Una pista curiosa sobre lo que pasa cuando tienes demasiadas opciones para decidir. Fuente: Iyengar y Lepper, «When Choice is Demotivating», Journal of Personality and Social Psychology, 2000. Para decidir una compra, ¿prefieres 6 opciones claras o 24 para explorar?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#dinero",
+  "#psicologia",
+  "#decisiones",
+  "#finanzaspersonales"
+ ],
+ "miniatura": {
+  "texto": "24 OPCIONES, 3 VENTAS",
+  "emocion": "sorpresa",
+  "objeto": "frascos de mermelada",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Dos mesas de mermelada en un supermercado, y una venta que no cuadraba.",
+   "emocion": "curiosidad",
+   "objeto": "frasco de mermelada",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista holding a jam jar with a puzzled look, supermarket background, warm colors",
+   "broll": "supermarket jam jars",
+   "segundos": 3,
+   "broll_fuente": "673ad907ef2d804a.mp4"
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que en el año 2000, en un supermercado llamado Draeger's, en Menlo Park, California, dos psicólogas montaron una mesa de degustación. Se llamaban Sheena Iyengar y Mark Lepper. Bueno, una psicóloga y un psicólogo, para ser justos con la historia.",
+   "emocion": "calma",
+   "objeto": "mesa de degustación",
+   "pose": "saludando",
+   "prompt_visual": "cartoon tasting table with jam jars in a California grocery store, sunny and friendly mood",
+   "broll": "grocery store shelves",
+   "segundos": 10,
+   "broll_fuente": "976923ff565007c7.mp4"
+  },
+  {
+   "n": 3,
+   "texto": "La idea era simple. Por momentos, la mesa mostraba 24 sabores de mermelada. Por momentos, solo 6. Y ahí se quedaron, mirando qué hacía la gente.",
+   "emocion": "expectativa",
+   "objeto": "frascos de mermelada",
+   "pose": "senalando",
+   "prompt_visual": "cartoon split table: one with many jam jars, one with only six, character pointing at both",
+   "broll": "jam jars on table",
+   "segundos": 13,
+   "broll_fuente": "048950c57990f7e6.mp4"
+  },
+  {
+   "n": 4,
+   "texto": "La mesa grande fue la estrella. Cerca del 60 % de los que pasaban se detuvo a probar. En la pequeña, cerca del 40 %. Más sabores, más curiosos. Hasta ahí, todo bien.",
+   "emocion": "entusiasmo",
+   "objeto": "multitud frente a la mesa",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon crowd gathering around a big jam table, character with open arms, cheerful mood",
+   "broll": "shopper choosing product",
+   "segundos": 11,
+   "broll_fuente": "74eee0fbf5dc179e.mp4"
+  },
+  {
+   "n": 5,
+   "texto": "Pero llegó la hora de pagar. Y ahí la cosa se complicó. Frente a tantas opciones, la gente probaba, comparaba, dudaba, y se iba con las manos vacías.",
+   "emocion": "tensión",
+   "objeto": "manos vacías",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon shopper hesitating between many jars, thought bubbles with question marks, empty basket",
+   "broll": "person hesitating shopping",
+   "segundos": 10,
+   "broll_fuente": "28bec419db1bf7a7.mp4"
+  },
+  {
+   "n": 6,
+   "texto": "De los que probaron en la mesa de 24, solo cerca del 3 % se llevó un frasco. En la mesa de 6, compró cerca del 30 %. La mesa que atraía menos gente vendió diez veces más.",
+   "emocion": "sorpresa",
+   "objeto": "frasco en la mano",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign with 3% and 30%, jam jars behind, surprised expression",
+   "broll": "supermarket checkout",
+   "segundos": 9,
+   "broll_fuente": "64ed00ad31163352.mp4"
+  },
+  {
+   "n": 7,
+   "texto": "Ojo: estudios posteriores dieron resultados mixtos, así que esto es una pista, no una ley. Pero a veces, con el dinero pasa igual: el problema no es decidir bien, sino poder decidir.",
+   "emocion": "reflexión",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting on a stool with coffee cups, thoughtful expression, cozy cafe",
+   "broll": "coffee cup notebook",
+   "segundos": 8,
+   "broll_fuente": "8de8b71399243f1f.mp4"
+  },
+  {
+   "n": 8,
+   "texto": "Salud, dinero y amor: historias reales alrededor de un café. Hoy te dejo esto: para decidir una compra, ¿prefieres 6 opciones claras o 24 para explorar? ¿A o B? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza de café",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista waving with a coffee cup, text A or B, warm cafe background",
+   "broll": "coffee cup steam",
+   "segundos": 8,
+   "broll_fuente": "8de8b71399243f1f.mp4"
+  }
+ ],
+ "pregunta_final": "Para decidir una compra, ¿prefieres 6 opciones claras (A) o 24 para explorar (B)?",
+ "reto_de_hoy": "Para decidir una compra, ¿prefieres 6 opciones claras (A) o 24 para explorar (B)?",
+ "ganchos_alternativos": [
+  "Puso 24 sabores de mermelada en una mesa, y casi nadie se llevó ninguno.",
+  "La mesa con más opciones atrajo más gente, y aun así vendió muchísimo menos.",
+  "Dos psicólogas, dos mesas de mermelada, y una pregunta que hoy te toca a ti."
+ ],
+ "palabras": 247,
+ "canal": "barista",
+ "color": "#6F4E37",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "dinero-puso24mermeladasenunames",
+ "visual": "broll"
+}
