@@ -1,32 +1,32 @@
 {
  "perfil": "mitribu_es",
- "n": 7,
+ "n": 13,
  "promedio": {
-  "brillo": 57,
-  "pct_oscuro": 66,
+  "brillo": 55,
+  "pct_oscuro": 67,
   "pct_amarillo": 0,
-  "pct_piel": 5,
-  "pct_saturado": 1
+  "pct_piel": 6,
+  "pct_saturado": 2
  },
  "promedio_top10": {
-  "brillo": 57,
-  "pct_oscuro": 66,
+  "brillo": 52,
+  "pct_oscuro": 69,
   "pct_amarillo": 0,
-  "pct_piel": 5,
-  "pct_saturado": 1
+  "pct_piel": 6,
+  "pct_saturado": 0
  },
  "lectura": {
-  "pct_miniaturas_oscuras": 100,
-  "pct_con_rostro_probable": 29,
-  "pct_con_amarillo": 14
+  "pct_miniaturas_oscuras": 92,
+  "pct_con_rostro_probable": 38,
+  "pct_con_amarillo": 8
  },
  "recomendacion": "Mixto: probar clara y oscura con 'Prueba y compara'",
  "ejemplos": [
   {
    "video_id": "LZdStuNPJHY",
    "titulo": "Formas de ahorrar en Amazon #amazoncoupon",
-   "vistas": 2218371,
-   "ratio": 583.8,
+   "vistas": 2228902,
+   "ratio": 586.6,
    "miniatura": "https://i.ytimg.com/vi/LZdStuNPJHY/maxresdefault.jpg",
    "brillo": 71,
    "pct_oscuro": 58,
@@ -35,16 +35,76 @@
    "pct_saturado": 0
   },
   {
+   "video_id": "f2Simv4O9Ng",
+   "titulo": "¿Puedes invertir el giro solo con tu mente? #shorts",
+   "vistas": 291164,
+   "ratio": 17.6,
+   "miniatura": "https://i.ytimg.com/vi/f2Simv4O9Ng/maxresdefault.jpg",
+   "brillo": 6,
+   "pct_oscuro": 99,
+   "pct_amarillo": 0,
+   "pct_piel": 1,
+   "pct_saturado": 0
+  },
+  {
+   "video_id": "eVR_o-ZYnGg",
+   "titulo": "¿Puedes invertir la rotación con tu mente? 🤔 #ilusionoptica  #shorts",
+   "vistas": 244066,
+   "ratio": 14.8,
+   "miniatura": "https://i.ytimg.com/vi/eVR_o-ZYnGg/maxresdefault.jpg",
+   "brillo": 5,
+   "pct_oscuro": 99,
+   "pct_amarillo": 0,
+   "pct_piel": 0,
+   "pct_saturado": 0
+  },
+  {
    "video_id": "JeAWVUNQpaA",
    "titulo": "Este mini cajero alcancía te dará ganas de ahorrar #ahorrointeligente #ahorros",
-   "vistas": 206052,
-   "ratio": 74.9,
+   "vistas": 206850,
+   "ratio": 75.2,
    "miniatura": "https://i.ytimg.com/vi/JeAWVUNQpaA/maxresdefault.jpg",
    "brillo": 66,
    "pct_oscuro": 61,
    "pct_amarillo": 0,
    "pct_piel": 8,
    "pct_saturado": 0
+  },
+  {
+   "video_id": "Br46oeyZQ00",
+   "titulo": "Ritual para atraer riqueza",
+   "vistas": 152043,
+   "ratio": 74.2,
+   "miniatura": "https://i.ytimg.com/vi/Br46oeyZQ00/maxresdefault.jpg",
+   "brillo": 62,
+   "pct_oscuro": 62,
+   "pct_amarillo": 0,
+   "pct_piel": 17,
+   "pct_saturado": 0
+  },
+  {
+   "video_id": "2qVqK_nIJlc",
+   "titulo": "El vaso que trae la abundancia.",
+   "vistas": 140542,
+   "ratio": 68.6,
+   "miniatura": "https://i.ytimg.com/vi/2qVqK_nIJlc/maxresdefault.jpg",
+   "brillo": 64,
+   "pct_oscuro": 63,
+   "pct_amarillo": 0,
+   "pct_piel": 8,
+   "pct_saturado": 0
+  },
+  {
+   "video_id": "5NMCMYjXENg",
+   "titulo": "\"Dios, bendice las manos que me dan este dinero y las manos que lo reciben. Que se multiplique seten",
+   "vistas": 127947,
+   "ratio": 62.1,
+   "miniatura": "https://i.ytimg.com/vi/5NMCMYjXENg/maxresdefault.jpg",
+   "brillo": 44,
+   "pct_oscuro": 83,
+   "pct_amarillo": 0,
+   "pct_piel": 1,
+   "pct_saturado": 1
   },
   {
    "video_id": "4XTbU3tam3M",
@@ -80,30 +140,6 @@
    "pct_oscuro": 62,
    "pct_amarillo": 0,
    "pct_piel": 7,
-   "pct_saturado": 0
-  },
-  {
-   "video_id": "0ZyaspZrrug",
-   "titulo": "Aprendimos a guardar, pero ¿aprendimos realmente a manejar nuestras finanzas?",
-   "vistas": 73546,
-   "ratio": 50.0,
-   "miniatura": "https://i.ytimg.com/vi/0ZyaspZrrug/maxresdefault.jpg",
-   "brillo": 29,
-   "pct_oscuro": 84,
-   "pct_amarillo": 0,
-   "pct_piel": 3,
-   "pct_saturado": 0
-  },
-  {
-   "video_id": "gi_MOd39CQQ",
-   "titulo": "Nuestra forma de entender el dinero también cambia con el tiempo",
-   "vistas": 54439,
-   "ratio": 37.0,
-   "miniatura": "https://i.ytimg.com/vi/gi_MOd39CQQ/maxresdefault.jpg",
-   "brillo": 27,
-   "pct_oscuro": 89,
-   "pct_amarillo": 0,
-   "pct_piel": 1,
    "pct_saturado": 0
   }
  ]
