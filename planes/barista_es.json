@@ -755,7 +755,10 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "error",
+   "produccion_id": "",
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chj3rUfyQJ3McodLwTWA8\"}",
+   "producido_en": "2026-12-05T18:26:42"
   },
   {
    "id": "barista_es-20261207-C",
