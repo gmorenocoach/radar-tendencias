@@ -1,110 +1,86 @@
 {
  "perfil": "equilibrate_en",
- "n": 7,
+ "n": 5,
  "promedio": {
-  "brillo": 135,
-  "pct_oscuro": 22,
-  "pct_amarillo": 4,
-  "pct_piel": 18,
-  "pct_saturado": 14
+  "brillo": 73,
+  "pct_oscuro": 58,
+  "pct_amarillo": 3,
+  "pct_piel": 15,
+  "pct_saturado": 13
  },
  "promedio_top10": {
-  "brillo": 135,
-  "pct_oscuro": 22,
-  "pct_amarillo": 4,
-  "pct_piel": 18,
-  "pct_saturado": 14
+  "brillo": 73,
+  "pct_oscuro": 58,
+  "pct_amarillo": 3,
+  "pct_piel": 15,
+  "pct_saturado": 13
  },
  "lectura": {
-  "pct_miniaturas_oscuras": 29,
-  "pct_con_rostro_probable": 71,
-  "pct_con_amarillo": 71
+  "pct_miniaturas_oscuras": 80,
+  "pct_con_rostro_probable": 80,
+  "pct_con_amarillo": 40
  },
- "recomendacion": "Predomina fondo claro: la variante CLARA compite bien",
+ "recomendacion": "Predomina fondo oscuro + rostro: usar variante OSCURA con rostro grande",
  "ejemplos": [
   {
-   "video_id": "fALWgsuAIf0",
-   "titulo": "Psychology of Verbal Intelligence: How To Articulate Your Thoughts Intelligently",
-   "vistas": 1036391,
-   "ratio": 54.5,
-   "miniatura": "https://i.ytimg.com/vi/fALWgsuAIf0/maxresdefault.jpg",
-   "brillo": 212,
-   "pct_oscuro": 3,
+   "video_id": "-yYVfGf94eg",
+   "titulo": "Why Spiritually Awake People Stay Alone || Alain de Botton",
+   "vistas": 100802,
+   "ratio": 14.6,
+   "miniatura": "https://i.ytimg.com/vi/-yYVfGf94eg/maxresdefault.jpg",
+   "brillo": 40,
+   "pct_oscuro": 82,
    "pct_amarillo": 0,
-   "pct_piel": 7,
-   "pct_saturado": 3
+   "pct_piel": 8,
+   "pct_saturado": 4
   },
   {
-   "video_id": "LAbyLethtU4",
-   "titulo": "How to Enjoy Life Without Needing Anyone (Train Your Brain)",
-   "vistas": 686385,
-   "ratio": 54.0,
-   "miniatura": "https://i.ytimg.com/vi/LAbyLethtU4/maxresdefault.jpg",
-   "brillo": 185,
-   "pct_oscuro": 9,
-   "pct_amarillo": 6,
+   "video_id": "jflTKxAnyuo",
+   "titulo": "Love Yourself Enough to Let Them Go | Alain de Botton on Self-Worth, Healing & Letting Go",
+   "vistas": 86804,
+   "ratio": 12.6,
+   "miniatura": "https://i.ytimg.com/vi/jflTKxAnyuo/maxresdefault.jpg",
+   "brillo": 42,
+   "pct_oscuro": 84,
+   "pct_amarillo": 0,
    "pct_piel": 5,
-   "pct_saturado": 6
+   "pct_saturado": 9
   },
   {
-   "video_id": "IiHpt-jN9_Q",
-   "titulo": "Did Blueface Use Jayla For Money? 💸 She Exposes Everything He Did Behind The Scenes!",
-   "vistas": 33538,
-   "ratio": 10.9,
-   "miniatura": "https://i.ytimg.com/vi/IiHpt-jN9_Q/maxresdefault.jpg",
-   "brillo": 116,
-   "pct_oscuro": 21,
-   "pct_amarillo": 5,
-   "pct_piel": 22,
-   "pct_saturado": 24
+   "video_id": "8qDy5KoSIEk",
+   "titulo": "Women, please love yourself and protect your peace",
+   "vistas": 43236,
+   "ratio": 40.8,
+   "miniatura": "https://i.ytimg.com/vi/8qDy5KoSIEk/maxresdefault.jpg",
+   "brillo": 110,
+   "pct_oscuro": 28,
+   "pct_amarillo": 8,
+   "pct_piel": 20,
+   "pct_saturado": 31
   },
   {
-   "video_id": "7JOoSIH963k",
-   "titulo": "NEVAEH CONFIRMS SHE CLOSED ON HER OWN HOUSE AFTER BLUEFACE BREAKUP?! 😳 “CAT’S OUT THE BAG!”",
-   "vistas": 21934,
-   "ratio": 7.1,
-   "miniatura": "https://i.ytimg.com/vi/7JOoSIH963k/maxresdefault.jpg",
-   "brillo": 92,
-   "pct_oscuro": 43,
-   "pct_amarillo": 7,
-   "pct_piel": 33,
-   "pct_saturado": 13
+   "video_id": "_2-VN30kouA",
+   "titulo": "LOVE YOURSELF FIRST AND YOU’LL NEVER BE BROKEN AGAIN | Dr. Myles Munroe",
+   "vistas": 14029,
+   "ratio": 6.6,
+   "miniatura": "https://i.ytimg.com/vi/_2-VN30kouA/maxresdefault.jpg",
+   "brillo": 108,
+   "pct_oscuro": 36,
+   "pct_amarillo": 8,
+   "pct_piel": 23,
+   "pct_saturado": 16
   },
   {
-   "video_id": "dgr8ojRLpY4",
-   "titulo": "Do I Love My Tesla… Or Just Full Self Driving?",
-   "vistas": 21246,
-   "ratio": 6.9,
-   "miniatura": "https://i.ytimg.com/vi/dgr8ojRLpY4/maxresdefault.jpg",
-   "brillo": 115,
-   "pct_oscuro": 23,
+   "video_id": "irnXwZ5Yk0c",
+   "titulo": "Celtic Music That Will Break Your Heart and Heal Your Soul | Irish & Scottish Melodies",
+   "vistas": 10574,
+   "ratio": 5.0,
+   "miniatura": "https://i.ytimg.com/vi/irnXwZ5Yk0c/maxresdefault.jpg",
+   "brillo": 66,
+   "pct_oscuro": 58,
    "pct_amarillo": 0,
    "pct_piel": 19,
-   "pct_saturado": 3
-  },
-  {
-   "video_id": "koSOgPW2N1w",
-   "titulo": "RELA PRAISES CHRISEAN ROCK AT BABY SHOWER?! 😳 THEN ADDRESSES BLUEFACE RUMORS",
-   "vistas": 19823,
-   "ratio": 6.5,
-   "miniatura": "https://i.ytimg.com/vi/koSOgPW2N1w/maxresdefault.jpg",
-   "brillo": 132,
-   "pct_oscuro": 12,
-   "pct_amarillo": 6,
-   "pct_piel": 21,
-   "pct_saturado": 28
-  },
-  {
-   "video_id": "etJjk62inQM",
-   "titulo": "JAIDYN ALEXIS GOES OFF: BLUEFACE IS FAILING AS A FATHER?! 😱 (THE TRUTH ABOUT THEIR KIDS)",
-   "vistas": 15860,
-   "ratio": 5.2,
-   "miniatura": "https://i.ytimg.com/vi/etJjk62inQM/maxresdefault.jpg",
-   "brillo": 90,
-   "pct_oscuro": 41,
-   "pct_amarillo": 7,
-   "pct_piel": 20,
-   "pct_saturado": 21
+   "pct_saturado": 6
   }
  ]
 }
