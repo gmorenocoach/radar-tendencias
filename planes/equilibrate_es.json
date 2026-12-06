@@ -764,8 +764,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chj3rTiRMNaGheq3HqeMw\"}",
-   "producido_en": "2026-12-05T18:26:42"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkvurzRXVJpxsQ9zUpFi\"}",
+   "producido_en": "2026-12-06T18:16:52"
   },
   {
    "id": "equilibrate_es-20261207-C",
@@ -791,7 +791,10 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "error",
+   "produccion_id": "",
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChkvuutJGEjkwiBeKUUYx\"}",
+   "producido_en": "2026-12-06T18:16:52"
   },
   {
    "id": "equilibrate_es-20261208-V",
