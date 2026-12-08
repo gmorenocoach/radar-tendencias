@@ -764,8 +764,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChoDkprfM52L4uGyYeguS\"}",
-   "producido_en": "2026-12-07T23:18:56"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChpyhYBcGee4EaxF4CfWA\"}",
+   "producido_en": "2026-12-08T21:35:48"
   },
   {
    "id": "equilibrate_es-20261207-C",
@@ -793,8 +793,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChoDktauagw1dLN6MGtFA\"}",
-   "producido_en": "2026-12-07T23:18:57"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChpyhagRRdqGUrMA5mJqd\"}",
+   "producido_en": "2026-12-08T21:35:48"
   },
   {
    "id": "equilibrate_es-20261208-V",
