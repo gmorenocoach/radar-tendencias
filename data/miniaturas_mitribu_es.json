@@ -1,32 +1,32 @@
 {
  "perfil": "mitribu_es",
- "n": 15,
+ "n": 16,
  "promedio": {
-  "brillo": 64,
-  "pct_oscuro": 64,
+  "brillo": 65,
+  "pct_oscuro": 62,
   "pct_amarillo": 0,
-  "pct_piel": 10,
+  "pct_piel": 9,
   "pct_saturado": 2
  },
  "promedio_top10": {
-  "brillo": 70,
-  "pct_oscuro": 60,
+  "brillo": 71,
+  "pct_oscuro": 59,
   "pct_amarillo": 0,
-  "pct_piel": 12,
+  "pct_piel": 11,
   "pct_saturado": 3
  },
  "lectura": {
-  "pct_miniaturas_oscuras": 93,
-  "pct_con_rostro_probable": 60,
-  "pct_con_amarillo": 7
+  "pct_miniaturas_oscuras": 88,
+  "pct_con_rostro_probable": 56,
+  "pct_con_amarillo": 6
  },
  "recomendacion": "Predomina fondo oscuro + rostro: usar variante OSCURA con rostro grande",
  "ejemplos": [
   {
    "video_id": "LZdStuNPJHY",
    "titulo": "Formas de ahorrar en Amazon #amazoncoupon",
-   "vistas": 2238911,
-   "ratio": 589.2,
+   "vistas": 2251894,
+   "ratio": 592.6,
    "miniatura": "https://i.ytimg.com/vi/LZdStuNPJHY/maxresdefault.jpg",
    "brillo": 71,
    "pct_oscuro": 58,
@@ -37,8 +37,8 @@
   {
    "video_id": "iSueV-iuYrQ",
    "titulo": "este señor vale ORO!! #ahorrardinero #ahorrochallenge #comprasonline #tips #usa",
-   "vistas": 1221968,
-   "ratio": 885.5,
+   "vistas": 1655717,
+   "ratio": 1199.8,
    "miniatura": "https://i.ytimg.com/vi/iSueV-iuYrQ/maxresdefault.jpg",
    "brillo": 58,
    "pct_oscuro": 76,
@@ -71,10 +71,22 @@
    "pct_saturado": 4
   },
   {
+   "video_id": "mfsq8bN7DuU",
+   "titulo": "GANA MUCHO CON LIBROS INFANTILES PARA COLOREAR🤑🎨 #tecnologia #InteligenciaArtificial #AppsIA",
+   "vistas": 398178,
+   "ratio": 28.4,
+   "miniatura": "https://i.ytimg.com/vi/mfsq8bN7DuU/maxresdefault.jpg",
+   "brillo": 89,
+   "pct_oscuro": 27,
+   "pct_amarillo": 0,
+   "pct_piel": 1,
+   "pct_saturado": 0
+  },
+  {
    "video_id": "Br46oeyZQ00",
    "titulo": "Ritual para atraer riqueza",
-   "vistas": 247529,
-   "ratio": 120.7,
+   "vistas": 297511,
+   "ratio": 145.1,
    "miniatura": "https://i.ytimg.com/vi/Br46oeyZQ00/maxresdefault.jpg",
    "brillo": 62,
    "pct_oscuro": 62,
@@ -85,14 +97,26 @@
   {
    "video_id": "JeAWVUNQpaA",
    "titulo": "Este mini cajero alcancía te dará ganas de ahorrar #ahorrointeligente #ahorros",
-   "vistas": 207703,
-   "ratio": 75.5,
+   "vistas": 209016,
+   "ratio": 76.0,
    "miniatura": "https://i.ytimg.com/vi/JeAWVUNQpaA/maxresdefault.jpg",
    "brillo": 66,
    "pct_oscuro": 61,
    "pct_amarillo": 0,
    "pct_piel": 8,
    "pct_saturado": 0
+  },
+  {
+   "video_id": "9G167vCR8zk",
+   "titulo": "República AFAP presentó “2x3 Ahorro”, una gira nacional que combinó educación financiera con humor",
+   "vistas": 175361,
+   "ratio": 119.3,
+   "miniatura": "https://i.ytimg.com/vi/9G167vCR8zk/maxresdefault.jpg",
+   "brillo": 139,
+   "pct_oscuro": 8,
+   "pct_amarillo": 0,
+   "pct_piel": 10,
+   "pct_saturado": 25
   },
   {
    "video_id": "2qVqK_nIJlc",
@@ -117,30 +141,6 @@
    "pct_amarillo": 0,
    "pct_piel": 1,
    "pct_saturado": 1
-  },
-  {
-   "video_id": "9G167vCR8zk",
-   "titulo": "República AFAP presentó “2x3 Ahorro”, una gira nacional que combinó educación financiera con humor",
-   "vistas": 123200,
-   "ratio": 83.8,
-   "miniatura": "https://i.ytimg.com/vi/9G167vCR8zk/maxresdefault.jpg",
-   "brillo": 139,
-   "pct_oscuro": 8,
-   "pct_amarillo": 0,
-   "pct_piel": 10,
-   "pct_saturado": 25
-  },
-  {
-   "video_id": "4XTbU3tam3M",
-   "titulo": "¿Cuánto dinero necesitas para vivir en España en 2026? 💸🏙️",
-   "vistas": 119650,
-   "ratio": 37.6,
-   "miniatura": "https://i.ytimg.com/vi/4XTbU3tam3M/maxresdefault.jpg",
-   "brillo": 80,
-   "pct_oscuro": 38,
-   "pct_amarillo": 2,
-   "pct_piel": 7,
-   "pct_saturado": 3
   }
  ]
 }
