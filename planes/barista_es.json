@@ -757,8 +757,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chs6L9h1PMrCVFWANfP1m\"}",
-   "producido_en": "2026-12-10T00:23:57"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuBh5eM5iPP9RcFdhH1U\"}",
+   "producido_en": "2026-12-11T02:55:26"
   },
   {
    "id": "barista_es-20261207-C",
@@ -786,8 +786,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chs6LCShVWeRjvms91QAf\"}",
-   "producido_en": "2026-12-10T00:23:57"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuBh8S2ZahdsXf76Ey9Q\"}",
+   "producido_en": "2026-12-11T02:55:27"
   },
   {
    "id": "barista_es-20261209-S",
