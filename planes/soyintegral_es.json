@@ -478,8 +478,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuBh6aQ7R93VuyNzjjAa\"}",
-   "producido_en": "2026-12-11T02:55:26"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw5J7UtHvp1M9zfymnqk\"}",
+   "producido_en": "2026-12-12T02:52:45"
   },
   {
    "id": "soyintegral_es-20261207-C",
@@ -507,8 +507,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChuBh9Npqszf3A6QmagUc\"}",
-   "producido_en": "2026-12-11T02:55:27"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chw5JAs31nz5zGYiYQdaN\"}",
+   "producido_en": "2026-12-12T02:52:45"
   },
   {
    "id": "soyintegral_es-20261211-S",
