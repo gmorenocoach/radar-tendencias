@@ -1,12 +1,12 @@
 {
  "perfil": "equilibrate_en",
- "n": 19,
+ "n": 17,
  "promedio": {
-  "brillo": 118,
+  "brillo": 122,
   "pct_oscuro": 22,
-  "pct_amarillo": 9,
-  "pct_piel": 24,
-  "pct_saturado": 28
+  "pct_amarillo": 10,
+  "pct_piel": 23,
+  "pct_saturado": 31
  },
  "promedio_top10": {
   "brillo": 130,
@@ -16,17 +16,17 @@
   "pct_saturado": 34
  },
  "lectura": {
-  "pct_miniaturas_oscuras": 16,
+  "pct_miniaturas_oscuras": 18,
   "pct_con_rostro_probable": 100,
-  "pct_con_amarillo": 79
+  "pct_con_amarillo": 88
  },
  "recomendacion": "Predomina fondo claro: la variante CLARA compite bien",
  "ejemplos": [
   {
    "video_id": "yft-0FySqgQ",
    "titulo": "Every Zodiac Sign’s Only True Match Explained in 15 Minutes (Is It Your Person?)",
-   "vistas": 105129,
-   "ratio": 42.9,
+   "vistas": 105535,
+   "ratio": 43.1,
    "miniatura": "https://i.ytimg.com/vi/yft-0FySqgQ/maxresdefault.jpg",
    "brillo": 160,
    "pct_oscuro": 13,
@@ -61,8 +61,8 @@
   {
    "video_id": "KPJWr05Gjqk",
    "titulo": "How to Forgive What You Can't Forget (What the Bible Says)",
-   "vistas": 62355,
-   "ratio": 5.1,
+   "vistas": 63114,
+   "ratio": 5.2,
    "miniatura": "https://i.ytimg.com/vi/KPJWr05Gjqk/maxresdefault.jpg",
    "brillo": 95,
    "pct_oscuro": 31,

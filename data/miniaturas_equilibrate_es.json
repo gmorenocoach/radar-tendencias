@@ -2,22 +2,22 @@
  "perfil": "equilibrate_es",
  "n": 30,
  "promedio": {
-  "brillo": 110,
-  "pct_oscuro": 41,
+  "brillo": 112,
+  "pct_oscuro": 39,
   "pct_amarillo": 4,
-  "pct_piel": 17,
+  "pct_piel": 18,
   "pct_saturado": 11
  },
  "promedio_top10": {
-  "brillo": 141,
-  "pct_oscuro": 26,
-  "pct_amarillo": 3,
-  "pct_piel": 17,
-  "pct_saturado": 11
+  "brillo": 132,
+  "pct_oscuro": 29,
+  "pct_amarillo": 2,
+  "pct_piel": 19,
+  "pct_saturado": 10
  },
  "lectura": {
   "pct_miniaturas_oscuras": 47,
-  "pct_con_rostro_probable": 67,
+  "pct_con_rostro_probable": 70,
   "pct_con_amarillo": 43
  },
  "recomendacion": "Mixto: probar clara y oscura con 'Prueba y compara'",
@@ -37,8 +37,8 @@
   {
    "video_id": "LGOkeqD3dJw",
    "titulo": "Esta Familia De Íbices Ya No Tiene A Dónde Ir",
-   "vistas": 4434329,
-   "ratio": 72.7,
+   "vistas": 4493040,
+   "ratio": 73.7,
    "miniatura": "https://i.ytimg.com/vi/LGOkeqD3dJw/maxresdefault.jpg",
    "brillo": 179,
    "pct_oscuro": 1,
@@ -49,8 +49,8 @@
   {
    "video_id": "aO_2mPLVSM8",
    "titulo": "LA PSICOLOGÍA DE LOS HOMBRES QUE VIVEN SOLOS SIN NOVIA NI ESPOSA",
-   "vistas": 693243,
-   "ratio": 153.0,
+   "vistas": 704560,
+   "ratio": 155.5,
    "miniatura": "https://i.ytimg.com/vi/aO_2mPLVSM8/maxresdefault.jpg",
    "brillo": 158,
    "pct_oscuro": 25,
@@ -59,9 +59,21 @@
    "pct_saturado": 5
   },
   {
+   "video_id": "oP6oL-k5Wuc",
+   "titulo": "La tent4c!0n que terminó en una separación de familia 😳😈",
+   "vistas": 678897,
+   "ratio": 53.5,
+   "miniatura": "https://i.ytimg.com/vi/oP6oL-k5Wuc/maxresdefault.jpg",
+   "brillo": 99,
+   "pct_oscuro": 37,
+   "pct_amarillo": 0,
+   "pct_piel": 28,
+   "pct_saturado": 0
+  },
+  {
    "video_id": "L-cjHNREqZk",
    "titulo": "3 Formas en las que Dios Te Presenta a Tu Alma Gemela",
-   "vistas": 551603,
+   "vistas": 551721,
    "ratio": 59.9,
    "miniatura": "https://i.ytimg.com/vi/L-cjHNREqZk/maxresdefault.jpg",
    "brillo": 157,
@@ -129,18 +141,6 @@
    "pct_amarillo": 3,
    "pct_piel": 28,
    "pct_saturado": 8
-  },
-  {
-   "video_id": "EgIsOUMxnI4",
-   "titulo": "7 Respuestas Inteligentes que Harán Callar a Cualquiera 😶🔥 | Inteligencia Emocional ",
-   "vistas": 88040,
-   "ratio": 44.5,
-   "miniatura": "https://i.ytimg.com/vi/EgIsOUMxnI4/maxresdefault.jpg",
-   "brillo": 182,
-   "pct_oscuro": 7,
-   "pct_amarillo": 5,
-   "pct_piel": 10,
-   "pct_saturado": 16
   }
  ]
 }
