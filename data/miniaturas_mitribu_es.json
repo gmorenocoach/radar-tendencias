@@ -1,12 +1,12 @@
 {
  "perfil": "mitribu_es",
- "n": 20,
+ "n": 27,
  "promedio": {
-  "brillo": 64,
-  "pct_oscuro": 63,
+  "brillo": 60,
+  "pct_oscuro": 66,
   "pct_amarillo": 0,
-  "pct_piel": 9,
-  "pct_saturado": 2
+  "pct_piel": 7,
+  "pct_saturado": 3
  },
  "promedio_top10": {
   "brillo": 72,
@@ -16,17 +16,17 @@
   "pct_saturado": 3
  },
  "lectura": {
-  "pct_miniaturas_oscuras": 90,
-  "pct_con_rostro_probable": 45,
-  "pct_con_amarillo": 10
+  "pct_miniaturas_oscuras": 93,
+  "pct_con_rostro_probable": 41,
+  "pct_con_amarillo": 7
  },
  "recomendacion": "Mixto: probar clara y oscura con 'Prueba y compara'",
  "ejemplos": [
   {
    "video_id": "LZdStuNPJHY",
    "titulo": "Formas de ahorrar en Amazon #amazoncoupon",
-   "vistas": 2259676,
-   "ratio": 590.0,
+   "vistas": 2262403,
+   "ratio": 590.7,
    "miniatura": "https://i.ytimg.com/vi/LZdStuNPJHY/maxresdefault.jpg",
    "brillo": 71,
    "pct_oscuro": 58,
@@ -37,8 +37,8 @@
   {
    "video_id": "iSueV-iuYrQ",
    "titulo": "este señor vale ORO!! #ahorrardinero #ahorrochallenge #comprasonline #tips #usa",
-   "vistas": 1869007,
-   "ratio": 1354.4,
+   "vistas": 1956246,
+   "ratio": 1417.6,
    "miniatura": "https://i.ytimg.com/vi/iSueV-iuYrQ/maxresdefault.jpg",
    "brillo": 58,
    "pct_oscuro": 76,
@@ -109,8 +109,8 @@
   {
    "video_id": "9G167vCR8zk",
    "titulo": "República AFAP presentó “2x3 Ahorro”, una gira nacional que combinó educación financiera con humor",
-   "vistas": 225734,
-   "ratio": 153.6,
+   "vistas": 246515,
+   "ratio": 167.7,
    "miniatura": "https://i.ytimg.com/vi/9G167vCR8zk/maxresdefault.jpg",
    "brillo": 139,
    "pct_oscuro": 8,
@@ -121,7 +121,7 @@
   {
    "video_id": "JeAWVUNQpaA",
    "titulo": "Este mini cajero alcancía te dará ganas de ahorrar #ahorrointeligente #ahorros",
-   "vistas": 209370,
+   "vistas": 209501,
    "ratio": 71.7,
    "miniatura": "https://i.ytimg.com/vi/JeAWVUNQpaA/maxresdefault.jpg",
    "brillo": 66,
