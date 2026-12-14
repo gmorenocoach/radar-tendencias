@@ -2,39 +2,35 @@
  "perfil": "barista_es",
  "canal": "El Barista del Ser · Historias",
  "plan": {
-  "modo": "principal",
-  "objetivo": "Canal principal de crecimiento: 1 historia real diaria + 1 en vivo semanal «Café con historias». Meta 1.000 subs en marzo de 2027",
-  "desde": "2026-11-20",
+  "modo": "local",
+  "objetivo": "Parrilla semanal de José (desde 2026-12-09). Se produce en su computador con el motor animado (CuriosidadesAnimadas): la plataforma no fabrica para este canal.",
+  "desde": "2026-12-14",
   "hasta": "2027-03-31",
+  "responsable": "José",
+  "parrilla": {
+   "lunes": "Viral · hámster «Cuando X, NO es por Y» (construcción pieza por pieza)",
+   "martes": "Viral · hámster",
+   "miercoles": "Viral · consola «Lo más X casi nunca gana»",
+   "jueves": "Viral · hámster",
+   "viernes": "Cercanía · pregunta en blanco y negro, «mándaselo a quien…»",
+   "sabado": "Sin publicación",
+   "domingo": "Venta · misma estructura de los virales, CTA «CHARLA» en comentarios"
+  },
   "largos_semana": 0,
-  "shorts_semana": 7,
-  "vivos_semana": 1,
-  "comunidad_semana": 2,
+  "shorts_semana": 6,
+  "vivos_semana": 0,
+  "comunidad_semana": 0,
   "dias_largos": [],
-  "hora_largos": "18:00",
   "dias_shorts": [
    0,
    1,
    2,
    3,
    4,
-   5,
    6
   ],
   "hora_shorts": "12:00",
-  "dias_vivos": [
-   4
-  ],
-  "hora_vivos": "19:00",
-  "duracion_vivo_min": 60,
-  "minutos_largo": 0,
-  "series_activas": 0,
-  "subs_actuales": 91,
-  "horas_actuales": 0,
-  "modo_largo": "broll",
-  "historias_semana": 7,
-  "rostro_semana": 1,
-  "solo_historias": true
+  "subs_actuales": 0
  },
  "desde": "2026-11-20",
  "hasta": "2027-03-31",
@@ -924,7 +920,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261214-C",
@@ -934,7 +930,7 @@
    "titulo": "Personaliza tu Germancho: ¿con qué taza lo quieres hoy? A) Espresso: directo y corto. B) Con leche: suave y cercano. C) Filtrado: lento y reflexivo. D) Frío: para días de mucho calor mental.",
    "subtipo": "encuesta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261215-S",
@@ -950,7 +946,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261216-S",
@@ -966,7 +962,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261217-S",
@@ -982,7 +978,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261217-R",
@@ -1000,7 +996,7 @@
    "tipo_contenido": "conversion",
    "nivel": "clase",
    "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261217-C",
@@ -1010,7 +1006,7 @@
    "titulo": "Personaliza tu Germancho: ¿de qué tema quieres la historia de mañana? A) Salud. B) Dinero. C) Amor. D) Algo que me pasó a mí y te cuento en comentarios.",
    "subtipo": "encuesta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261218-S",
@@ -1026,7 +1022,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261218-V",
@@ -1039,7 +1035,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261219-S",
@@ -1055,7 +1051,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261220-S",
@@ -1071,7 +1067,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261221-S",
@@ -1087,7 +1083,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261221-C",
@@ -1097,7 +1093,7 @@
    "titulo": "Reto de la semana: cada noche, antes de dormir, escribe en tu cuaderno una sola línea con lo que sí hiciste hoy. Siete noches, siete líneas. El domingo cuéntanos cuál fue la que más te sorprendió.",
    "subtipo": "reto",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261222-S",
@@ -1113,7 +1109,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261223-S",
@@ -1129,7 +1125,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261224-S",
@@ -1145,7 +1141,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261224-R",
@@ -1163,7 +1159,7 @@
    "tipo_contenido": "conversion",
    "nivel": "clase",
    "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261224-C",
@@ -1173,7 +1169,7 @@
    "titulo": "Reto de la semana: tómate un café sin pantallas, una sola vez, con calma. Al terminar, comenta en una palabra cómo te sentiste.",
    "subtipo": "reto",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261225-S",
@@ -1189,7 +1185,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261225-V",
@@ -1202,7 +1198,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261226-S",
@@ -1218,7 +1214,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261227-S",
@@ -1234,7 +1230,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261228-S",
@@ -1250,7 +1246,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261228-C",
@@ -1260,7 +1256,7 @@
    "titulo": "Cuéntame en comentarios: ¿cuál fue el café más importante de tu vida y por qué? Leo todos y elijo uno para convertirlo en historia.",
    "subtipo": "pregunta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261229-S",
@@ -1276,7 +1272,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261230-S",
@@ -1292,7 +1288,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261231-S",
@@ -1308,7 +1304,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261231-R",
@@ -1326,7 +1322,7 @@
    "tipo_contenido": "conversion",
    "nivel": "clase",
    "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20261231-C",
@@ -1336,7 +1332,7 @@
    "titulo": "Pregunta de la semana: ¿qué decisión pequeña cambió algo grande en tu salud, tu dinero o tu amor? Te leo en los comentarios.",
    "subtipo": "pregunta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270101-S",
@@ -1352,7 +1348,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270101-V",
@@ -1365,7 +1361,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270102-S",
@@ -1381,7 +1377,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270103-S",
@@ -1397,7 +1393,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270104-S",
@@ -1413,7 +1409,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270104-C",
@@ -1423,7 +1419,7 @@
    "titulo": "Personaliza tu Germancho: ¿con qué taza lo quieres hoy? A) Espresso: directo y corto. B) Con leche: suave y cercano. C) Filtrado: lento y reflexivo. D) Frío: para días de mucho calor mental.",
    "subtipo": "encuesta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270105-S",
@@ -1439,7 +1435,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270106-S",
@@ -1455,7 +1451,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270107-S",
@@ -1471,7 +1467,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270107-R",
@@ -1489,7 +1485,7 @@
    "tipo_contenido": "conversion",
    "nivel": "clase",
    "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270107-C",
@@ -1499,7 +1495,7 @@
    "titulo": "Personaliza tu Germancho: ¿de qué tema quieres la historia de mañana? A) Salud. B) Dinero. C) Amor. D) Algo que me pasó a mí y te cuento en comentarios.",
    "subtipo": "encuesta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270108-S",
@@ -1515,7 +1511,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270108-V",
@@ -1528,7 +1524,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270109-S",
@@ -1544,7 +1540,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270110-S",
@@ -1560,7 +1556,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270111-S",
@@ -1576,7 +1572,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270111-C",
@@ -1586,7 +1582,7 @@
    "titulo": "Reto de la semana: cada noche, antes de dormir, escribe en tu cuaderno una sola línea con lo que sí hiciste hoy. Siete noches, siete líneas. El domingo cuéntanos cuál fue la que más te sorprendió.",
    "subtipo": "reto",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270112-S",
@@ -1602,7 +1598,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270113-S",
@@ -1618,7 +1614,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270114-S",
@@ -1634,7 +1630,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270114-R",
@@ -1652,7 +1648,7 @@
    "tipo_contenido": "conversion",
    "nivel": "clase",
    "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270114-C",
@@ -1662,7 +1658,7 @@
    "titulo": "Reto de la semana: tómate un café sin pantallas, una sola vez, con calma. Al terminar, comenta en una palabra cómo te sentiste.",
    "subtipo": "reto",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270115-S",
@@ -1678,7 +1674,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270115-V",
@@ -1691,7 +1687,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270116-S",
@@ -1707,7 +1703,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270117-S",
@@ -1723,7 +1719,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270118-S",
@@ -1739,7 +1735,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270118-C",
@@ -1749,7 +1745,7 @@
    "titulo": "Cuéntame en comentarios: ¿cuál fue el café más importante de tu vida y por qué? Leo todos y elijo uno para convertirlo en historia.",
    "subtipo": "pregunta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270119-S",
@@ -1765,7 +1761,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270120-S",
@@ -1781,7 +1777,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270121-S",
@@ -1797,7 +1793,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270121-R",
@@ -1815,7 +1811,7 @@
    "tipo_contenido": "conversion",
    "nivel": "clase",
    "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270121-C",
@@ -1825,7 +1821,7 @@
    "titulo": "Pregunta de la semana: ¿qué decisión pequeña cambió algo grande en tu salud, tu dinero o tu amor? Te leo en los comentarios.",
    "subtipo": "pregunta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270122-S",
@@ -1841,7 +1837,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270122-V",
@@ -1854,7 +1850,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270123-S",
@@ -1870,7 +1866,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270124-S",
@@ -1886,7 +1882,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270125-S",
@@ -1902,7 +1898,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270125-C",
@@ -1912,7 +1908,7 @@
    "titulo": "Personaliza tu Germancho: ¿con qué taza lo quieres hoy? A) Espresso: directo y corto. B) Con leche: suave y cercano. C) Filtrado: lento y reflexivo. D) Frío: para días de mucho calor mental.",
    "subtipo": "encuesta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270126-S",
@@ -1928,7 +1924,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270127-S",
@@ -1944,7 +1940,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270128-S",
@@ -1960,7 +1956,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270128-R",
@@ -1978,7 +1974,7 @@
    "tipo_contenido": "conversion",
    "nivel": "clase",
    "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270128-C",
@@ -1988,7 +1984,7 @@
    "titulo": "Personaliza tu Germancho: ¿de qué tema quieres la historia de mañana? A) Salud. B) Dinero. C) Amor. D) Algo que me pasó a mí y te cuento en comentarios.",
    "subtipo": "encuesta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270129-S",
@@ -2004,7 +2000,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270129-V",
@@ -2017,7 +2013,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270130-S",
@@ -2033,7 +2029,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270131-S",
@@ -2049,7 +2045,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270201-S",
@@ -2065,7 +2061,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270201-C",
@@ -2075,7 +2071,7 @@
    "titulo": "Reto de la semana: cada noche, antes de dormir, escribe en tu cuaderno una sola línea con lo que sí hiciste hoy. Siete noches, siete líneas. El domingo cuéntanos cuál fue la que más te sorprendió.",
    "subtipo": "reto",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270202-S",
@@ -2091,7 +2087,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270203-S",
@@ -2107,7 +2103,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270204-S",
@@ -2123,7 +2119,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270204-R",
@@ -2141,7 +2137,7 @@
    "tipo_contenido": "conversion",
    "nivel": "clase",
    "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270204-C",
@@ -2151,7 +2147,7 @@
    "titulo": "Reto de la semana: tómate un café sin pantallas, una sola vez, con calma. Al terminar, comenta en una palabra cómo te sentiste.",
    "subtipo": "reto",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270205-S",
@@ -2167,7 +2163,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270205-V",
@@ -2180,7 +2176,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270206-S",
@@ -2196,7 +2192,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270207-S",
@@ -2212,7 +2208,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270208-S",
@@ -2228,7 +2224,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270208-C",
@@ -2238,7 +2234,7 @@
    "titulo": "Cuéntame en comentarios: ¿cuál fue el café más importante de tu vida y por qué? Leo todos y elijo uno para convertirlo en historia.",
    "subtipo": "pregunta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270209-S",
@@ -2254,7 +2250,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270210-S",
@@ -2270,7 +2266,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270211-S",
@@ -2286,7 +2282,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270211-R",
@@ -2304,7 +2300,7 @@
    "tipo_contenido": "conversion",
    "nivel": "clase",
    "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270211-C",
@@ -2314,7 +2310,7 @@
    "titulo": "Pregunta de la semana: ¿qué decisión pequeña cambió algo grande en tu salud, tu dinero o tu amor? Te leo en los comentarios.",
    "subtipo": "pregunta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270212-S",
@@ -2330,7 +2326,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270212-V",
@@ -2343,7 +2339,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270213-S",
@@ -2359,7 +2355,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270214-S",
@@ -2375,7 +2371,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270215-S",
@@ -2391,7 +2387,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270215-C",
@@ -2401,7 +2397,7 @@
    "titulo": "Personaliza tu Germancho: ¿con qué taza lo quieres hoy? A) Espresso: directo y corto. B) Con leche: suave y cercano. C) Filtrado: lento y reflexivo. D) Frío: para días de mucho calor mental.",
    "subtipo": "encuesta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270216-S",
@@ -2417,7 +2413,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270217-S",
@@ -2433,7 +2429,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270218-S",
@@ -2449,7 +2445,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270218-C",
@@ -2459,7 +2455,7 @@
    "titulo": "Personaliza tu Germancho: ¿de qué tema quieres la historia de mañana? A) Salud. B) Dinero. C) Amor. D) Algo que me pasó a mí y te cuento en comentarios.",
    "subtipo": "encuesta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270219-S",
@@ -2475,7 +2471,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270219-V",
@@ -2488,7 +2484,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270220-S",
@@ -2504,7 +2500,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270221-S",
@@ -2520,7 +2516,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270222-S",
@@ -2536,7 +2532,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270222-C",
@@ -2546,7 +2542,7 @@
    "titulo": "Reto de la semana: cada noche, antes de dormir, escribe en tu cuaderno una sola línea con lo que sí hiciste hoy. Siete noches, siete líneas. El domingo cuéntanos cuál fue la que más te sorprendió.",
    "subtipo": "reto",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270223-S",
@@ -2562,7 +2558,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270224-S",
@@ -2578,7 +2574,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270225-S",
@@ -2594,7 +2590,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270225-C",
@@ -2604,7 +2600,7 @@
    "titulo": "Reto de la semana: tómate un café sin pantallas, una sola vez, con calma. Al terminar, comenta en una palabra cómo te sentiste.",
    "subtipo": "reto",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270226-S",
@@ -2620,7 +2616,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270226-V",
@@ -2633,7 +2629,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270227-S",
@@ -2649,7 +2645,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270228-S",
@@ -2665,7 +2661,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270301-S",
@@ -2681,7 +2677,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270301-C",
@@ -2691,7 +2687,7 @@
    "titulo": "Cuéntame en comentarios: ¿cuál fue el café más importante de tu vida y por qué? Leo todos y elijo uno para convertirlo en historia.",
    "subtipo": "pregunta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270302-S",
@@ -2707,7 +2703,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270303-S",
@@ -2723,7 +2719,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270304-S",
@@ -2739,7 +2735,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270304-C",
@@ -2749,7 +2745,7 @@
    "titulo": "Pregunta de la semana: ¿qué decisión pequeña cambió algo grande en tu salud, tu dinero o tu amor? Te leo en los comentarios.",
    "subtipo": "pregunta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270305-S",
@@ -2765,7 +2761,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270305-V",
@@ -2778,7 +2774,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270306-S",
@@ -2794,7 +2790,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270307-S",
@@ -2810,7 +2806,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270308-S",
@@ -2826,7 +2822,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270308-C",
@@ -2836,7 +2832,7 @@
    "titulo": "Personaliza tu Germancho: ¿con qué taza lo quieres hoy? A) Espresso: directo y corto. B) Con leche: suave y cercano. C) Filtrado: lento y reflexivo. D) Frío: para días de mucho calor mental.",
    "subtipo": "encuesta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270309-S",
@@ -2852,7 +2848,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270310-S",
@@ -2868,7 +2864,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270311-S",
@@ -2884,7 +2880,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270311-C",
@@ -2894,7 +2890,7 @@
    "titulo": "Personaliza tu Germancho: ¿de qué tema quieres la historia de mañana? A) Salud. B) Dinero. C) Amor. D) Algo que me pasó a mí y te cuento en comentarios.",
    "subtipo": "encuesta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270312-S",
@@ -2910,7 +2906,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270312-V",
@@ -2923,7 +2919,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270313-S",
@@ -2939,7 +2935,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270314-S",
@@ -2955,7 +2951,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270315-S",
@@ -2971,7 +2967,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270315-C",
@@ -2981,7 +2977,7 @@
    "titulo": "Reto de la semana: cada noche, antes de dormir, escribe en tu cuaderno una sola línea con lo que sí hiciste hoy. Siete noches, siete líneas. El domingo cuéntanos cuál fue la que más te sorprendió.",
    "subtipo": "reto",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270316-S",
@@ -2997,7 +2993,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270317-S",
@@ -3013,7 +3009,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270318-S",
@@ -3029,7 +3025,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270318-C",
@@ -3039,7 +3035,7 @@
    "titulo": "Reto de la semana: tómate un café sin pantallas, una sola vez, con calma. Al terminar, comenta en una palabra cómo te sentiste.",
    "subtipo": "reto",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270319-S",
@@ -3055,7 +3051,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270319-V",
@@ -3068,7 +3064,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270320-S",
@@ -3084,7 +3080,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270321-S",
@@ -3100,7 +3096,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270322-S",
@@ -3116,7 +3112,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270322-C",
@@ -3126,7 +3122,7 @@
    "titulo": "Cuéntame en comentarios: ¿cuál fue el café más importante de tu vida y por qué? Leo todos y elijo uno para convertirlo en historia.",
    "subtipo": "pregunta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270323-S",
@@ -3142,7 +3138,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270324-S",
@@ -3158,7 +3154,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270325-S",
@@ -3174,7 +3170,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270325-C",
@@ -3184,7 +3180,7 @@
    "titulo": "Pregunta de la semana: ¿qué decisión pequeña cambió algo grande en tu salud, tu dinero o tu amor? Te leo en los comentarios.",
    "subtipo": "pregunta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270326-S",
@@ -3200,7 +3196,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270326-V",
@@ -3213,7 +3209,7 @@
    "minutos": 60,
    "tipo_contenido": "nutricion",
    "nivel": "libro",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270327-S",
@@ -3229,7 +3225,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270328-S",
@@ -3245,7 +3241,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270329-S",
@@ -3261,7 +3257,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270329-C",
@@ -3271,7 +3267,7 @@
    "titulo": "Personaliza tu Germancho: ¿con qué taza lo quieres hoy? A) Espresso: directo y corto. B) Con leche: suave y cercano. C) Filtrado: lento y reflexivo. D) Frío: para días de mucho calor mental.",
    "subtipo": "encuesta",
    "tipo_contenido": "nutricion",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270330-S",
@@ -3287,7 +3283,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   },
   {
    "id": "barista_es-20270331-S",
@@ -3303,7 +3299,7 @@
    "tipo_contenido": "atraccion",
    "nivel": "club",
    "visual": "broll",
-   "estado": "planificado"
+   "estado": "reemplazado"
   }
  ],
  "proyeccion": {

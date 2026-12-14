@@ -79,7 +79,7 @@ def main():
     colas = {}
     for pid in perfiles:
         plan, path = cargar(pid)
-        if not plan or (plan["plan"].get("modo") == "pausa" and not a.pieza):
+        if not plan or (plan["plan"].get("modo") in ("pausa", "local") and not a.pieza):
             continue
         cands = [x for x in plan["piezas"] if x["tipo"] in ("largo", "short") and x.get("estado") in ("planificado", "error")
                  and (x["id"] == a.pieza if a.pieza else dt.date.fromisoformat(x["fecha"]) <= hoy + dt.timedelta(days=a.dias))]

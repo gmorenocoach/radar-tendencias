@@ -98,39 +98,35 @@
    "modo_largo": "economico"
   },
   "barista_es": {
-   "modo": "principal",
-   "objetivo": "Canal principal de crecimiento: 1 historia real diaria + 1 en vivo semanal «Café con historias». Meta 1.000 subs en marzo de 2027",
-   "desde": "2026-11-20",
+   "modo": "local",
+   "objetivo": "Parrilla semanal de José (desde 2026-12-09). Se produce en su computador con el motor animado (CuriosidadesAnimadas): la plataforma no fabrica para este canal.",
+   "desde": "2026-12-14",
    "hasta": "2027-03-31",
+   "responsable": "José",
+   "parrilla": {
+    "lunes": "Viral · hámster «Cuando X, NO es por Y» (construcción pieza por pieza)",
+    "martes": "Viral · hámster",
+    "miercoles": "Viral · consola «Lo más X casi nunca gana»",
+    "jueves": "Viral · hámster",
+    "viernes": "Cercanía · pregunta en blanco y negro, «mándaselo a quien…»",
+    "sabado": "Sin publicación",
+    "domingo": "Venta · misma estructura de los virales, CTA «CHARLA» en comentarios"
+   },
    "largos_semana": 0,
-   "shorts_semana": 7,
-   "vivos_semana": 1,
-   "comunidad_semana": 2,
+   "shorts_semana": 6,
+   "vivos_semana": 0,
+   "comunidad_semana": 0,
    "dias_largos": [],
-   "hora_largos": "18:00",
    "dias_shorts": [
     0,
     1,
     2,
     3,
     4,
-    5,
     6
    ],
    "hora_shorts": "12:00",
-   "dias_vivos": [
-    4
-   ],
-   "hora_vivos": "19:00",
-   "duracion_vivo_min": 60,
-   "minutos_largo": 0,
-   "series_activas": 0,
-   "subs_actuales": 91,
-   "horas_actuales": 0,
-   "modo_largo": "broll",
-   "historias_semana": 7,
-   "rostro_semana": 1,
-   "solo_historias": true
+   "subs_actuales": 0
   }
  }
 }
