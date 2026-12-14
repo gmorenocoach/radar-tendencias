@@ -7,7 +7,8 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "producciones"
 MOCK = os.environ.get("FABRICA_MOCK") == "1"
-PAGES_BASE = os.environ.get("PAGES_BASE", "https://gmorenocoach.github.io/radar-tendencias")
+_repo = os.environ.get("GITHUB_REPOSITORY", "gmorenocoach/radar-tendencias")
+PAGES_BASE = os.environ.get("PAGES_BASE", f"https://{_repo.split('/')[0].lower()}.github.io/{_repo.split('/')[1]}")
 
 CANAL_COLOR = {  # color del buzo/tenis/objeto por canal (guía de Germancho)
     "equilibrate": ("coral", "#E8705F"),

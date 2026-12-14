@@ -130,6 +130,8 @@
 <footer>Fuente: YouTube Data API v3 (consulta no personalizada). "Interacción" = (likes + comentarios) / vistas; CTR y retención no son públicos para canales ajenos. "Viral" = vistas ≥ N× suscriptores del canal y ≥ 3× la mediana reciente del canal. Score = ratio × log10(1 + vistas/día).</footer>
 
 <script>
+const REPO = (location.hostname.endsWith('github.io') ? location.hostname.split('.')[0] + '/' + (location.pathname.split('/')[1] || 'radar-tendencias') : 'gmorenocoach/radar-tendencias');
+
 const $ = s => document.querySelector(s);
 const fmt = n => n >= 1e6 ? (n/1e6).toFixed(1)+' M' : n >= 1e3 ? (n/1e3).toFixed(n>=1e4?0:1)+' k' : String(n);
 const dur = s => s >= 3600 ? `${Math.floor(s/3600)}:${String(Math.floor(s%3600/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}` : `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
@@ -214,9 +216,9 @@ function render(){
   renderCanales();
   document.querySelectorAll('.tag.btn[data-vid]').forEach(b=>b.onclick=async e=>{
     e.preventDefault(); const id=b.dataset.vid; let tok=null; try{tok=localStorage.getItem('radar.ghtoken');}catch(_){}
-    if(!tok){ try{ await navigator.clipboard.writeText(id); }catch(_){ } b.textContent='ID copiado ✓ (configura el token en Plan para lanzar directo)'; window.open('https://github.com/gmorenocoach/radar-tendencias/actions/workflows/fabrica.yml','_blank'); return; }
+    if(!tok){ try{ await navigator.clipboard.writeText(id); }catch(_){ } b.textContent='ID copiado ✓ (configura el token en Plan para lanzar directo)'; window.open('https://github.com/'+REPO+'/actions/workflows/fabrica.yml','_blank'); return; }
     b.textContent='lanzando propuesta…';
-    const r=await fetch('https://api.github.com/repos/gmorenocoach/radar-tendencias/actions/workflows/fabrica.yml/dispatches',{method:'POST',headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main',inputs:{perfil:$('#perfil').value,video_id:id,formato:'shorts',etapa:'propuesta'}})});
+    const r=await fetch('https://api.github.com/repos/'+REPO+'/actions/workflows/fabrica.yml/dispatches',{method:'POST',headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main',inputs:{perfil:$('#perfil').value,video_id:id,formato:'shorts',etapa:'propuesta'}})});
     b.textContent = r.status===204 ? '⏳ propuesta en 1–2 min (ver Producciones)' : '✗ no se pudo ('+r.status+')';
   });
 }
@@ -239,7 +241,7 @@ async function renderProducciones(){
       <pre><b>Guion:</b>\n${(p.guion_texto||[]).map((t,i)=>(i+1)+'. '+esc(t)).join('\n')}\n\n<b>Reto:</b> ${esc(p.reto_de_hoy||'')}${(p.ganchos_alternativos||[]).length?`\n\n<b>Ganchos alternativos (escena 1):</b>\n${p.ganchos_alternativos.map((g,i)=>'  G'+(i+1)+'. '+esc(g)).join('\n')}`:''}</pre>
       <div class="acts"><button class="tag btn" data-continuar="${esc(p.id)}" data-perfil="${esc(p.perfil)}" style="font-size:14px;padding:8px 14px">✓ Aprobar y producir</button><a href="producciones/${p.archivos.guion}" target="_blank">Guion JSON</a></div>
     </div></article>` : `<article class="prod" id="p-${esc(p.id)}">
-    ${p.video_en_repositorio===false?`<a class="thumb" href="https://github.com/gmorenocoach/radar-tendencias/actions/workflows/fabrica.yml" target="_blank" rel="noopener" title="Descargar desde el artefacto de la corrida"><img src="producciones/${p.archivos.miniatura_16x9}" alt="" style="width:200px;border-radius:8px"></a>`:`<video controls preload="metadata" poster="producciones/${p.archivos.miniatura}" src="producciones/${p.archivos.video}" ${p.formato==='largo'?'style="aspect-ratio:16/9;width:320px"':''}></video>`}
+    ${p.video_en_repositorio===false?`<a class="thumb" href="https://github.com/${REPO}/actions/workflows/fabrica.yml" target="_blank" rel="noopener" title="Descargar desde el artefacto de la corrida"><img src="producciones/${p.archivos.miniatura_16x9}" alt="" style="width:200px;border-radius:8px"></a>`:`<video controls preload="metadata" poster="producciones/${p.archivos.miniatura}" src="producciones/${p.archivos.video}" ${p.formato==='largo'?'style="aspect-ratio:16/9;width:320px"':''}></video>`}
     <div>
       <h3>${esc(p.titulo)}</h3>
       <div class="meta"><span>${esc(p.canal)} · ${p.formato==='largo'?'LARGO · '+Math.round(p.duracion_s/60)+' min':'Short · '+p.duracion_s+'s'} · ${p.tamano_mb} MB${p.nota?' · ⚠ '+esc(p.nota):''}${p.tipo_contenido?` · <span class="tag">${esc(p.tipo_contenido)}${p.nivel?' → '+esc(p.nivel):''}</span>`:''}${p.subformato==='historia'?' <span class="tag promo">historia</span>':''}${(p.visual==='broll'||p.modo==='broll')?' <span class="tag">b-roll</span>':''}</span><span>${new Date(p.fecha).toLocaleString('es-CO',{dateStyle:'medium',timeStyle:'short'})} · <b>${esc(p.estado)}</b></span></div>
@@ -263,10 +265,10 @@ async function renderProducciones(){
     let tok=null; try{tok=localStorage.getItem('radar.ghtoken');}catch(e){}
     if(!tok){ alert('Configura el token de GitHub en la pestaña Plan.'); return; }
     b.textContent='lanzando…';
-    const r=await fetch('https://api.github.com/repos/gmorenocoach/radar-tendencias/actions/workflows/fabrica.yml/dispatches',{method:'POST',headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main',inputs:{perfil:b.dataset.perfil,continuar:b.dataset.continuar,formato:'shorts'}})});
+    const r=await fetch('https://api.github.com/repos/'+REPO+'/actions/workflows/fabrica.yml/dispatches',{method:'POST',headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main',inputs:{perfil:b.dataset.perfil,continuar:b.dataset.continuar,formato:'shorts'}})});
     b.textContent = r.status===204 ? '⏳ produciendo (3–4 min)' : '✗ no se pudo ('+r.status+')'; b.disabled = r.status===204;
   });
-  el.querySelectorAll('button[data-pub]').forEach(b=>b.onclick=async()=>{ try{await navigator.clipboard.writeText(b.dataset.pub);}catch(e){} window.open('https://github.com/gmorenocoach/radar-tendencias/actions/workflows/publicado.yml','_blank'); });
+  el.querySelectorAll('button[data-pub]').forEach(b=>b.onclick=async()=>{ try{await navigator.clipboard.writeText(b.dataset.pub);}catch(e){} window.open('https://github.com/'+REPO+'/actions/workflows/publicado.yml','_blank'); });
   el.querySelectorAll('button[data-gancho]').forEach(b=>b.onclick=()=>lanzarFabrica({perfil:b.dataset.perfil,continuar:b.dataset.id,gancho:b.dataset.gancho,formato:'shorts'},b,'⏳ variante en 2 min'));
 }
 
@@ -288,7 +290,7 @@ async function lanzarFabrica(inputs, b, okTxt){
   let tok=null; try{tok=localStorage.getItem('radar.ghtoken');}catch(e){}
   if(!tok){ alert('Configura el token de GitHub en la pestaña Plan.'); return false; }
   b.textContent='lanzando…';
-  const r=await fetch('https://api.github.com/repos/gmorenocoach/radar-tendencias/actions/workflows/fabrica.yml/dispatches',{method:'POST',headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main',inputs})});
+  const r=await fetch('https://api.github.com/repos/'+REPO+'/actions/workflows/fabrica.yml/dispatches',{method:'POST',headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main',inputs})});
   b.textContent = r.status===204 ? okTxt : '✗ no se pudo ('+r.status+')'; b.disabled = r.status===204; return r.status===204;
 }
 
@@ -372,10 +374,10 @@ async function renderPlan(){
     let tok=null; try{tok=localStorage.getItem('radar.ghtoken');}catch(e){}
     if(!tok){ alert('Primero configura el token de GitHub (botón al final de la lista).'); return; }
     b.textContent='lanzando…';
-    const r=await fetch('https://api.github.com/repos/gmorenocoach/radar-tendencias/actions/workflows/cola.yml/dispatches',{method:'POST',headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main',inputs:{pieza:b.dataset.pieza,dias:'365',max:'1'}})});
+    const r=await fetch('https://api.github.com/repos/'+REPO+'/actions/workflows/cola.yml/dispatches',{method:'POST',headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main',inputs:{pieza:b.dataset.pieza,dias:'365',max:'1'}})});
     if(r.status===204){ b.textContent='⏳ en cola (3–25 min)'; b.disabled=true; } else { b.textContent='✗ no se pudo ('+r.status+')'; }
   });
-  el.querySelectorAll('button[data-prod]').forEach(b=>b.onclick=async()=>{const o=JSON.parse(b.dataset.prod); const txt=`perfil: ${o.perfil}\nformato: ${o.formato}\nvideo_id: ${o.video_id}\ntema: ${o.tema}\nminutos: ${o.minutos}`; try{await navigator.clipboard.writeText(txt);}catch(e){} b.textContent='datos copiados ✓'; window.open('https://github.com/gmorenocoach/radar-tendencias/actions/workflows/fabrica.yml','_blank');});
+  el.querySelectorAll('button[data-prod]').forEach(b=>b.onclick=async()=>{const o=JSON.parse(b.dataset.prod); const txt=`perfil: ${o.perfil}\nformato: ${o.formato}\nvideo_id: ${o.video_id}\ntema: ${o.tema}\nminutos: ${o.minutos}`; try{await navigator.clipboard.writeText(txt);}catch(e){} b.textContent='datos copiados ✓'; window.open('https://github.com/'+REPO+'/actions/workflows/fabrica.yml','_blank');});
 }
 
 function esc(s){ return String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
