@@ -1,32 +1,32 @@
 {
  "perfil": "equilibrate_es",
- "n": 22,
+ "n": 28,
  "promedio": {
-  "brillo": 70,
-  "pct_oscuro": 59,
-  "pct_amarillo": 2,
-  "pct_piel": 19,
-  "pct_saturado": 7
+  "brillo": 102,
+  "pct_oscuro": 42,
+  "pct_amarillo": 4,
+  "pct_piel": 24,
+  "pct_saturado": 11
  },
  "promedio_top10": {
-  "brillo": 83,
-  "pct_oscuro": 48,
-  "pct_amarillo": 2,
-  "pct_piel": 31,
-  "pct_saturado": 6
+  "brillo": 142,
+  "pct_oscuro": 16,
+  "pct_amarillo": 8,
+  "pct_piel": 40,
+  "pct_saturado": 20
  },
  "lectura": {
-  "pct_miniaturas_oscuras": 82,
-  "pct_con_rostro_probable": 73,
-  "pct_con_amarillo": 36
+  "pct_miniaturas_oscuras": 46,
+  "pct_con_rostro_probable": 79,
+  "pct_con_amarillo": 39
  },
- "recomendacion": "Predomina fondo oscuro + rostro: usar variante OSCURA con rostro grande",
+ "recomendacion": "Mixto: probar clara y oscura con 'Prueba y compara'",
  "ejemplos": [
   {
    "video_id": "SpBUPfgkmG0",
    "titulo": "Por Qué Muchas Parejas Mayores Duermen Separadas (y No Es Falta de Amor)",
-   "vistas": 445313,
-   "ratio": 408.5,
+   "vistas": 445365,
+   "ratio": 408.6,
    "miniatura": "https://i.ytimg.com/vi/SpBUPfgkmG0/maxresdefault.jpg",
    "brillo": 91,
    "pct_oscuro": 25,
@@ -35,45 +35,33 @@
    "pct_saturado": 2
   },
   {
-   "video_id": "RrO0Pzz3--Q",
-   "titulo": "El Libro de 1925 Que Fue PROHIBIDO por Provocar Milagros Espontáneos",
-   "vistas": 342507,
-   "ratio": 6.1,
-   "miniatura": "https://i.ytimg.com/vi/RrO0Pzz3--Q/maxresdefault.jpg",
-   "brillo": 56,
-   "pct_oscuro": 74,
-   "pct_amarillo": 2,
-   "pct_piel": 9,
-   "pct_saturado": 11
+   "video_id": "V7HSXtyPvxU",
+   "titulo": "Perdonar en Silencio y No Volver a Hablarles Nunca Es una Señal de... | Psicología",
+   "vistas": 321501,
+   "ratio": 162.4,
+   "miniatura": "https://i.ytimg.com/vi/V7HSXtyPvxU/maxresdefault.jpg",
+   "brillo": 120,
+   "pct_oscuro": 31,
+   "pct_amarillo": 12,
+   "pct_piel": 21,
+   "pct_saturado": 28
   },
   {
-   "video_id": "7u00HV3-ndY",
-   "titulo": "😮NODAL TRAICIONADO POR SU PAPÁ💥Jesse Y Joy, Límites Entre Hermanos",
-   "vistas": 207002,
-   "ratio": 6.9,
-   "miniatura": "https://i.ytimg.com/vi/7u00HV3-ndY/maxresdefault.jpg",
-   "brillo": 90,
-   "pct_oscuro": 46,
-   "pct_amarillo": 7,
-   "pct_piel": 18,
-   "pct_saturado": 8
-  },
-  {
-   "video_id": "HmiATiEzG0w",
-   "titulo": "😯NODAL DOBLEMENTE EMBRUJADO❓🖤Gomita, Cómo Procesar Duelo Entre Conflicto❓",
-   "vistas": 165149,
-   "ratio": 5.5,
-   "miniatura": "https://i.ytimg.com/vi/HmiATiEzG0w/maxresdefault.jpg",
-   "brillo": 87,
-   "pct_oscuro": 45,
-   "pct_amarillo": 4,
-   "pct_piel": 23,
-   "pct_saturado": 14
+   "video_id": "mAvhrpO7SfE",
+   "titulo": "Si Te Lastima y Luego Actúa Como Si Nada Pasara, Recuerda Estas 5 Cosas 😶🧠 | Mente Clara",
+   "vistas": 130482,
+   "ratio": 65.9,
+   "miniatura": "https://i.ytimg.com/vi/mAvhrpO7SfE/maxresdefault.jpg",
+   "brillo": 145,
+   "pct_oscuro": 26,
+   "pct_amarillo": 0,
+   "pct_piel": 7,
+   "pct_saturado": 26
   },
   {
    "video_id": "XbpXNLrqMeM",
    "titulo": "El Arte de Amarte a Ti Mismo | Filosofía Taoísta ",
-   "vistas": 122929,
+   "vistas": 123030,
    "ratio": 17.3,
    "miniatura": "https://i.ytimg.com/vi/XbpXNLrqMeM/maxresdefault.jpg",
    "brillo": 161,
@@ -81,6 +69,54 @@
    "pct_amarillo": 0,
    "pct_piel": 91,
    "pct_saturado": 7
+  },
+  {
+   "video_id": "EgIsOUMxnI4",
+   "titulo": "7 Respuestas Inteligentes que Harán Callar a Cualquiera 😶🔥 | Inteligencia Emocional ",
+   "vistas": 88040,
+   "ratio": 44.5,
+   "miniatura": "https://i.ytimg.com/vi/EgIsOUMxnI4/maxresdefault.jpg",
+   "brillo": 182,
+   "pct_oscuro": 7,
+   "pct_amarillo": 5,
+   "pct_piel": 10,
+   "pct_saturado": 16
+  },
+  {
+   "video_id": "C3pl3su9bhs",
+   "titulo": "La Mejor Forma de Responder a una Falta de Respeto Te Sorprenderá | Psicología",
+   "vistas": 65219,
+   "ratio": 10.0,
+   "miniatura": "https://i.ytimg.com/vi/C3pl3su9bhs/maxresdefault.jpg",
+   "brillo": 161,
+   "pct_oscuro": 13,
+   "pct_amarillo": 0,
+   "pct_piel": 49,
+   "pct_saturado": 4
+  },
+  {
+   "video_id": "x_wQowUisRI",
+   "titulo": "Así Puedes Hacer que Quien Te Hizo Daño Se Arrepienta... | Psicología",
+   "vistas": 60076,
+   "ratio": 9.3,
+   "miniatura": "https://i.ytimg.com/vi/x_wQowUisRI/maxresdefault.jpg",
+   "brillo": 169,
+   "pct_oscuro": 8,
+   "pct_amarillo": 1,
+   "pct_piel": 64,
+   "pct_saturado": 1
+  },
+  {
+   "video_id": "y2Mo4-SCkaQ",
+   "titulo": "La Razón Oculta por la que la Gente Cambia Contigo",
+   "vistas": 57318,
+   "ratio": 28.9,
+   "miniatura": "https://i.ytimg.com/vi/y2Mo4-SCkaQ/maxresdefault.jpg",
+   "brillo": 138,
+   "pct_oscuro": 20,
+   "pct_amarillo": 16,
+   "pct_piel": 27,
+   "pct_saturado": 35
   },
   {
    "video_id": "xk2Ij2woymw",
@@ -95,52 +131,16 @@
    "pct_saturado": 8
   },
   {
-   "video_id": "QD21ys9G00E",
-   "titulo": "Ella nunca lo admitirá, pero esto es lo que te hace destacar frente a otros hombres | Estoicismo",
-   "vistas": 40006,
-   "ratio": 22.7,
-   "miniatura": "https://i.ytimg.com/vi/QD21ys9G00E/maxresdefault.jpg",
-   "brillo": 63,
-   "pct_oscuro": 73,
-   "pct_amarillo": 1,
+   "video_id": "j_HKPRUE5xg",
+   "titulo": "Cuando Dejas de Estar Disponible, las Personas Tóxicas Hacen ESTO 😶🔥 | Mente Clara Oficial",
+   "vistas": 47237,
+   "ratio": 23.9,
+   "miniatura": "https://i.ytimg.com/vi/j_HKPRUE5xg/maxresdefault.jpg",
+   "brillo": 144,
+   "pct_oscuro": 11,
+   "pct_amarillo": 47,
    "pct_piel": 17,
-   "pct_saturado": 4
-  },
-  {
-   "video_id": "722U5YLKbhs",
-   "titulo": "Las razones ocultas por las que las mujeres casadas son infieles pero nunca lo admiten",
-   "vistas": 38701,
-   "ratio": 22.0,
-   "miniatura": "https://i.ytimg.com/vi/722U5YLKbhs/maxresdefault.jpg",
-   "brillo": 52,
-   "pct_oscuro": 63,
-   "pct_amarillo": 0,
-   "pct_piel": 27,
-   "pct_saturado": 4
-  },
-  {
-   "video_id": "S9nPJdibxsw",
-   "titulo": "20 debilidades femeninas que la mayoría de los hombres no saben reconocer | Psicología femenina",
-   "vistas": 36077,
-   "ratio": 20.5,
-   "miniatura": "https://i.ytimg.com/vi/S9nPJdibxsw/maxresdefault.jpg",
-   "brillo": 67,
-   "pct_oscuro": 60,
-   "pct_amarillo": 0,
-   "pct_piel": 9,
-   "pct_saturado": 5
-  },
-  {
-   "video_id": "_Wr0yLwvtho",
-   "titulo": "ARISTEO REVELA QUE HELIUD ES EL CUPABLE DE LA CRISIS ROJA EN EXATLON  #exatlónméxico #exatlón2026",
-   "vistas": 28317,
-   "ratio": 7.7,
-   "miniatura": "https://i.ytimg.com/vi/_Wr0yLwvtho/maxresdefault.jpg",
-   "brillo": 46,
-   "pct_oscuro": 72,
-   "pct_amarillo": 0,
-   "pct_piel": 3,
-   "pct_saturado": 2
+   "pct_saturado": 69
   }
  ]
 }

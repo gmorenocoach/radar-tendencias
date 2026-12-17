@@ -1,31 +1,31 @@
 {
  "perfil": "equilibrate_en",
- "n": 11,
+ "n": 10,
  "promedio": {
-  "brillo": 102,
-  "pct_oscuro": 38,
-  "pct_amarillo": 1,
+  "brillo": 108,
+  "pct_oscuro": 34,
+  "pct_amarillo": 0,
   "pct_piel": 14,
-  "pct_saturado": 6
+  "pct_saturado": 5
  },
  "promedio_top10": {
-  "brillo": 104,
-  "pct_oscuro": 36,
-  "pct_amarillo": 1,
-  "pct_piel": 15,
-  "pct_saturado": 6
+  "brillo": 108,
+  "pct_oscuro": 34,
+  "pct_amarillo": 0,
+  "pct_piel": 14,
+  "pct_saturado": 5
  },
  "lectura": {
-  "pct_miniaturas_oscuras": 45,
-  "pct_con_rostro_probable": 82,
-  "pct_con_amarillo": 18
+  "pct_miniaturas_oscuras": 40,
+  "pct_con_rostro_probable": 80,
+  "pct_con_amarillo": 10
  },
  "recomendacion": "Mixto: probar clara y oscura con 'Prueba y compara'",
  "ejemplos": [
   {
    "video_id": "Ydt0LcA9nk4",
    "titulo": "Women Can't Resist Men Over 60 Who Do This - Most Men Are Wasting It Female Psychology Secrets",
-   "vistas": 438564,
+   "vistas": 438723,
    "ratio": 123.9,
    "miniatura": "https://i.ytimg.com/vi/Ydt0LcA9nk4/maxresdefault.jpg",
    "brillo": 75,
@@ -37,8 +37,8 @@
   {
    "video_id": "1TBwvo3Wo8o",
    "titulo": "SHE CHEATED. HE STAYED, BUT STOPPED SAYING HE LOVED HER.",
-   "vistas": 129521,
-   "ratio": 36.7,
+   "vistas": 148253,
+   "ratio": 42.0,
    "miniatura": "https://i.ytimg.com/vi/1TBwvo3Wo8o/maxresdefault.jpg",
    "brillo": 141,
    "pct_oscuro": 23,
@@ -49,8 +49,8 @@
   {
    "video_id": "BAG2pCHa4O8",
    "titulo": "How to Know If Someone Actually Loves You? | Ishan Gaur",
-   "vistas": 120288,
-   "ratio": 29.3,
+   "vistas": 120378,
+   "ratio": 29.4,
    "miniatura": "https://i.ytimg.com/vi/BAG2pCHa4O8/maxresdefault.jpg",
    "brillo": 158,
    "pct_oscuro": 14,
@@ -61,7 +61,7 @@
   {
    "video_id": "iazeSQMJp-w",
    "titulo": "SUBS STORY : He Was Addicted, Cheating & Lying… I Still Couldn't Leave Him",
-   "vistas": 78031,
+   "vistas": 78428,
    "ratio": 13.9,
    "miniatura": "https://i.ytimg.com/vi/iazeSQMJp-w/sddefault.jpg",
    "brillo": 105,
@@ -131,16 +131,16 @@
    "pct_saturado": 4
   },
   {
-   "video_id": "Jy7Vu_4l5Og",
-   "titulo": "I Forgive You Because God Said So 🙏❤️ | Jayden Cole",
-   "vistas": 24537,
-   "ratio": 9.7,
-   "miniatura": "https://i.ytimg.com/vi/Jy7Vu_4l5Og/maxresdefault.jpg",
-   "brillo": 34,
-   "pct_oscuro": 76,
-   "pct_amarillo": 2,
-   "pct_piel": 13,
-   "pct_saturado": 15
+   "video_id": "JO3STtU5R3A",
+   "titulo": "4 Best Sex Positions for Female Orgasms Based on Science",
+   "vistas": 23284,
+   "ratio": 6.6,
+   "miniatura": "https://i.ytimg.com/vi/JO3STtU5R3A/maxresdefault.jpg",
+   "brillo": 78,
+   "pct_oscuro": 58,
+   "pct_amarillo": 0,
+   "pct_piel": 6,
+   "pct_saturado": 7
   }
  ]
 }

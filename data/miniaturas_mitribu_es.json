@@ -1,39 +1,27 @@
 {
  "perfil": "mitribu_es",
- "n": 25,
+ "n": 20,
  "promedio": {
-  "brillo": 58,
-  "pct_oscuro": 68,
+  "brillo": 59,
+  "pct_oscuro": 67,
   "pct_amarillo": 0,
   "pct_piel": 7,
   "pct_saturado": 3
  },
  "promedio_top10": {
-  "brillo": 58,
-  "pct_oscuro": 69,
+  "brillo": 64,
+  "pct_oscuro": 64,
   "pct_amarillo": 0,
   "pct_piel": 8,
-  "pct_saturado": 1
+  "pct_saturado": 2
  },
  "lectura": {
   "pct_miniaturas_oscuras": 100,
-  "pct_con_rostro_probable": 36,
-  "pct_con_amarillo": 12
+  "pct_con_rostro_probable": 40,
+  "pct_con_amarillo": 15
  },
  "recomendacion": "Mixto: probar clara y oscura con 'Prueba y compara'",
  "ejemplos": [
-  {
-   "video_id": "LZdStuNPJHY",
-   "titulo": "Formas de ahorrar en Amazon #amazoncoupon",
-   "vistas": 2271007,
-   "ratio": 593.0,
-   "miniatura": "https://i.ytimg.com/vi/LZdStuNPJHY/maxresdefault.jpg",
-   "brillo": 71,
-   "pct_oscuro": 58,
-   "pct_amarillo": 0,
-   "pct_piel": 11,
-   "pct_saturado": 0
-  },
   {
    "video_id": "vKEegvSxDpQ",
    "titulo": "¡Este Scooter de Madera Es Esencial en el Congo! 😱🛴",
@@ -83,21 +71,9 @@
    "pct_saturado": 0
   },
   {
-   "video_id": "_oGslBl7RrI",
-   "titulo": "Cómo calcular cuánto dinero necesitas para vivir de inversiones seguras sin ser millonario",
-   "vistas": 265694,
-   "ratio": 105.0,
-   "miniatura": "https://i.ytimg.com/vi/_oGslBl7RrI/maxresdefault.jpg",
-   "brillo": 26,
-   "pct_oscuro": 94,
-   "pct_amarillo": 0,
-   "pct_piel": 1,
-   "pct_saturado": 1
-  },
-  {
    "video_id": "JeAWVUNQpaA",
    "titulo": "Este mini cajero alcancía te dará ganas de ahorrar #ahorrointeligente #ahorros",
-   "vistas": 209823,
+   "vistas": 210005,
    "ratio": 71.9,
    "miniatura": "https://i.ytimg.com/vi/JeAWVUNQpaA/maxresdefault.jpg",
    "brillo": 66,
@@ -140,6 +116,30 @@
    "pct_oscuro": 83,
    "pct_amarillo": 0,
    "pct_piel": 1,
+   "pct_saturado": 1
+  },
+  {
+   "video_id": "4XTbU3tam3M",
+   "titulo": "¿Cuánto dinero necesitas para vivir en España en 2026? 💸🏙️",
+   "vistas": 125214,
+   "ratio": 34.0,
+   "miniatura": "https://i.ytimg.com/vi/4XTbU3tam3M/maxresdefault.jpg",
+   "brillo": 80,
+   "pct_oscuro": 38,
+   "pct_amarillo": 2,
+   "pct_piel": 7,
+   "pct_saturado": 3
+  },
+  {
+   "video_id": "FXB-u88Zn5M",
+   "titulo": "Negocios Que Siempre Funcionarán. #stickman #negocios #dinero #finazas #dibujo #animación #rico",
+   "vistas": 100215,
+   "ratio": 13.6,
+   "miniatura": "https://i.ytimg.com/vi/FXB-u88Zn5M/maxresdefault.jpg",
+   "brillo": 76,
+   "pct_oscuro": 56,
+   "pct_amarillo": 0,
+   "pct_piel": 6,
    "pct_saturado": 1
   }
  ]
