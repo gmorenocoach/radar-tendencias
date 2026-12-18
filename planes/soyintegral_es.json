@@ -478,8 +478,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7asEtiihdcSSM4vBAZF\"}",
-   "producido_en": "2026-12-17T16:06:28"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9U5T8hZ68dWKBb6U4DZ\"}",
+   "producido_en": "2026-12-18T15:58:38"
   },
   {
    "id": "soyintegral_es-20261207-C",
@@ -507,8 +507,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7asGhrtQ7FxBd43YkiZ\"}",
-   "producido_en": "2026-12-17T16:06:29"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9U5VJv2yDQjERkqE8zJ\"}",
+   "producido_en": "2026-12-18T15:58:38"
   },
   {
    "id": "soyintegral_es-20261211-S",
@@ -525,8 +525,8 @@
    "nivel": "club",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7asSftDTdFd4WGmvHLz\"}",
-   "producido_en": "2026-12-17T16:06:31"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9U5do9domhgaU33iJaa\"}",
+   "producido_en": "2026-12-18T15:58:40"
   },
   {
    "id": "soyintegral_es-20261211-R",
