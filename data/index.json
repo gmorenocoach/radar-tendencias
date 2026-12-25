@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T15:44:50Z",
+ "actualizado": "2026-12-25T15:46:28Z",
  "perfiles": [
   {
    "id": "barista_es",
@@ -7,7 +7,7 @@
    "nicho": "Amor (Equilíbrate)",
    "idioma": "es",
    "formato": "shorts",
-   "generado": "2026-12-24T15:44:50Z",
+   "generado": "2026-12-25T15:46:28Z",
    "videos": 0,
    "canales": 0
   },
@@ -17,9 +17,9 @@
    "nicho": "Amor (Equilíbrate)",
    "idioma": "en",
    "formato": "largo",
-   "generado": "2026-12-24T15:44:50Z",
-   "videos": 33,
-   "canales": 9
+   "generado": "2026-12-25T15:46:28Z",
+   "videos": 12,
+   "canales": 8
   },
   {
    "id": "equilibrate_es",
@@ -27,9 +27,9 @@
    "nicho": "Amor (Equilíbrate)",
    "idioma": "es",
    "formato": "largo",
-   "generado": "2026-12-24T15:44:50Z",
-   "videos": 44,
-   "canales": 12
+   "generado": "2026-12-25T15:46:28Z",
+   "videos": 27,
+   "canales": 13
   },
   {
    "id": "mercado_coaching_es",
@@ -37,9 +37,9 @@
    "nicho": "Mercado coaching y cursos",
    "idioma": "es",
    "formato": "largo",
-   "generado": "2026-12-24T15:44:50Z",
-   "videos": 133,
-   "canales": 96
+   "generado": "2026-12-25T15:46:28Z",
+   "videos": 60,
+   "canales": 53
   },
   {
    "id": "mitribu_en",
@@ -47,9 +47,9 @@
    "nicho": "Dinero (Mi Tribu)",
    "idioma": "en",
    "formato": "shorts",
-   "generado": "2026-12-24T15:44:50Z",
-   "videos": 8,
-   "canales": 6
+   "generado": "2026-12-25T15:46:28Z",
+   "videos": 9,
+   "canales": 5
   },
   {
    "id": "mitribu_es",
@@ -57,9 +57,9 @@
    "nicho": "Dinero (Mi Tribu)",
    "idioma": "es",
    "formato": "shorts",
-   "generado": "2026-12-24T15:44:50Z",
-   "videos": 19,
-   "canales": 15
+   "generado": "2026-12-25T15:46:28Z",
+   "videos": 13,
+   "canales": 11
   },
   {
    "id": "soyintegral_en",
@@ -67,9 +67,9 @@
    "nicho": "Salud (Soy Integral)",
    "idioma": "en",
    "formato": "largo",
-   "generado": "2026-12-24T15:44:50Z",
-   "videos": 7,
-   "canales": 5
+   "generado": "2026-12-25T15:46:28Z",
+   "videos": 18,
+   "canales": 11
   },
   {
    "id": "soyintegral_es",
@@ -77,10 +77,10 @@
    "nicho": "Salud (Soy Integral)",
    "idioma": "es",
    "formato": "largo",
-   "generado": "2026-12-24T15:44:50Z",
-   "videos": 25,
-   "canales": 10
+   "generado": "2026-12-25T15:46:28Z",
+   "videos": 69,
+   "canales": 26
   }
  ],
- "cuota_usada_hoy": 6974
+ "cuota_usada_hoy": 6862
 }
