@@ -764,8 +764,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYHzM85EVNFMUFC3p83s\"}",
-   "producido_en": "2026-12-30T17:20:00"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaCg9PZTQFoS9v64RHMj\"}",
+   "producido_en": "2026-12-31T17:31:30"
   },
   {
    "id": "equilibrate_es-20261207-C",
@@ -793,8 +793,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYHzPesTZRngefuVqn5J\"}",
-   "producido_en": "2026-12-30T17:20:01"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaCgB1JALSeQHWFrpUvV\"}",
+   "producido_en": "2026-12-31T17:31:31"
   },
   {
    "id": "equilibrate_es-20261208-V",
@@ -824,8 +824,8 @@
    "nivel": "club",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYHzeYKb5HQmyDX6vMra\"}",
-   "producido_en": "2026-12-30T17:20:04"
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaCgKUXtZgmK49QMskDD\"}",
+   "producido_en": "2026-12-31T17:31:33"
   },
   {
    "id": "equilibrate_es-20261210-S",
